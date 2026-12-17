@@ -1,0 +1,261 @@
+<html xmlns:xlink="http://www.w3.org/1999/xlink">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Trading Consequences - Location Cloud (rebuilt)</title>
+<!-- Rebuilt December 2026 from the pages the Wayback Machine holds of
+     http://tcqdev.edina.ac.uk/vis/locationCloud/ (captures of 2014-2017).
+     Recovered unchanged: css/styleFile.css, icons/, libraries/d3.v3.min.js, the page layout and the About text.
+     scripts/about.js is the recovered file with its one jQuery call replaced.
+     Rewritten (originals not archived): every other file in scripts/. Data: exported from the
+     Trading Consequences database. Like the original, this page has no doctype on purpose:
+     the recovered stylesheet relies on quirks-mode rules (unitless font sizes). -->
+<script type="text/javascript" src="libraries/d3.v3.min.js"></script>
+
+<link rel="stylesheet" href="css/styleFile.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/rebuild.css" type="text/css" media="screen" />
+<script type="text/javascript" src="scripts/textProcessing.js"></script>
+<script type="text/javascript" src="scripts/dataCrunching.js"></script>
+<script type="text/javascript" src="scripts/locationTimeline.js"></script>
+<script type="text/javascript" src="scripts/mapSelector.js"></script>
+<script type="text/javascript" src="scripts/collectionSelector.js"></script>
+<script type="text/javascript" src="scripts/queryLoading.js"></script>
+<script type="text/javascript" src="scripts/locationDetails_timeChart.js"></script>
+<script type="text/javascript" src="scripts/about.js"></script>
+
+<script type="text/javascript">
+	var locationData_fixed = [];
+	var locationData_byLoID_fixed = {};
+	var locationData_byName = {};
+	var locationArray = [];
+
+	var continentByNumbers = [];
+
+	var listOfCommodities = [];
+	var listOfCollections = [];
+	var locationData_raw = [];
+	var totalCountRows = [];
+
+	var totalCountData = {};
+	var totalCountData_decade = {};
+
+	// 1800 up to, but not including, 1920: twelve decades, as in the original display.
+	var timeBounds = [1800, 1920];
+
+	var contData = {};
+
+	d3.csv("data/continentData.csv", loadContinentData); // fills global variable contData
+	d3.csv("data/collections.csv", loadCollections);
+	d3.csv("data/allCommodityLocationCounts_byYear.csv", loadTotalCounts); // for the normalization
+
+	var com = "";
+	var comID = "";
+
+	var currentData = [];
+
+	var listOfCommodities_source = "data/commodities.csv";
+
+function init()
+{
+	d3.csv(listOfCommodities_source, function(error, comData) {
+		if (error || !comData) {
+			d3.select("#startNote").text("The data files could not be loaded. Open this page through a web server, not as a local file.");
+			return;
+		}
+		listOfCommodities = comData;
+		setupCommodityScope(comData);
+		fillAutoCompleteCommodityArray(comData);
+		var asked = commodityFromURL();
+		if (asked) {
+			var found = findCommodity(asked);
+			if (!found) {   // a link to a commodity outside the vocabulary still opens
+				commodityScope = "all";
+				document.getElementById("commodityScope").value = "all";
+				fillAutoCompleteCommodityArray(comData);
+				found = findCommodity(asked);
+			}
+			if (found) { populateVisualizations(found.commodity, found.id); }
+			else { commodityNotFound(); }
+		}
+	});
+	window.onpopstate = function() {
+		var found = findCommodity(commodityFromURL());
+		if (found) { populateVisualizations(found.commodity, found.id); }
+	};
+	var resizeTimer = null;
+	window.onresize = function() {
+		clearTimeout(resizeTimer);
+		resizeTimer = setTimeout(function() { if (comID) { drawTimeline(); } }, 200);
+	};
+}
+
+function populateVisualizations(newCom, newComID)
+{
+	com = newCom;
+	comID = newComID;
+	var locationTimelineSource = "data/byCommodity_countryInfo/" + comID + ".csv";
+
+	document.forms["commoditySearch"]["commodity"].placeholder = com;
+	document.forms["commoditySearch"]["commodity"].value = com;
+	d3.select("#startNote").style("display", "none");
+	d3.selectAll(".locationChart").remove();
+	d3.select("#loadingDiv").style("display", "block");
+
+	d3.csv(locationTimelineSource, function(error, locationData_all) {
+		d3.select("#loadingDiv").style("display", "none");
+		if (error || !locationData_all) { commodityNotFound(); return; }
+
+		locationData_raw = filterData_byTimeBounds(locationData_all);
+
+		d3.select("#rawData")
+			.attr("href", locationTimelineSource)
+			.attr("target", "_blank")
+			.text("raw data: " + com);
+
+		minimumMentions = 1;
+		activeContinents = null;
+		activeCollections = null;
+		pinnedLocation = null;
+		initializeCollections(filterData_byUK(locationData_raw));
+		crunchAndDraw();
+	});
+}
+
+// Places in the United Kingdom are left out unless the box is ticked (new in the rebuild):
+// in a corpus of British documents they crowd out the places the commodities came from.
+var includeUK = false;
+function filterData_byUK(rows) {
+	if (includeUK) { return rows; }
+	return rows.filter(function(d) { return d.country !== "GB"; });
+}
+function toggleUK(box) {
+	includeUK = box.checked;
+	if (!locationData_raw) { return; }
+	initializeCollections(filterData_byUK(locationData_raw));
+	crunchAndDraw();
+}
+
+// Rebuild every derived table from the rows of the collections on show, then redraw.
+// Called for a new commodity and whenever the collection filter changes.
+function crunchAndDraw()
+{
+	{
+		d3.selectAll(".locationChart").remove();
+		computeTotalCounts();
+		var locationData = filterData_byCollection(filterData_byUK(locationData_raw));
+		var locationData_nestByDecade = processLocationData_nestByDecade(locationData);
+		var locationData_nestByContinent = processLocationData_nestByContinent(locationData);
+
+		locationData_byLoID_fixed = processLocationData_nestByLoID(locationData_nestByContinent);
+		locationData_byName = processLocationData_nestByName(locationData_byLoID_fixed);
+		locationData_fixed = locationData_nestByDecade.slice(0);
+
+		locationArray = prepareHelperArray(locationData_byName);
+		fillAutoCompleteLocationArray(locationArray);
+
+		continentByNumbers = nestByContinent_numbers(locationData_nestByContinent);
+
+		minimumMentions = 1;
+		if (pinnedLocation && !locationData_byName[pinnedLocation]) { pinnedLocation = null; }
+		currentData = getTopFifty(locationData_fixed);
+
+		setupTimeline(locationData_fixed);
+		initializeMap(continentByNumbers);
+	}
+}
+</script>
+</head>
+
+<body onload="init()">
+<div id="loadingDiv" class="loading">
+	<p>loading data...</p>
+</div>
+
+<div id="parentDiv">
+	<div id="tweakSpace">
+	<div id="queryFields">
+	<div id="commodityQuery"><p><img src="icons/leaf.png" height="14" width="14"> enter a commodity of interest</p>
+		<form id="commoditySearch" method="get" onsubmit="return loadCommodityQuery()">
+		<input type="text" id="commodityInputField" name="commodity" placeholder="commodity search" list="commodityList" autocomplete="off">
+		<datalist id="commodityList"></datalist>
+		<select id="commodityScope" title="which commodities the search offers"></select>
+		<br><a id="rawData"></a>
+		</form>
+	</div>
+	<div id="locationQuery"><p><img src="icons/location.png" height="14" width="14"> enter a location of interest</p>
+		<form id="locationSearch" method="get" onsubmit="return loadLocationQuery()">
+		<input type="text" id="locationInputField" name="locationInput" placeholder="location search" list="locationList" autocomplete="off">
+		<datalist id="locationList"></datalist>
+		</form>
+		<label id="ukToggle" title="places the gazetteer puts in the United Kingdom are left out unless this is ticked"><input type="checkbox" id="includeUK" onchange="toggleUK(this)"> include places in the United Kingdom</label>
+	</div>
+	</div>
+
+	<div id="thresholdSlider"> <p>minimum number of location mentions</p>
+	</div>
+	<div id="mapSelector"><p>location mentions by continent</p>
+	</div>
+	<div id="collectionSelector"><p>mentions by collection (click to filter, shift-click to add)</p>
+	</div>
+	<div id="logoTag">
+		<p style="cursor: pointer">ABOUT</p>
+		<script>
+			logoTag();
+		</script>
+	</div>
+	</div>
+	<p id="startNote">Enter a commodity, for example coffee, cattle or cinchona, to see the places mentioned with it in each decade from 1800 to 1919.</p>
+	<div id="locationTimeline">
+		<p>top 50 location mentions by decade</p>
+	</div>
+
+<div id="aboutDIV" class="aboutText">
+<h3>Trading Consequences - Location Cloud</h3>
+<p><b>About this rebuild (December 2026).</b> The original visualization ran at tcqdev.edina.ac.uk and is no longer online.
+	Its page, stylesheet and this text were recovered from the Internet Archive; its scripts were not archived and have been rewritten.
+	The data comes from the Trading Consequences database, with one change: country names that the geoparser had placed on
+	towns, embassies and farms of the same name (Italy in Texas) are moved back to the country. Each printed place name now appears once per decade: where the geoparser
+	placed one name on several gazetteer entries, they are merged into one label and listed when the label is selected. The collection filter is new, and so is the commodity list: by default the search offers only the text-mined commodity names that match the Global Ghost Acres commodity vocabulary (a first-pass match by name, not yet reviewed), which leaves out false commodities such as the city of Madras read as a cloth. The continent filter and the
+	threshold slider are new designs. Example sentences are samples, up to two per place and decade. The text below is the original.</p>
+<hr>
+<p>This visualization shows the relation between a selected commodity and location mentions across time.
+	Based on data mined from digital historical archives, the visualization provides an overview of commodity mentions
+	in relation to certain locations extracted from over 170.000 historic
+	documents.</br></br>
+	The purpose of the visualization is to provide a general overview of how the importance of location mentions in relation
+	to a particular commodity changed between 1800 and 1920. </br></br>
+
+	Entering a commodity of interest brings up timeline view that lists the top 50 locations mentioned
+	in relation to the selected commodity. Location labels are scaled according to the importance of the location within its decade.
+	Hovering over a location label, shows its frequency of mention in relation to the selected commodity. Also,
+	the same location within other decades are highlighted. Selecting a location label brings up a detailed chart of commodity-location
+	mentions across the years, normalized based on the overall number of location mentions in each year. Also, samples sentences
+	are shown to provide some context in which the commodity and location were discussed. Upon request, a full list of relevant documents and sentences in which the commodity and location occur in are shown in a new window. </br></br>
+
+	Locations can be filtered by frequency of mention (histogram at the top) or continent.</br></br>
+
+	The underlying data of the visualization comes from historic texts from the following sources:
+	<ul style="list-style-type: circle">
+	<li><b>Foreign and Commonwealth Office Collection (JSTOR)</b> (690 documents)</li>
+	<li><b>Directors' Correspondence Archive (Royal Botanic Gardens, Kew Archives)</b>(15988 documents)</li>
+	<li><b>Confidential Prints (AMD)</b> (1266 documents)</li>
+	<li><b>House of Commons Parliamentary Papers (ProQuest)</b> (93729 documents)</li>
+	<li><b>Early Canadiana Online</b> (52023 documents)</br>
+	Women's History, English Canadian Literature,
+	History of French Canada, Native Studies, Hudson's Bay Company, Early Governors General of Canada,
+	Early Official Publications, Jesuit Relations, Early Canadian Periodicals, Health and Medicine</li>
+	<li><b>Miscellaneous</b> (303 documents from a variety of sources)</li>
+	</ul>
+
+	This visualization is implemented in JavaScript using the library <a target="_blank" href="http://d3js.org/">D3.js</a>.<br><br>
+
+	This visualization was built as part of the <a target="_blank" href="http://tradingconsequences.blogs.edina.ac.uk/">Trading Consequences Project</a>,
+	a collaboration between Environmental Historians at York University and University of Saskatchewan, Researchers in Text Mining and Language Processing
+	in the School of Informatics at the University of Edinburgh, software engineers from EDINA, and Information Visualization researchers at the University
+	of St Andrews.</br></br>
+
+	<img style="border: none" src="icons/DiDTC-full-2014_grey.jpg" width="500">
+	</p>
+</div>
+
+</div>
+</body>
+</html>

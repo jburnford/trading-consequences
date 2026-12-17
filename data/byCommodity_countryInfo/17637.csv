@@ -1,0 +1,121 @@
+loID,location,country,continent,lat,lon,feature,year,collection,count
+56,England,GB,EU,52.160,-0.703,civila,1820,120,1
+56,England,GB,EU,52.160,-0.703,civila,1834,116,1
+56,England,GB,EU,52.160,-0.703,civila,1835,116,2
+69,Europe,,,48.691,9.141,continent,1820,120,3
+69,Europe,,,48.691,9.141,continent,1831,116,2
+69,Europe,,,48.691,9.141,continent,1833,120,1
+69,Europe,,,48.691,9.141,continent,1834,120,5
+69,Europe,,,48.691,9.141,continent,1835,116,3
+69,Europe,,,48.691,9.141,continent,1835,120,4
+90,America,US,NA,39.760,-98.500,country,1820,120,2
+90,America,US,NA,39.760,-98.500,country,1821,120,1
+90,America,US,NA,39.760,-98.500,country,1831,116,2
+90,America,US,NA,39.760,-98.500,country,1833,120,1
+90,America,US,NA,39.760,-98.500,country,1834,120,1
+90,America,US,NA,39.760,-98.500,country,1835,116,2
+90,America,US,NA,39.760,-98.500,country,1835,120,2
+97,France,FR,EU,46.000,2.000,country,1835,116,1
+97,France,FR,EU,46.000,2.000,country,1835,120,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1833,120,1
+109,London,GB,EU,51.509,-0.126,pplc,1833,120,1
+109,London,GB,EU,51.509,-0.126,pplc,1835,120,1
+109,London,GB,EU,51.509,-0.126,pplc,1846,120,4
+109,London,GB,EU,51.509,-0.126,pplc,1848,120,2
+109,London,GB,EU,51.509,-0.126,pplc,1850,120,2
+110,China,CN,AS,35.000,105.000,country,1833,120,1
+112,Ireland,IE,EU,53.000,-8.000,country,1830,120,1
+112,Ireland,IE,EU,53.000,-8.000,country,1834,120,1
+112,Ireland,IE,EU,53.000,-8.000,country,1835,120,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1821,120,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1875,120,1
+225,Blenheim,NZ,OC,-41.516,173.953,ppla,1848,120,1
+255,Baltic,US,NA,41.617,-72.085,ppl,1812,120,2
+255,Baltic,US,NA,41.617,-72.085,ppl,1820,120,5
+255,Baltic,US,NA,41.617,-72.085,ppl,1821,120,4
+255,Baltic,US,NA,41.617,-72.085,ppl,1833,120,7
+255,Baltic,US,NA,41.617,-72.085,ppl,1834,120,13
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,116,6
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,120,14
+255,Baltic,US,NA,41.617,-72.085,ppl,1841,120,3
+255,Baltic,US,NA,41.617,-72.085,ppl,1848,120,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1835,120,1
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1820,120,1
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1834,120,2
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1863,116,4
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1865,116,4
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1866,116,5
+346,Canada,CA,NA,60.109,-113.643,country,1820,120,13
+346,Canada,CA,NA,60.109,-113.643,country,1821,120,5
+346,Canada,CA,NA,60.109,-113.643,country,1833,120,7
+346,Canada,CA,NA,60.109,-113.643,country,1834,116,1
+346,Canada,CA,NA,60.109,-113.643,country,1834,120,9
+346,Canada,CA,NA,60.109,-113.643,country,1835,116,14
+346,Canada,CA,NA,60.109,-113.643,country,1835,120,23
+346,Canada,CA,NA,60.109,-113.643,country,1840,120,1
+346,Canada,CA,NA,60.109,-113.643,country,1841,120,2
+346,Canada,CA,NA,60.109,-113.643,country,1863,116,3
+346,Canada,CA,NA,60.109,-113.643,country,1865,116,3
+346,Canada,CA,NA,60.109,-113.643,country,1866,116,1
+346,Canada,CA,NA,60.109,-113.643,country,1911,120,2
+347,United States,US,NA,39.760,-98.500,country,1820,120,10
+347,United States,US,NA,39.760,-98.500,country,1834,120,5
+347,United States,US,NA,39.760,-98.500,country,1839,116,4
+347,United States,US,NA,39.760,-98.500,country,1839,120,6
+372,North America,,,46.073,-100.547,continent,1820,120,3
+372,North America,,,46.073,-100.547,continent,1821,120,1
+372,North America,,,46.073,-100.547,continent,1831,116,3
+372,North America,,,46.073,-100.547,continent,1847,120,1
+373,Australia,AU,OC,-25.000,135.000,country,1908,120,2
+406,New York,US,NA,40.714,-74.006,ppl,1839,116,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,1
+476,Russia,RU,EU,60.000,100.000,country,1834,120,2
+505,Manchester,GB,EU,53.481,-2.237,ppl,1875,120,1
+777,East India,IN,AS,22.000,79.000,country,1833,120,1
+891,Portland,GB,EU,50.567,-2.445,ppl,1852,116,1
+891,Portland,GB,EU,50.567,-2.445,ppl,1852,120,2
+1013,Norway,NO,EU,62.000,10.000,country,1820,120,1
+1013,Norway,NO,EU,62.000,10.000,country,1821,120,4
+1013,Norway,NO,EU,62.000,10.000,country,1834,120,2
+1013,Norway,NO,EU,62.000,10.000,country,1835,116,1
+1013,Norway,NO,EU,62.000,10.000,country,1835,120,3
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1821,120,2
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1840,120,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1863,116,2
+1206,Somerset,BM,NA,32.293,-64.868,civila,1842,116,1
+1407,Sweden,SE,EU,62.000,15.000,country,1834,120,1
+1468,Boston,US,NA,42.358,-71.060,ppla,1839,116,2
+1468,Boston,US,NA,42.358,-71.060,ppla,1839,120,2
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1821,120,5
+1596,Quebec,CA,NA,52.000,-71.999,civila,1821,120,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1833,120,1
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1820,120,1
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1900,118,1
+1792,West India,IN,AS,22.000,79.000,country,1831,116,1
+2031,Westminster,GB,EU,51.500,-0.167,civil,1846,120,1
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1835,116,3
+2296,South Carolina,US,NA,34.000,-81.000,civila,1834,120,3
+2924,White Pine,US,NA,36.108,-83.287,ppl,1842,116,2
+5868,Elgin,US,NA,42.037,-88.281,ppl,1863,116,1
+7045,Salford,GB,EU,53.488,-2.290,ppl,1875,120,1
+7094,Riga,LV,EU,56.946,24.106,pplc,1820,120,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1820,120,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1839,116,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1839,120,1
+8972,Memel,LT,EU,55.717,21.118,ppla,1833,120,3
+11388,Huron,US,NA,41.395,-82.555,ppl,1866,116,1
+11884,City Of Montreal,CA,NA,45.509,-73.588,ppl,1842,116,1
+11884,City Of Montreal,CA,NA,45.509,-73.588,ppl,1842,120,1
+12572,City Of Edinburgh,GB,EU,55.952,-3.196,ppla,1835,116,1
+12572,City Of Edinburgh,GB,EU,55.952,-3.196,ppla,1835,120,1
+13030,St. Johns,AG,NA,17.117,-61.846,pplc,1833,120,1
+16621,Clyde,US,NA,43.084,-76.869,ppl,1833,120,1
+19587,South Shields,GB,EU,54.999,-1.432,ppl,1821,120,1
+22465,New York,US,NA,43.000,-75.500,civila,1820,120,2
+22465,New York,US,NA,43.000,-75.500,civila,1839,120,2
+24824,Weymouth,US,NA,42.221,-70.940,ppl,1852,116,1
+24824,Weymouth,US,NA,42.221,-70.940,ppl,1852,120,2
+37807,Maine,US,NA,46.820,-67.923,ppl,1839,116,2
+51790,New Brunswick,US,NA,40.486,-74.452,ppl,1835,116,1
+51790,New Brunswick,US,NA,40.486,-74.452,ppl,1835,120,1
+114574,Hastings,NZ,OC,-39.638,176.849,ppl,1863,116,1

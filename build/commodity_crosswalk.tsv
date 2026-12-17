@@ -1,0 +1,2010 @@
+tc_id	tc_name	relations_1800_1920	match	n_concepts	concept_ids	labels	groups	sector
+308	Coal	331347	exact	1	htc:0111	Coal	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+270	Madras (Cloth)	242685		0				
+198	Iron	233060	exact	1	htc:0305	Iron	htc:grp_metals_semi_finished	minerals metals manufactures
+199	Gold	224953	head	5	htc:0559; htc:0576; htc:0773; htc:1217; htc:1919	Gold Ore of, or Ore of which the greater part in Value is Gold; Gold-bearing Quartz Dust Nuggets &c; Gold Leave; Gold Coin and Bullion; Gold Bars	htc:grp_metals_semi_finished; htc:grp_metallic_ores	minerals metals manufactures
+160	Cattle	223746	exact	1	htc:0027	Horned Cattle	htc:grp_live_food_animals	livestock fodder
+191	Lumber	221445	head	2	htc:0210; htc:0254	Lumber Unenumerated; lumber, planks, boards and joists	htc:grp_sawn_lumber	forestry timber
+223	Fish (Food)	208632	exact	1	htc:0752	Fish	htc:grp_fish_seafood	food and drink
+377	Cork (Material)	206601	exact	1	htc:0859	Cork	htc:grp_wood_pulp_fuel	forestry timber
+176	Cotton	198176	exact	1	htc:0300	Cotton	htc:grp_bast_plant_fibres	fibres textiles
+139	Petroleum	195852	exact	1	htc:0742	Petroleum	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+302	Wool	174378	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+220	Wheat	163114	exact	1	htc:0001	Wheat	htc:grp_cereals_grains	food and drink
+170	Maize	161403	exact	1	htc:0049	Maize	htc:grp_cereals_grains	food and drink
+140	Food Grain	158765		0				
+217	Sugar	152746	exact	1	htc:0360	Sugar	htc:grp_sugars_sweeteners	food and drink
+152	Wood	144908	head	47	htc:0070; htc:0089; htc:0102; htc:0108; htc:0139; htc:0155; htc:0169; htc:0176; htc:0203; htc:0314; htc:0335; htc:0373	Wood Unenumerated; Wood and Timber Staves - Sawn or Split, Planed or Dressed; Wood Manufactures Unenumerated; Wood Manufactures; Wood and Timber Basswood Butternut and Hickory	htc:grp_hewn_round_timber; htc:grp_glass_ceramics_paper_woodware; htc:grp_sawn_lumber	forestry timber
+599	Steel	140951	head	8	htc:0319; htc:1140; htc:1517; htc:1573; htc:1687; htc:1721; htc:1741; htc:1751	Steel Manufactures; Steel Unwrought; Steel Ingots Blooms Billets Slabs Sheet Bars or Tin Plate Bars; Steel in Bars Angles and Shapes not Girders Joists etc; Steel Castings	htc:grp_metals_semi_finished; htc:grp_metal_machinery_hardware	minerals metals manufactures
+200	Silver (Color)	140875	exact	1	htc:1184	Silver Coin and Bullion	htc:grp_metals_semi_finished	minerals metals manufactures
+222	Distilled Beverage	127975		0				
+166	Tin	127141	head	6	htc:0364; htc:0397; htc:0457; htc:0932; htc:1285; htc:1857	Tin in Blocks Ingots Bars or Slabs; Tin Manufactures Unenumerated; Tin Ore; Tin Unwrought; Tin in Blocks Ingots Bars or Slabs and Regulus	htc:grp_metals_semi_finished; htc:grp_metallic_ores; htc:grp_metal_machinery_hardware	minerals metals manufactures
+188	Silk	115917	head	52	htc:0263; htc:0281; htc:0465; htc:0523; htc:0535; htc:0581; htc:0622; htc:0641; htc:0692; htc:0729; htc:0764; htc:0796	Silk Raw; Silk Knobs or Husks and Waste; Silk Manufactures Broad Stuffs of Silk or Satin; Silk Raw and Waste; Silk Thrown	htc:grp_woven_fabrics_apparel; htc:grp_animal_fibres; htc:grp_yarns_cordage	fibres textiles
+133	Fruit	111467	exact	1	htc:0987	Fruit	htc:grp_fruits_nuts_vegetables	food and drink
+205	Fur	108645	exact	1	htc:0099	Furs	htc:grp_furs_marine_pelts	hides skins tanning
+276	Salt	108538	exact	1	htc:0257	Salt	htc:grp_industrial_minerals	minerals metals manufactures
+327	Flour	105277	exact	1	htc:0009	Flour	htc:grp_cereals_grains	food and drink
+251	Pig	103401	exact	1	htc:1951	Pig	htc:grp_live_food_animals	livestock fodder
+211	Sheep	101129	exact	2	htc:0017; htc:0021	Sheep; Wool	htc:grp_live_food_animals; htc:grp_animal_fibres	livestock fodder
+136	Copper	99612	exact	1	htc:0296	Copper	htc:grp_metals_semi_finished	minerals metals manufactures
+320	Tea	99002	exact	1	htc:0081	Tea	htc:grp_stimulant_beverages	food and drink
+392	Wine	98527	exact	1	htc:0269	Wine	htc:grp_alcoholic_beverages	food and drink
+155	Lead	87837	head	6	htc:0258; htc:0267; htc:0700; htc:0934; htc:1267; htc:1607	Lead Ore; Lead Pig and Sheet; Lead Pig; Lead Manufactures Unenumerated; Lead Black	htc:grp_metals_semi_finished; htc:grp_metallic_ores; htc:grp_metal_machinery_hardware	minerals metals manufactures
+189	Tobacco	87023	exact	1	htc:0128	Tobacco	htc:grp_tobacco	food and drink
+438	So (Dairy Product)	83674		0				
+232	Butter	83549	exact	1	htc:0002	Butter	htc:grp_dairy_eggs	food and drink
+153	Lime	80872	head	1	htc:led_agricultural_lime	Lime (soil dressing)	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+225	Bituminous Coal	78690		0				
+274	Ore	74558	head	1	htc:0382	Ore Unenumerated	htc:grp_metallic_ores	minerals metals manufactures
+224	Horse	73647	exact	1	htc:0005	Horses	htc:grp_draft_animals	livestock fodder
+432	Pinniped	72654		0				
+183	Ham	69079	exact	1	htc:0043	Hams	htc:grp_meats_provisions	food and drink
+791	Herring (Food)	66904	exact	1	htc:0752	Fish	htc:grp_fish_seafood	food and drink
+219	Meat	64938	exact	1	htc:0927	Meats	htc:grp_meats_provisions	food and drink
+337	Potato	64771	exact	1	htc:0040	Potatoes	htc:grp_fruits_nuts_vegetables	food and drink
+751	Flint	64628	head	4	htc:0702; htc:0906; htc:1794; htc:led_flint_stones_for_potters	Flint Glass; Flint Glass Cut Coloured or Ornamental; Flint Glass Plain including Bottles; Flint Stones for Potters	htc:grp_glass_ceramics_paper_woodware; htc:grp_industrial_minerals	minerals metals manufactures
+293	Leather	63350	exact	1	htc:0106	Leather	htc:grp_tanned_leather	hides skins tanning
+322	Sole (Fish)	62803		0				
+283	Barley	61669	exact	1	htc:0007	Barley	htc:grp_cereals_grains	food and drink
+1017	Turkey (Bird)	61068	exact	1	htc:1584	Turkey	htc:grp_live_food_animals	livestock fodder
+203	Coffee	60681	exact	1	htc:0076	Coffee	htc:grp_stimulant_beverages	food and drink
+689	Salmon (Food)	60060	exact	1	htc:0313	Salmon	htc:grp_fish_seafood	food and drink
+239	Opium	59144	exact	1	htc:0285	Opium	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+197	Rice	56106	exact	1	htc:0164	Rice	htc:grp_cereals_grains	food and drink
+535	Yarn	54631	head	2	htc:1707; htc:led_yarn_not_otherwise_described	Yarn Mohair; Yarn, not otherwise described	htc:grp_yarns_cordage	fibres textiles
+261	Lamb And Mutton	53174		0				
+291	Hay	52156	exact	1	htc:0061	Hay	htc:grp_fodder_oilcakes	livestock fodder
+247	Cocoa Bean	50446	exact	1	htc:0138	Cocoa	htc:grp_stimulant_beverages	food and drink
+209	Cod (Food)	50381	exact	2	htc:0431; htc:0752	Codfish; Fish	htc:grp_fish_seafood	food and drink
+329	Squirrel	49328	exact	1	htc:0455	Skins Furs Pelts Squirrel or Calabar	htc:grp_furs_marine_pelts	hides skins tanning
+141	Flax	49297	exact	1	htc:0226	Flax	htc:grp_bast_plant_fibres	fibres textiles
+383	Rye	47335	exact	1	htc:0095	Rye	htc:grp_cereals_grains	food and drink
+292	Malt	47221	exact	1	htc:0239	Malt	htc:grp_cereals_grains	food and drink
+132	Vegetable Ivory	47023	exact	1	htc:0805	Vegetable Ivory	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+537	Coke (Fuel)	46897	exact	1	htc:1050	Coke	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+307	Metal	45948	head	10	htc:0365; htc:0413; htc:0539; htc:0892; htc:0931; htc:1028; htc:1321; htc:1525; htc:1609; htc:1858	Metal Manufactures not Iron or Steel; Metal Old fit only to be re-manufactured; Metal Unenumerated unwrought; Metal Old other than Iron or Copper for re-manufacture; Metal Leaf not Gold	htc:grp_metals_semi_finished; htc:grp_metal_machinery_hardware	minerals metals manufactures
+258	Cheese	45730	exact	1	htc:0011	Cheese	htc:grp_dairy_eggs	food and drink
+142	Hemp	45706	exact	1	htc:0649	Hemp	htc:grp_bast_plant_fibres	fibres textiles
+496	Rawhide	45168		0				
+523	Oxford (Cloth)	43634		0				
+212	Ox	43602		0				
+556	Natural Rubber	41142	exact	2	htc:0015; htc:0142	Caoutchouc; India Rubber	htc:grp_latexes_elastic_gums	botanicals dyes chemicals
+285	Seed	39401	head	5	htc:0569; htc:0790; htc:1095; htc:1569; htc:1891	Seed Oil of All Kinds; Seed Oil; Seed Oil not Essential or Medicinal; Seed Oil Unenumerated; Gum Shellac or Seedlac	htc:grp_vegetable_oils; htc:grp_gums_resins_naval_stores	oils fats waxes
+234	Egg (Food)	38318	exact	1	htc:0014	Eggs	htc:grp_dairy_eggs	food and drink
+179	Mate (Beverage)	38066		0				
+437	Annatto	37645	head	3	htc:1492; htc:1493; htc:1649	Annatto Flag; Annatto Roll; Annatto Roll and Flag	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+532	Jute	37340	exact	1	htc:0529	Jute	htc:grp_bast_plant_fibres	fibres textiles
+229	Game (Food)	36742		0				
+257	Stuff (Cloth)	34592		0				
+607	Groat (Grain)	34098	exact	1	htc:0716	Groats	htc:grp_cereals_grains	food and drink
+15379	Bombay Madras	33472		0				
+260	Beef	32482	exact	1	htc:0031	Beef	htc:grp_meats_provisions	food and drink
+263	Humulus Lupulus	31623	exact	1	htc:0056	Hops	htc:grp_fruits_nuts_vegetables	food and drink
+208	Tar	31374	exact	1	htc:0207	Tar	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+509	Zinc	31141	head	11	htc:0427; htc:0484; htc:0886; htc:0917; htc:1077; htc:1146; htc:1180; htc:1352; htc:1386; htc:1389; htc:1499	Zinc Ore; Zinc Crude in Cakes; Zinc or Spelter Ore; Zinc Manufactures Unenumerated; Zinc Manufactured	htc:grp_metals_semi_finished; htc:grp_metal_machinery_hardware; htc:grp_metallic_ores	minerals metals manufactures
+236	Straw	30922	exact	1	htc:0167	Straw	htc:grp_fodder_oilcakes	livestock fodder
+576	Pine	30355	head	4	htc:0207; htc:0527; htc:1968; htc:1989	Tar; Pine Logs; Pine Plank and Scantling; pine logs (duty $3 and $2 per M. ft, board measure)	htc:grp_hewn_round_timber; htc:grp_gums_resins_naval_stores; htc:grp_sawn_lumber	forestry timber
+172	Hair	30314	exact	1	htc:0818	Hair	htc:grp_animal_fibres	fibres textiles
+235	Brass	30247	head	2	htc:0531; htc:0783	Brass, Bronze, and Metal, Bronzed or Lacquered; Brass Manufactures of	htc:grp_metals_semi_finished; htc:grp_metal_machinery_hardware	minerals metals manufactures
+348	Pork	28716	exact	1	htc:0018	Pork	htc:grp_meats_provisions	food and drink
+249	Pit (Botany)	28438		0				
+174	Oak	28043	head	3	htc:0813; htc:1335; htc:1966	Oak Logs; Bark for Tanning Oak; Oak Plank and Scantling	htc:grp_hewn_round_timber; htc:grp_vegetable_tannins; htc:grp_sawn_lumber	forestry timber
+519	Bacon	27966	exact	1	htc:0024	Bacon	htc:grp_meats_provisions	food and drink
+150	Plant Stem	27887		0				
+371	Molasses	27559	exact	1	htc:0135	Molasses	htc:grp_sugars_sweeteners	food and drink
+244	The Net (Substance)	27087		0				
+180	Poultry	26815	exact	1	htc:0090	Poultry	htc:grp_live_food_animals	livestock fodder
+1303	Whale	25411	head	3	htc:0250; htc:0502; htc:0849	Train or Blubber (Whale Oils); Whale Fins; Spermaceiti or Head Matter (Whale Oils)	htc:grp_marine_oils; htc:grp_fertilizers_animal_materials	oils fats waxes
+158	Vegetable	25334	exact	1	htc:0080	Vegetables	htc:grp_fruits_nuts_vegetables	food and drink
+295	Leek	25268		0				
+154	Tallow	25114	exact	1	htc:0022	Tallow	htc:grp_animal_fats_tallow	oils fats waxes
+342153	Scinde Madras	24885		0				
+884	Iron Ore	24869	head	3	htc:0196; htc:0534; htc:1675	Iron Ore Including Chrome; Iron Ore Other Sorts; Iron Ore Manganiferous	htc:grp_metallic_ores	minerals metals manufactures
+1325	Great Seal	24663		0				
+294	Lard	24651	exact	1	htc:0025	Lard	htc:grp_animal_fats_tallow	oils fats waxes
+175	Mule (Sheep)	24530		0				
+424	Prosopis Juliflora	24265		0				
+230	Camphor	24236	head	3	htc:1790; htc:1791; htc:doc_camphor_wood_oil	Camphor Refined; Camphor Unrefined; Camphor Wood Oil	htc:grp_gums_resins_naval_stores; htc:grp_vegetable_oils	botanicals dyes chemicals
+351	Horn (Anatomy)	23964	exact	1	htc:1697	Hornes	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+265	Staple (Wool)	23863		0				
+796	Anthracite	23841		0				
+1380	Devon (Sausage)	23727		0				
+877	Grey Seal	23498		0				
+412	Apple	23476	exact	1	htc:0163	Apples	htc:grp_fruits_nuts_vegetables	food and drink
+165	Bear	22945	exact	1	htc:2028	Bear	htc:grp_customs_residuals	unclassified residuals
+4240	Chard	22823		0				
+134	Bark	22715	exact	1	htc:1768	Bark	htc:grp_customs_residuals	unclassified residuals
+773	Worsted	22324	head	3	htc:0837; htc:1358; htc:1395	Worsted Stuffs of Wool mixed with other Materials; Worsted Stuffs all Wool; Worsted Yarn Combed	htc:grp_woven_fabrics_apparel; htc:grp_yarns_cordage	fibres textiles
+248	Manure	22263	exact	1	htc:0448	Manure Unenumerated	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+1798	Gold Bar	21826	exact	1	htc:1919	Gold Bars	htc:grp_metals_semi_finished	minerals metals manufactures
+739	Gunpowder	21746	exact	1	htc:0598	Arms and Ammunition Gunpowder	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+416	Slate	21316	exact	1	htc:0724	Slate	htc:grp_industrial_minerals	minerals metals manufactures
+328	Gravel	20665		0				
+145	Pulp (Paper)	20433		0				
+177	Peel (Fruit)	20344		0				
+146	Nut (Fruit)	19994	exact	1	htc:0962	Nuts	htc:grp_fruits_nuts_vegetables	food and drink
+262	Calf	19425		0				
+148	Juice	19168	head	1	htc:led_juice_of_lemons_limes_or_oranges	Juice of Lemons, Limes or Oranges	htc:grp_fruits_nuts_vegetables	food and drink
+531	Pig Iron	18671		0				
+365	Indigo	18474	exact	1	htc:0062	Indigo	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+196	Sulfur	18031	exact	1	htc:0430	Brimstone	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+213	Mare	17872	exact	1	htc:0511	Mares	htc:grp_draft_animals	livestock fodder
+169	Donkey	17764		0				
+151	Potash	17261	exact	1	htc:0063	Ashes Pot	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+178	Bran	16863	exact	1	htc:0036	Bran	htc:grp_fodder_oilcakes	livestock fodder
+1837	Bronze	16836	head	1	htc:doc_bronze_powder	Bronze powder	htc:grp_metals_semi_finished	minerals metals manufactures
+573	Wicker	16488		0				
+356	Orange (Fruit)	16230	exact	1	htc:0659	Oranges	htc:grp_fruits_nuts_vegetables	food and drink
+171	Wax	16206	exact	1	htc:0264	Wax	htc:grp_waxes_soap_candles	oils fats waxes
+268	Goldenrod	16144		0				
+882	Cedrus	15730		0				
+313	Bull	15675	head	1	htc:0818	Hair	htc:grp_animal_fibres	fibres textiles
+880	Spruce	15338	head	1	htc:0490	Spruce Logs	htc:grp_hewn_round_timber	forestry timber
+5117	Wigan (Fabric)	15147		0				
+272	Deer	15115		0				
+278	Palm Kernel Cake	15100		0				
+686	Sandstone	14991		0				
+390	Marble	14533	exact	1	htc:0946	Stones Marble	htc:grp_industrial_minerals	minerals metals manufactures
+1379	Oatmeal	14445	exact	1	htc:0073	Oatmeal	htc:grp_cereals_grains	food and drink
+319	Olive	14420	exact	1	htc:1967	Olives	htc:grp_fruits_nuts_vegetables	food and drink
+2528	Burton (Nut)	14360		0				
+297	Mast (Botany)	14350	exact	1	htc:0126	Masts	htc:grp_cooperage_ship_timber	forestry timber
+1825	Tweed (Cloth)	14064		0				
+1771	Mackerel (Food)	13973		0				
+242	Lemon	13496	exact	1	htc:1553	Lemons	htc:grp_fruits_nuts_vegetables	food and drink
+2168	Nickel	13441	exact	1	htc:1490	Metallic Nickel and Oxide of and Arseniate of	htc:grp_metals_semi_finished	minerals metals manufactures
+290	Seaweed	13398		0				
+1354	Flax Seed	13153	exact	1	htc:0116	Flax Seeds	htc:grp_oilseeds	oils fats waxes
+544	Shrub	13106		0				
+362	Trout	13080		0				
+233	Coconut	12973	exact	1	htc:0843	Cocoa nuts	htc:grp_fruits_nuts_vegetables	food and drink
+890	Marten	12890	exact	1	htc:0161	Skins Furs Pelts Marten	htc:grp_furs_marine_pelts	hides skins tanning
+3733	Niagara (Grape)	12886		0				
+360	Mahogany	12724	exact	1	htc:0182	Mahogany - Furniture, Hardwoods or Veneers	htc:grp_sawn_lumber	forestry timber
+305	Baleen	12574	exact	2	htc:0502; htc:0572	Whale Fins; Whalebone	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+604	Guano	12488	exact	1	htc:0271	Guano	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+309	Nigella Sativa	12474	exact	1	htc:doc_cummin	Cummin	htc:grp_spices_condiments	food and drink
+902	Oyster	12200	exact	1	htc:0358	Oysters Fresh	htc:grp_fish_seafood	food and drink
+342331	Sinde Madras	12172		0				
+3485	Norton (Grape)	12086		0				
+500	Dye	12075	head	9	htc:0054; htc:0088; htc:0096; htc:0541; htc:0765; htc:0852; htc:led_furniture_and_fancy_woods_sundry_kinds; htc:led_saunders_white_or_yellow; htc:led_dye_stuffs_and_substances_for_tanning_unenumerated	Dye Stuffs Unenumerated; Dye Woods Unenumerated; Dye Woods Logwood; Dye Stuffs and Substances used in Tanning Extracts; Dye Stuffs Bark	htc:grp_natural_dyestuffs; htc:grp_hewn_round_timber; htc:grp_vegetable_tannins	botanicals dyes chemicals
+135	Skin	11935	head	59	htc:0028; htc:0034; htc:0052; htc:0161; htc:0174; htc:0188; htc:0214; htc:0222; htc:0234; htc:0235; htc:0249; htc:0279	Skins Furs Pelts Goat undressed; Skins Furs Pelts Sheep Undressed; Skins Furs Pelts Seal; Skins Furs Pelts Marten; Skins - Furs - Pelts Bear	htc:grp_furs_marine_pelts; htc:grp_tanned_leather; htc:grp_raw_hides_skins	hides skins tanning
+982	Goat	11930	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+407	Coir	11877	exact	1	htc:1543	Coir Fibre	htc:grp_bast_plant_fibres	fibres textiles
+207	Mercury	11650	exact	1	htc:0399	Quicksilver	htc:grp_metals_semi_finished	minerals metals manufactures
+1016	Rabbit	11611	exact	1	htc:1099	Rabbits	htc:grp_meats_provisions	food and drink
+267	Ivory	11559	exact	1	htc:0224	Ivory (Elephant Sea Cow Sea Horse or Sea Moose Teeth)	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+671	Beaver	11427	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+147	Almond	11403	exact	1	htc:0445	Almonds	htc:grp_fruits_nuts_vegetables	food and drink
+493	Gum (Botany)	11380		0				
+436	Cinders	11317	exact	1	htc:1576	Cinders	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+937	Chocolate	11279		0				
+394	Dog	11225		0				
+575	Kerosene	11183		0				
+2303	Alpaca	11125	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+1373	Forage	11016		0				
+202	Capsicum	10890	exact	1	htc:doc_capsicum	Capsicum	htc:grp_spices_condiments	food and drink
+765	Tongue	10763	exact	1	htc:0127	Tongues	htc:grp_meats_provisions	food and drink
+167	Bean	10749	exact	1	htc:0032	Beans	htc:grp_pulses_legumes	food and drink
+284	Clover	10616	head	2	htc:0241; htc:0316	Clover Seeds; Clover and Grass Seeds	htc:grp_fodder_oilcakes	livestock fodder
+273	Pearl	10589	exact	1	htc:1315	Pearls	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+491	Saffron	10549	exact	1	htc:1061	Saffron	htc:grp_spices_condiments	food and drink
+143	Nacre	10448	exact	1	htc:0861	Mother of Pearl Shells	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+330	Sharp (Flour)	10368		0				
+186	Rubia Tinctorum	10340	exact	5	htc:0242; htc:0302; htc:0524; htc:0634; htc:1458	Madder Root; Madder; Madder Garancine; Madder and Madder Root; Madder Madder Root Garancine and Munjeet	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+2028	Culm	10307		0				
+277	Alkali	10287	exact	1	htc:0557	Alkali	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+2085	Umber	10095	exact	1	htc:doc_umber	Umber	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+3679	Mohair	10066	exact	1	htc:0938	Goats Wool or Hair Mohair	htc:grp_animal_fibres	fibres textiles
+221	Oat	9960	exact	1	htc:0003	Oats	htc:grp_cereals_grains	food and drink
+395	Calico (Textile)	9854		0				
+405	Shed (Weaving)	9748		0				
+3998	Clinton (Grape)	9730		0				
+289	Charcoal	9704	exact	1	htc:1248	Charcoal	htc:grp_wood_pulp_fuel	forestry timber
+226	Sus (Genus)	9571		0				
+688	Bone	9540	exact	1	htc:0357	Bones	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+797	Copper Ore	9478	exact	1	htc:0065	Copper Ore	htc:grp_metallic_ores	minerals metals manufactures
+393	Hare	9310	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+379	Turpentine	9187	exact	1	htc:0684	Turpentine	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+195	Saltpeter	9153		0				
+194	Honey	9133	exact	1	htc:0097	Honey	htc:grp_sugars_sweeteners	food and drink
+399	Satin	9087		0				
+227	Vine	9035	head	1	htc:1157	Vines Grape and Other	htc:grp_fruits_nuts_vegetables	food and drink
+568	Hardwood	8961	head	1	htc:led_furniture_and_fancy_woods_sundry_kinds	Furniture and Fancy Woods, sundry kinds	htc:grp_hewn_round_timber	forestry timber
+455	Phoenix (Plant)	8822	exact	1	htc:1042	Dates	htc:grp_fruits_nuts_vegetables	food and drink
+736	Beet	8793	head	1	htc:0776	Sugar Unrefined Beetroot	htc:grp_sugars_sweeteners	food and drink
+546	Plum	8786	head	3	htc:0544; htc:0888; htc:1014	Plums Dried or Preserved; Plums French and Prunelloes; Plums Raw	htc:grp_fruits_nuts_vegetables	food and drink
+3503	Tamworth (Pig)	8780		0				
+241	Fox	8778		0				
+138	Tree	8700	head	1	htc:0574	Trees, Shrubs and Plants	htc:grp_customs_residuals	unclassified residuals
+382	Starch	8620	exact	1	htc:0168	Starch	htc:grp_cereals_grains	food and drink
+883	Birch	8533	exact	1	htc:0492	Birch	htc:grp_hewn_round_timber	forestry timber
+388	Ammonia	8530	exact	1	htc:doc_ammonia	Ammonia	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+849	Otter	8505	exact	1	htc:0279	Skins Furs Pelts Otter common	htc:grp_furs_marine_pelts	hides skins tanning
+250	Cream	8473	head	1	htc:0750	Cream of Tartar	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+253	Ginger	8448	head	4	htc:0591; htc:0671; htc:0753; htc:1829	Ginger Raw; Ginger Spice; Ginger Preserved; Ginger Dry	htc:grp_spices_condiments	food and drink
+264346	Denbigh Flint	8445		0				
+1008	Quinine	8412	exact	1	htc:1685	Quinine and Quinine Salts	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+518	Salted Meat	8368		0				
+433	Fir	8301		0				
+452	Elm	8198	head	1	htc:doc_elm_bark	Elm Bark	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+423	Broom (Shrub)	8153		0				
+597	Canvas	8123	exact	1	htc:2018	Canvas	htc:grp_yarns_cordage	fibres textiles
+1360	Pyrite	8084	exact	1	htc:1408	Pyrites	htc:grp_metallic_ores	minerals metals manufactures
+182	Cinnamon	7961	exact	1	htc:0460	Spices Cinnamon	htc:grp_spices_condiments	food and drink
+700	Firewood	7941	exact	1	htc:0044	Firewood	htc:grp_wood_pulp_fuel	forestry timber
+763	Fisher (Animal)	7909	exact	1	htc:0343	Skins Furs and Pelts Fisher	htc:grp_furs_marine_pelts	hides skins tanning
+406	Scotch Bonnet (Pepper)	7867		0				
+733	Bone China	7836		0				
+252	Duck (Food)	7828		0				
+1357	Sailcloth	7821		0				
+314	Gum Arabic	7814	exact	1	htc:0185	Gum Arabic	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+527	Cotton Yarn	7803	exact	1	htc:0494	Cotton Yarn	htc:grp_yarns_cordage	fibres textiles
+2396	Spelter	7761	head	1	htc:1779	Spelter or Zinc Unwrought and Rolled	htc:grp_metals_semi_finished	minerals metals manufactures
+4145	Felt	7512		0				
+572	Quartz	7482		0				
+1283	Lobster	7432	head	3	htc:0101; htc:0548; htc:0744	Lobsters Canned; Lobsters Preserved; Lobsters Fresh	htc:grp_fish_seafood	food and drink
+904	Teak	7414	exact	1	htc:0394	Wood and Timber Hewn Teak	htc:grp_hewn_round_timber	forestry timber
+288	Gypsum	7398	exact	1	htc:0936	Gypsum or Plaster Crude	htc:grp_industrial_minerals	minerals metals manufactures
+1693	Hart (Deer)	7396		0				
+942	Cider	7371	exact	1	htc:0943	Cider	htc:grp_alcoholic_beverages	food and drink
+3367	Llama	7241	exact	1	htc:0021	Wool	htc:grp_animal_fibres	fibres textiles
+948	Pickles	7218	exact	1	htc:1062	Pickles	htc:grp_spices_condiments	food and drink
+740	Chicory	7160	exact	1	htc:0771	Chicory Raw or Kiln-Dried	htc:grp_stimulant_beverages	food and drink
+644	Margarine	7066	exact	1	htc:0791	Margarine	htc:grp_animal_fats_tallow	oils fats waxes
+1180	Eel (Food)	7025	exact	1	htc:0752	Fish	htc:grp_fish_seafood	food and drink
+761	Pulse (Legume)	7012		0				
+1838	Orchard	7010		0				
+1363	Rose	6994	head	1	htc:led_rose_leaves	Rose Leaves	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+911	Alum	6920	exact	1	htc:led_alum	Alum	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+168	Grease (Lubricant)	6841	exact	1	htc:0419	Grease	htc:grp_animal_fats_tallow	oils fats waxes
+718	Asphalt	6839	exact	1	htc:0467	Asphalt or Bitumen	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+462	Arsenic	6757	exact	1	htc:1825	Arsenic	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+728	Calcium Pyrophosphate	6741		0				
+1095	Choke Pear (Plant)	6724		0				
+370	Syrup	6711	head	1	htc:1789	Syrup or Vegetable Juice	htc:grp_sugars_sweeteners	food and drink
+691	Sardine (Food)	6688	exact	1	htc:2003	Sardine	htc:grp_fish_seafood	food and drink
+243	Flower	6634	head	2	htc:0486; htc:1507	Flowers Artificial; Flowers Fresh	htc:grp_glass_ceramics_paper_woodware; htc:grp_customs_residuals	minerals metals manufactures
+934	Antimony	6626	head	2	htc:0911; htc:led_regulus_of_antimony	Antimony Ore; Regulus of Antimony	htc:grp_metallic_ores; htc:grp_metals_semi_finished	minerals metals manufactures
+265876	Coleraine Cork	6505		0				
+326	Sulfuric Acid	6397		0				
+785	Mica	6343	exact	1	htc:1629	Mica	htc:grp_industrial_minerals	minerals metals manufactures
+717	Lignite	6103		0				
+1260	Maple	5950	head	2	htc:0079; htc:1644	Maple Sugar; Maple Syrup	htc:grp_sugars_sweeteners	food and drink
+1310	La Crosse (Grape)	5939		0				
+1239	Bass (Fish)	5927	exact	1	htc:2014	Bass	htc:grp_fish_seafood	food and drink
+1597	Aniline	5924	exact	1	htc:0587	Aniline	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+595	Blubber	5909	exact	1	htc:0250	Train or Blubber (Whale Oils)	htc:grp_marine_oils	oils fats waxes
+192	Lead Ore	5794	exact	1	htc:0258	Lead Ore	htc:grp_metallic_ores	minerals metals manufactures
+867	Carbon (Fiber)	5767		0				
+735	Perry	5758		0				
+68351	West Ham	5705		0				
+3924	Cod	5693	exact	2	htc:0431; htc:0752	Codfish; Fish	htc:grp_fish_seafood	food and drink
+2439	Rep (Fabric)	5681		0				
+332	Graphite	5651	exact	2	htc:0130; htc:1267	Plumbago; Lead Black	htc:grp_industrial_minerals	minerals metals manufactures
+596	Camel	5603	head	1	htc:0818	Hair	htc:grp_animal_fibres	fibres textiles
+1691	Coal Tar	5532	head	1	htc:0756	Coal Tar Dyes Unenumerated	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+149	Gastropod Shell	5501		0				
+163	Olive Oil	5487	exact	1	htc:0172	Olive Oil	htc:grp_vegetable_oils	oils fats waxes
+525	Raw Silk	5476		0				
+601	Parchment	5461	exact	1	htc:led_parchment	Parchment	htc:grp_tanned_leather	hides skins tanning
+682	Cherry	5428	head	1	htc:1001	Pimento	htc:grp_spices_condiments	food and drink
+1445	Colt (Horse)	5420		0				
+3245	Borax	5419	exact	1	htc:1115	Borax	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+665	Stearin	5408	exact	1	htc:0910	Stearine	htc:grp_animal_fats_tallow	oils fats waxes
+384	Clove	5357	exact	1	htc:0573	Spices Cloves	htc:grp_spices_condiments	food and drink
+358	Fodder	5234		0				
+419	Walnut	5229	exact	1	htc:0600	Walnuts	htc:grp_fruits_nuts_vegetables	food and drink
+290728	Runcorn Rye	5174		0				
+675	Valonia	5168	exact	1	htc:0132	Valonia	htc:grp_vegetable_tannins	hides skins tanning
+603	Copra	5149	exact	1	htc:doc_copperah	Copperah	htc:grp_oilseeds	oils fats waxes
+1443	Rose Madder	5115		0				
+443	Elaeis Guineensis	5056	exact	3	htc:0181; htc:1471; htc:1875	Palm Oil; Palm Oil Unrefined; Palm Oil Refined	htc:grp_vegetable_oils	oils fats waxes
+1440	Dyeing	5012		0				
+1615	Tapestry	5011	head	1	htc:led_tapes_and_tapestry	Tapes and Tapestry	htc:grp_woven_fabrics_apparel	fibres textiles
+712	Gutta-Percha	5004		0				
+683	Peach	4974		0				
+602	Rabbit Fever (Film)	4948		0				
+4031	Woolen	4937	exact	1	htc:1064	Woolens	htc:grp_woven_fabrics_apparel	fibres textiles
+668	Warp (Weaving)	4905		0				
+684	White Lead	4873	exact	1	htc:1683	Painters Colours and Pigments White Lead	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+743	Poi (Food)	4871		0				
+401	Pea	4855	exact	1	htc:0006	Peas	htc:grp_pulses_legumes	food and drink
+457	Spermaceti	4855	exact	1	htc:0849	Spermaceiti or Head Matter (Whale Oils)	htc:grp_marine_oils	oils fats waxes
+161	Cotton Flock	4763		0				
+1753	Wheat Flour	4760		0				
+201	Elephant	4751	head	1	htc:0609	Elephants Teeth	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+754	Coypu	4705	exact	1	htc:0582	Skins Furs Pelts Nutria	htc:grp_furs_marine_pelts	hides skins tanning
+529	Haematoxylum Campechianum	4673	exact	1	htc:0096	Dye Woods Logwood	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+445	Catechu	4655	exact	1	htc:0275	Cutch	htc:grp_vegetable_tannins	hides skins tanning
+144493	Dublin Cork	4581		0				
+490	Cochineal	4531	exact	1	htc:0118	Cochineal	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+410	Solid Black (Chicken Plumage)	4512		0				
+1605	Esparto	4472	head	1	htc:0822	Esparto and other Vegetable Fibres for making Paper	htc:grp_bast_plant_fibres	fibres textiles
+259	Scarlet (Cloth)	4432		0				
+801	Cotton Seed	4421	exact	1	htc:0367	Cotton Seeds	htc:grp_oilseeds	oils fats waxes
+3546	Salo (Food)	4381		0				
+1777	Buckwheat	4290	exact	1	htc:0463	Buckwheat	htc:grp_cereals_grains	food and drink
+303379	Broad Stuffs	4272		0				
+605	Yam (Vegetable)	4264	exact	1	htc:doc_yam	Yam	htc:grp_fruits_nuts_vegetables	food and drink
+1708	Sheet Metal	4251		0				
+672	Press Cake	4249		0				
+184	Sable	4211	exact	1	htc:0662	Skins Furs Pelts Sable	htc:grp_furs_marine_pelts	hides skins tanning
+638	Tomato	4205	exact	1	htc:1102	Tomatoes	htc:grp_fruits_nuts_vegetables	food and drink
+269909	Essex Flint	4197		0				
+347	Berry	4176		0				
+333	Aframomum Melegueta	4152	exact	1	htc:doc_grains_of_paradise	Grains of paradise	htc:grp_spices_condiments	food and drink
+246	Nutmeg	4120	exact	1	htc:0618	Spices Nutmegs	htc:grp_spices_condiments	food and drink
+479	Grape	4098	exact	1	htc:0673	Grapes	htc:grp_fruits_nuts_vegetables	food and drink
+444	Sago	4092	exact	1	htc:0699	Sago	htc:grp_cereals_grains	food and drink
+2334	Naphtha	4045	exact	1	htc:1216	Naphtha	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+1099	Mustard Seed	4024	exact	1	htc:1231	Mustard Seeds	htc:grp_spices_condiments	food and drink
+1199	Cotton Wool	3975	exact	1	htc:0308	Wool Cotton	htc:grp_bast_plant_fibres	fibres textiles
+489	Dye Stuffs	3954	head	5	htc:0054; htc:0541; htc:0765; htc:0852; htc:led_dye_stuffs_and_substances_for_tanning_unenumerated	Dye Stuffs Unenumerated; Dye Stuffs and Substances used in Tanning Extracts; Dye Stuffs Bark; Dye Stuffs Alizarine and Alizarine Dyes; Dye-stuffs and Substances for Tanning, unenumerated	htc:grp_natural_dyestuffs; htc:grp_vegetable_tannins	botanicals dyes chemicals
+506	Roe	3942		0				
+3999	Emery (Mineral)	3916	exact	1	htc:1602	Stones Emery Stones	htc:grp_industrial_minerals	minerals metals manufactures
+746	Cassia (Legume)	3905		0				
+1700	Ochre	3901	exact	1	htc:1023	Mineral Pigment Iron Oxides Ochres &c	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+237	Solid White (Chicken Plumage)	3880		0				
+887	Iron Pyrites	3850		0				
+932	Resin	3849		0				
+3697	Plaice	3810		0				
+425	Coral	3787	exact	1	htc:1955	Coral	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+1535	Beetroot	3771		0				
+1361	Knubs	3749	exact	1	htc:0281	Silk Knobs or Husks and Waste	htc:grp_animal_fibres	fibres textiles
+286	Pear (Color)	3721		0				
+194035	Belfast Cork	3718		0				
+398	Rendering (Animals)	3712		0				
+701	Cinchona	3636	exact	1	htc:0199	Bark Peruvian	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+3468	Haddock	3612		0				
+397133	Paraguay Whale	3594		0				
+798	Rosin	3483	exact	1	htc:0562	Rosin	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+4987	Delaware (Grape)	3439		0				
+299	Flannel	3418	exact	1	htc:1289	Woollen and Worsted Manufactures Flannels	htc:grp_woven_fabrics_apparel	fibres textiles
+760	Aster (Genus)	3391		0				
+3454	Naval Stores	3378		0				
+2326	Shellac	3370	exact	1	htc:0983	Gum Lac	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+1572	Kino (Gum)	3366	exact	1	htc:doc_kino	Kino	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+66813	Proof Spirits	3340		0				
+1746	Fern	3336		0				
+1916	Sealskin	3308		0				
+550	Bos	3299		0				
+488	Liquorice	3279	exact	1	htc:0695	Liquorice	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+1538	Tilia	3275	exact	1	htc:0139	Wood and Timber Basswood Butternut and Hickory	htc:grp_hewn_round_timber	forestry timber
+1276	Strawberries	3274	head	1	htc:1562	Strawberries Raw	htc:grp_fruits_nuts_vegetables	food and drink
+368	Yeast	3268	exact	1	htc:0919	Yeast	htc:grp_customs_residuals	unclassified residuals
+3346	Ingot	3265		0				
+14658	Holy Wood	3262		0				
+505	Palm Oil	3246	exact	1	htc:0181	Palm Oil	htc:grp_vegetable_oils	oils fats waxes
+770	Beet Sugar	3223	exact	1	htc:0776	Sugar Unrefined Beetroot	htc:grp_sugars_sweeteners	food and drink
+554	Peanut	3205	exact	1	htc:1391	Nuts and Kernels Ground Nuts	htc:grp_oilseeds	oils fats waxes
+507	Chebulic Myrobalan	3192		0				
+417	Chestnut	3189	exact	1	htc:1234	Chesnuts	htc:grp_fruits_nuts_vegetables	food and drink
+22021	Zinc Ore	3179	exact	1	htc:0427	Zinc Ore	htc:grp_metallic_ores	minerals metals manufactures
+875	Bice	3166		0				
+2095	Grist	3147		0				
+359	Elk	3132	head	1	htc:0818	Hair	htc:grp_animal_fibres	fibres textiles
+1733	Sisal	3114	head	1	htc:doc_sisal_hemp	Sisal Hemp	htc:grp_bast_plant_fibres	fibres textiles
+2392	Eragrostis Tef	3109		0				
+268900	Rochester Rye	3092		0				
+906	Diamond (Gemstone)	3071	exact	1	htc:1554	Precious Stones Diamonds	htc:grp_industrial_minerals	minerals metals manufactures
+460	Soybean	3032	exact	1	htc:doc_soy_bean	Soy Bean	htc:grp_oilseeds	oils fats waxes
+5413	St. Gall	3016		0				
+240	Millet	3007	exact	1	htc:1068	Millet Seeds	htc:grp_cereals_grains	food and drink
+1779	Sheepskin	2995	exact	2	htc:0092; htc:0441	Sheep's Pelts; Sheep Skins	htc:grp_furs_marine_pelts; htc:grp_raw_hides_skins	hides skins tanning
+3839	Aluminium	2990	exact	1	htc:doc_aluminium	Aluminium	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+2318	Sumac	2986	exact	1	htc:0109	Shumach	htc:grp_vegetable_tannins	hides skins tanning
+1413	India Rubber	2975	exact	1	htc:0142	India Rubber	htc:grp_latexes_elastic_gums	botanicals dyes chemicals
+5323	Hey Wood	2965		0				
+499	Ostrich	2959	head	2	htc:0247; htc:1482	Feathers; Feathers Ostrich	htc:grp_animal_fibres	fibres textiles
+296	Gall	2946	exact	1	htc:0072	Galls	htc:grp_vegetable_tannins	hides skins tanning
+1018	Chicken (Food)	2942		0				
+3361	Moose	2923	head	2	htc:1965; htc:2045	Moose Deer; Moose Deer Heads and Horns	htc:grp_customs_residuals; htc:grp_fertilizers_animal_materials	unclassified residuals
+3039	Cotton Yarns	2919	exact	1	htc:0494	Cotton Yarn	htc:grp_yarns_cordage	fibres textiles
+5139	Asiatic Turkey	2908		0				
+587	Oil Seed	2902	exact	1	htc:1504	Oil Seed	htc:grp_vegetable_oils	oils fats waxes
+3869	Freshwater Whitefish	2882		0				
+10212	Yellow Metal	2878		0				
+641	Coronation (Grape)	2858		0				
+316	Rose Oil	2855		0				
+1772	Sturgeon	2840		0				
+2312	Gelatine	2834		0				
+6181	Alberta (Plant Genus)	2833		0				
+22358	Table Salt	2828	exact	1	htc:0257	Salt	htc:grp_industrial_minerals	minerals metals manufactures
+264	Dill	2822		0				
+995	Talc	2813	exact	1	htc:0920	Mica Talc etc	htc:grp_industrial_minerals	minerals metals manufactures
+10175	Royal Horse	2796		0				
+1074	Urinary Bladder	2793		0				
+2130	Vellum	2768	exact	1	htc:led_vellum	Vellum	htc:grp_tanned_leather	hides skins tanning
+3603	Hake	2768		0				
+1342	Pimento	2730	exact	1	htc:1001	Pimento	htc:grp_spices_condiments	food and drink
+1532	Cornmeal	2722	exact	1	htc:0709	Maize or Indian Corn Meal	htc:grp_cereals_grains	food and drink
+164	Tais	2718		0				
+137	Fera (Fish)	2712		0				
+1050	Amber	2706	exact	1	htc:doc_amber	Amber	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+1937	Sponge	2705	exact	1	htc:0420	Sponge	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+268071	Derby Devon	2699		0				
+1288	Tin Ore	2693	exact	1	htc:0457	Tin Ore	htc:grp_metallic_ores	minerals metals manufactures
+783	Cereal	2686		0				
+73484	Worsted Stuffs	2678	head	2	htc:0837; htc:1358	Worsted Stuffs of Wool mixed with other Materials; Worsted Stuffs all Wool	htc:grp_woven_fabrics_apparel	fibres textiles
+1904	Mussel	2635		0				
+439	Gray Wolf	2602		0				
+3840	Shell Fish	2551	head	2	htc:1053; htc:1552	Shell Fish Other sorts; Shell fish all sorts	htc:grp_fish_seafood	food and drink
+679	Vermillion	2541	exact	1	htc:1765	Vermillion	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+502	Temperature (Meat)	2501		0				
+427	Crape	2499		0				
+343	Crest (Feathers)	2496		0				
+2690	Southern Whale	2447		0				
+1611	Wood Pulp	2441		0				
+255	Ivy	2429		0				
+387	Tin(Iv) Sulfide	2420		0				
+581	Perch	2412		0				
+4242	Sardine	2406	exact	1	htc:2003	Sardine	htc:grp_fish_seafood	food and drink
+2654	Silver Fox	2404	exact	1	htc:0844	Skins Furs Pelts Fox Silver	htc:grp_furs_marine_pelts	hides skins tanning
+10501	Wheatmeal	2402		0				
+646	Gauze	2401	head	1	htc:led_gauze_of_thread	Gauze of Thread	htc:grp_woven_fabrics_apparel	fibres textiles
+1421	Platinum	2391	head	1	htc:1258	Platinum wrought or unwrought	htc:grp_metals_semi_finished	minerals metals manufactures
+821	Tapioca	2388	exact	1	htc:0960	Tapioca	htc:grp_cereals_grains	food and drink
+8045	Seed Oil	2333	exact	1	htc:0790	Seed Oil	htc:grp_vegetable_oils	oils fats waxes
+520	Tooth	2311	head	1	htc:led_hair_powder_and_tooth_powder	Hair Powder and Tooth Powder	htc:grp_waxes_soap_candles	oils fats waxes
+4538	Stallion	2298	exact	1	htc:0616	Stallions	htc:grp_draft_animals	livestock fodder
+1348	Linen Yarn	2287	exact	1	htc:0370	Linen Yarn	htc:grp_yarns_cordage	fibres textiles
+17381	Red Lead	2271		0				
+901	Salt Fish	2242		0				
+4703	Bar Iron	2224		0				
+3457	Naturalisation (Biology)	2223		0				
+815	Fish Oil	2211	exact	1	htc:0157	Fish Oil	htc:grp_marine_oils	oils fats waxes
+294294	Dyed Yarn	2186		0				
+593	Coffea Liberica	2180		0				
+190	Ebony	2178	exact	1	htc:1134	Wood and Timber Hardwoods Ebony	htc:grp_hewn_round_timber	forestry timber
+681	Fruit Trees	2168		0				
+514	Turtle	2159	exact	1	htc:0752	Fish	htc:grp_fish_seafood	food and drink
+3523	Laver (Seaweed)	2149		0				
+346359	Scindo Madras	2141		0				
+1042	Farina (Food)	2139		0				
+2051	Shad	2134	exact	1	htc:1587	Shad	htc:grp_fish_seafood	food and drink
+315	Ghee	2127	exact	1	htc:0002	Butter	htc:grp_dairy_eggs	food and drink
+1924	Kangaroo	2090		0				
+338	Onion	2086	exact	1	htc:0154	Onions	htc:grp_fruits_nuts_vegetables	food and drink
+1386	Nage (Food)	2081		0				
+692	Whale Meat	2078		0				
+140482	Woollen Stuffs	2077		0				
+9012	Crown Timber	2068		0				
+2425	Mink	2066	head	1	htc:0406	Mink Furs	htc:grp_furs_marine_pelts	hides skins tanning
+321	Muslin	2060		0				
+275	Spice	2049	head	1	htc:2060	Spice of all Other Kinds	htc:grp_spices_condiments	food and drink
+3647	Halibut	2043	head	4	htc:0972; htc:1186; htc:2053; htc:2054	Halibut Fresh; Halibut Pickled; Halibut Dry Salted; Halibut Smoked	htc:grp_fish_seafood	food and drink
+350	Bamboo	2039		0				
+497	Sugar Cane	2024	exact	1	htc:0360	Sugar	htc:grp_sugars_sweeteners	food and drink
+3016	Hematite	2017	exact	1	htc:0196	Iron Ore Including Chrome	htc:grp_metallic_ores	minerals metals manufactures
+647	Mesh	2015		0				
+635	Carp	2009		0				
+2299	Hessian (Cloth)	2008	exact	1	htc:0825	Jute Manufactures	htc:grp_woven_fabrics_apparel	fibres textiles
+329267	Hawarden Hay	1999		0				
+2403	Beeswax	1995	exact	1	htc:0129	Bees Wax	htc:grp_waxes_soap_candles	oils fats waxes
+705	Arrowroot	1987	exact	1	htc:0451	Arrowroot	htc:grp_cereals_grains	food and drink
+3866	Coal Oil	1979		0				
+354	Pineapple	1977		0				
+816	Oakum	1973	exact	1	htc:1086	Oakum	htc:grp_yarns_cordage	fibres textiles
+20001	Good Hop	1968		0				
+494	Vanilla	1966	exact	1	htc:doc_vanilla	Vanilla	htc:grp_spices_condiments	food and drink
+2099	Sesame	1960	exact	1	htc:doc_sesame	Sesame	htc:grp_oilseeds	oils fats waxes
+4731	Malt Spirits	1956		0				
+753	Feather	1956	exact	1	htc:0247	Feathers	htc:grp_animal_fibres	fibres textiles
+363263	Scindc Madras	1953		0				
+4054	Cane Juice	1940		0				
+420	Tiger	1932		0				
+272699	Chipping Norton	1922		0				
+794	Cast Iron	1893		0				
+245	Banana	1893	exact	1	htc:1326	Bananas	htc:grp_fruits_nuts_vegetables	food and drink
+1917	Pollock	1892		0				
+3879	Silver Ore	1892	exact	1	htc:0491	Silver Ore	htc:grp_metallic_ores	minerals metals manufactures
+4357	Pig Lead	1883		0				
+2647	Merino	1881		0				
+1762	Goatskin	1875		0				
+2221	Kerosene Oil	1873		0				
+3844	Pine Timber	1837		0				
+1827	Willow	1816	head	1	htc:1411	Willows and Rods for making Baskets	htc:grp_glass_ceramics_paper_woodware	minerals metals manufactures
+306	Benzoin Resin	1814	exact	1	htc:1599	Gum Benzoin	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+158367	Leeds Leek	1806		0				
+1327	Privy Seal	1761		0				
+3880	Isabella (Grape)	1755		0				
+281	Crataegus Monogyna	1750		0				
+1801	Pony	1749		0				
+1593	Copal	1744	exact	1	htc:0860	Gum Copal	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+484	Rhubarb	1743	exact	1	htc:0682	Rhubarb	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+4783	Hickory	1730	exact	1	htc:1272	Hickory	htc:grp_hewn_round_timber	forestry timber
+284193	Gibraltar Malt	1727		0				
+536	Cantharidin	1716		0				
+3471	Clam	1711	head	1	htc:1012	Clams or other	htc:grp_fish_seafood	food and drink
+1362	Cane Sugar	1703		0				
+592	Mineral Oil	1701	exact	1	htc:1114	Mineral Oil	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+512	Tragacanth	1701	exact	1	htc:1758	Gum Tragacanth	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+680	Mora (Plant)	1695		0				
+1462	Oil Seeds	1688	exact	1	htc:1504	Oil Seed	htc:grp_vegetable_oils	oils fats waxes
+881	Balsam	1686	exact	1	htc:0143	Balsam	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+1680	Brill (Fish)	1684		0				
+3992	Sole Leather	1682		0				
+4128	St. Martin	1672		0				
+11236	Manganese Ore	1671	exact	1	htc:0299	Manganese Ore	htc:grp_metallic_ores	minerals metals manufactures
+1086	Veal	1663		0				
+1406	Grit (Grain)	1662		0				
+380	Pap (Food)	1659		0				
+255152	Lemon Lemon	1653		0				
+897	Morus (Plant)	1651		0				
+323	Chaff	1636		0				
+146157	Calcutta Madras	1624		0				
+709	Cinnamomum Cassia	1616		0				
+12893	Sulphur Ore	1609		0				
+339	Cabbage	1608		0				
+204	Witch (Righteye Flounder)	1594		0				
+117980	National Hide	1590		0				
+288520	Bridgwater Chard	1586		0				
+4282	Seed Grain	1567		0				
+1516	Lime Juice	1561		0				
+3003	Potassium Bitartrate	1558		0				
+277095	Total Silk	1555		0				
+16674	Cod Liver	1547	head	1	htc:0431	Codfish	htc:grp_fish_seafood	food and drink
+2514	Smelt (Fish)	1541		0				
+956	Sahara Desert (Ecoregion)	1524		0				
+4032	Condensed Milk	1518		0				
+9839	British Spirits	1514		0				
+255135	Waterford Cork	1509		0				
+270686	Limerick Cork	1502		0				
+4912	Fir Timber	1498		0				
+367	Turnip	1494	exact	1	htc:1379	Turnips	htc:grp_fruits_nuts_vegetables	food and drink
+5110	London Cork	1489		0				
+4230	List Of Moths Of Canada (Bombycidae)	1486		0				
+278125	Cootehill Cork	1485		0				
+2019	Rubble	1476		0				
+3350	Carat (Purity)	1471		0				
+10662	Rock Salt	1470		0				
+11237	Olive Oil	1452	exact	1	htc:0172	Olive Oil	htc:grp_vegetable_oils	oils fats waxes
+1909	Reindeer	1447		0				
+9911	Wrought Iron	1446	head	1	htc:1049	Wrought Iron Tubes and Pipes	htc:grp_metals_semi_finished	minerals metals manufactures
+2253	Ammonium Sulfate	1440		0				
+933	Anchovy (Food)	1440		0				
+2302	Alizarine	1438	exact	1	htc:0852	Dye Stuffs Alizarine and Alizarine Dyes	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+402	Amethyst	1433		0				
+453	Agate	1431	exact	1	htc:doc_agate	Agate	htc:grp_industrial_minerals	minerals metals manufactures
+9042	Seal Skins	1430	head	2	htc:0184; htc:1127	Seal Skins Undressed; Seal Skins Dressed	htc:grp_furs_marine_pelts	hides skins tanning
+40184	Total Iron	1428		0				
+425866	Republic Whale	1426		0				
+4197	Iru (Food)	1425		0				
+2246	Limonite	1415	exact	1	htc:1023	Mineral Pigment Iron Oxides Ochres &c	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+11218	United States Oil	1415		0				
+24144	Ingot Tin	1413		0				
+872	Horned Cattle	1412	exact	1	htc:0027	Horned Cattle	htc:grp_live_food_animals	livestock fodder
+1385	Amba (Condiment)	1411		0				
+1573	Cocaine	1409	exact	1	htc:doc_cocaine	Cocaine	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+774	Woollen Yarn	1408	exact	1	htc:1582	Woollen Yarn	htc:grp_woven_fabrics_apparel	fibres textiles
+378	Baryte	1407	exact	1	htc:2049	Barytes	htc:grp_industrial_minerals	minerals metals manufactures
+276381	Daviot Deer	1396		0				
+732	Cocoa Nut	1386	exact	1	htc:0843	Cocoa nuts	htc:grp_fruits_nuts_vegetables	food and drink
+5109	Sheep Skins	1380	exact	1	htc:0441	Sheep Skins	htc:grp_raw_hides_skins	hides skins tanning
+431	Isinglass	1378	exact	1	htc:0290	Isinglass	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+269930	Captured Negroes	1364		0				
+3922	Musquash	1352	exact	1	htc:0222	Skins Furs Pelts Musquash	htc:grp_furs_marine_pelts	hides skins tanning
+271190	Ionian Islands Turkey	1347		0				
+9212	West Cork	1342		0				
+2126	Sawyer	1341		0				
+1356	Jute Yarn	1336	exact	1	htc:0882	Jute Yarn	htc:grp_yarns_cordage	fibres textiles
+174316	St Martins	1336		0				
+9111	Drill Shed	1334		0				
+747	Beta (Plant)	1323		0				
+4171	Kemp (Wool)	1322		0				
+145660	Furniture Stuffs	1322		0				
+463	Vegetable Oils	1321		0				
+281271	Mixed Stuffs	1320		0				
+1701	Cockle (Bivalve)	1317		0				
+3340	Jasper	1315		0				
+962	Strawberry	1307		0				
+149698	Total Sheep	1303		0				
+1756	Red Pine	1296	exact	1	htc:0218	Red Pine	htc:grp_hewn_round_timber	forestry timber
+729	Ume	1288		0				
+1739	Soot	1281		0				
+4250	Silver Lead	1276		0				
+762	Cocoa Nuts	1275	exact	1	htc:0843	Cocoa nuts	htc:grp_fruits_nuts_vegetables	food and drink
+1397	Uncaria Gambier	1272	exact	1	htc:0355	Gambier	htc:grp_vegetable_tannins	hides skins tanning
+275063	Total Barley	1270		0				
+1034	Redwood	1264		0				
+182391	Fleet Wood	1262		0				
+1358	Oilcloth	1258	exact	1	htc:1491	Oil Cloth	htc:grp_woven_fabrics_apparel	fibres textiles
+3856	Icing (Food)	1258		0				
+151959	Total Tea	1257		0				
+263636	Good Hops	1257		0				
+302203	Chapel-En-Le-Frith Chard	1253		0				
+4017	Larix Laricina	1251	exact	2	htc:0307; htc:0663	Tamarack; Timber Tamarac	htc:grp_hewn_round_timber	forestry timber
+795	Raw Cotton	1251	exact	1	htc:0308	Wool Cotton	htc:grp_bast_plant_fibres	fibres textiles
+4668	Salt Meat	1250		0				
+3333	Copper(Ii) Sulfate	1241		0				
+121058	Dead Meat	1237		0				
+442	Plume (Feather)	1229		0				
+1245	Senna (Plant)	1222	exact	1	htc:0683	Senna	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+879	Pitch Pine	1221		0				
+5196	Weft	1214		0				
+4519	Prunella (Plant)	1203		0				
+263578	Nottingham Oxford	1201		0				
+3341	Concord (Grape)	1197		0				
+153223	Total Salt	1195		0				
+565	Serge	1195		0				
+179319	Total Cotton	1188		0				
+1004	Chondrus Crispus	1188		0				
+151963	Total Fruit	1181		0				
+139044	Old Ham	1179		0				
+261717	North Salt	1168		0				
+468	Musk	1167	exact	1	htc:doc_musk	Musk	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+772	William Champion (Metallurgist)	1164		0				
+3461	Bengal Madras	1162		0				
+2497	Emu	1157		0				
+11358	Pinchbeck (Alloy)	1156		0				
+11331	Mineral Water	1152	exact	1	htc:0904	Mineral water	htc:grp_alcoholic_beverages	food and drink
+4180	Calypso (Orchid)	1149		0				
+944	Manna	1146	exact	1	htc:1831	Manna	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+355	Pam (Cooking Oil)	1146		0				
+348334	Lagos Gold	1146		0				
+18083	Northern Whale	1145		0				
+4362	Water Lime	1144		0				
+4028	Squid (Food)	1142		0				
+278440	Russia Hides	1134	exact	1	htc:0060	Hides	htc:grp_raw_hides_skins	hides skins tanning
+1023	Shrimp (Food)	1133		0				
+137696	And Gums	1130		0				
+24492	Ingot Copper	1121		0				
+18141	Galvanized Iron	1117		0				
+4244	Cod Fish	1117		0				
+3011	Rape Seed	1110	exact	1	htc:0231	Seeds Rape	htc:grp_oilseeds	oils fats waxes
+122507	Total Grain	1108		0				
+1946	Alabaster	1106	exact	1	htc:doc_alabaster	Alabaster	htc:grp_industrial_minerals	minerals metals manufactures
+13843	Venetian Red	1105		0				
+228	Bleach	1101		0				
+4683	Hutch (Animal Cage)	1098		0				
+540	Plantain	1094	exact	1	htc:doc_plantain	Plantain	htc:grp_fruits_nuts_vegetables	food and drink
+483	Ramification (Botany)	1092		0				
+1530	Shantung (Fabric)	1091		0				
+327839	Total Jute	1090		0				
+723	Castor Oil	1089	exact	1	htc:0327	Oil Castor	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+153478	Total Gold	1087		0				
+4428	Cape Cod	1082		0				
+267296	South Salt	1075		0				
+790	Rattan	1074	exact	1	htc:1143	Canes Rattans not Ground	htc:grp_customs_residuals	unclassified residuals
+248256	Co. Cork	1066		0				
+1622	Raisin	1064	exact	1	htc:0178	Raisins	htc:grp_fruits_nuts_vegetables	food and drink
+374684	Leone Gold	1056		0				
+9641	Pulp Wood	1056		0				
+295398	Ledbury Leek	1055		0				
+4227	Semolina	1052		0				
+12509	Worsted Yarn	1052	head	1	htc:1395	Worsted Yarn Combed	htc:grp_yarns_cordage	fibres textiles
+1603	Oak Bark	1051	exact	1	htc:1335	Bark for Tanning Oak	htc:grp_vegetable_tannins	hides skins tanning
+4690	Cotton Mill	1051		0				
+24145	Sheet Zinc	1050		0				
+287	Barilla	1050	exact	1	htc:0780	Barilla	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+25912	Broken Orange	1048		0				
+1845	Turbot	1046		0				
+1292	Pine Tar	1046	exact	1	htc:0207	Tar	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+713	Dyewoods	1043		0				
+346	Turmeric	1042	exact	1	htc:1377	Turmeric	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+342	Celery	1042	exact	1	htc:doc_celery	Celery	htc:grp_fruits_nuts_vegetables	food and drink
+3878	Harewood (Material)	1042		0				
+340	Parsley	1041		0				
+582	Moire (Fabric)	1040		0				
+1133	Garlic	1038		0				
+1725	Acetic Acid	1036	exact	1	htc:1692	Chemical Manufactures Acetic Acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+2310	Sugar Beet	1035	exact	1	htc:0776	Sugar Unrefined Beetroot	htc:grp_sugars_sweeteners	food and drink
+1038	Cambric	1030		0				
+4623	Gold Ore	1029	head	1	htc:0559	Gold Ore of, or Ore of which the greater part in Value is Gold	htc:grp_metallic_ores	minerals metals manufactures
+1527	Tuber	1028		0				
+9835	Sheet Copper	1027		0				
+75872	Foreign Spirits	1026		0				
+106912	Ingot Zinc	1022		0				
+687	Monkey	1021		0				
+151954	Total Coffee	1019		0				
+336882	Peninsula Madras	1017		0				
+5097	Pine Lumber	1014		0				
+6308	Seed Potatoes	1013		0				
+1287	Opal	1011		0				
+2453	Malwa Opium	1011		0				
+696	Leopard	1010		0				
+307982	Total Flour	1007		0				
+563	Rosewood	1003	exact	1	htc:1205	Wood and Timber Hardwoods Rosewood	htc:grp_hewn_round_timber	forestry timber
+15274	Britannia Metal	1001		0				
+2079	Wether	999		0				
+264900	South Cork	987		0				
+820	Ramie	985	exact	1	htc:doc_rhea	Rhea	htc:grp_bast_plant_fibres	fibres textiles
+269	Agar	985		0				
+1821	Black Jack (Fish)	979		0				
+21626	Royal Tar	975		0				
+10266	Manufactured Tobacco	974		0				
+888	Shortening	968		0				
+1215	Marmalade	965	exact	1	htc:0928	Marmalade	htc:grp_sugars_sweeteners	food and drink
+3234	Potato Flour	964	exact	1	htc:1778	Potato Flour	htc:grp_cereals_grains	food and drink
+1369	Heather (Fabric)	953		0				
+18235	And Steel	952		0				
+10213	Raw Hides	951		0				
+5380	Mush (Cornmeal)	949		0				
+17106	And Timber	947		0				
+273794	East Ham	934		0				
+461	Tartaric Acid	932	exact	1	htc:1142	Tartaric Acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+940	Canary Seed	930	exact	1	htc:1792	Canary Seeds	htc:grp_oilseeds	oils fats waxes
+151905	Total Fish	927		0				
+3418	China Tea	927		0				
+295407	Ruthin Rye	924		0				
+722	Eucalyptus	923	head	3	htc:doc_blue_gum; htc:doc_jarrah; htc:doc_karri	Blue Gum; Jarrah; Karri	htc:grp_hewn_round_timber	forestry timber
+3501	Precious Metal	923		0				
+23625	Grain Spirits	923		0				
+3472	Henna	922		0				
+386	Twill	922		0				
+4176	Fur Seals	921		0				
+21984	Peas Beans	920		0				
+1048	Tannin	920		0				
+1561	Gentiana	919		0				
+3306	Mastic (Plant Resin)	918	exact	1	htc:1538	Gum Mastic	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+510	Nitric Acid	916	exact	1	htc:doc_nitric_acid	Nitric acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+4870	Italia (Grape)	915		0				
+1377	Ottoman (Textile)	914		0				
+111138	Veined Marble	908		0				
+1064	Apricot	902	head	1	htc:1307	Apricots and Peaches Raw	htc:grp_fruits_nuts_vegetables	food and drink
+280068	Bozal Negroes	900		0				
+354895	Cardiff Cork	899		0				
+288731	Crickhowell Hay	899		0				
+132175	Total Wheat	897		0				
+31930	Nova Scotia Steel	894		0				
+1883	Suet	892		0				
+331796	Total Molasses	892		0				
+5771	Flower Roots	884		0				
+271576	El Ham	883		0				
+4930	Antimony Ore	879	exact	1	htc:0911	Antimony Ore	htc:grp_metallic_ores	minerals metals manufactures
+1326	Public Seal	877		0				
+1584	Cotton Seed	872	exact	1	htc:0367	Cotton Seeds	htc:grp_oilseeds	oils fats waxes
+275069	Dover Rye	872		0				
+1834	First Fruits	871		0				
+14118	Chemical Manures	870		0				
+71379	Argentine Rep	869		0				
+51445	Coal Pitch	868		0				
+281723	Down Ham	868		0				
+17091	New Glasgow Iron	868		0				
+3466	Druse (Botany)	866		0				
+1268	Acacia	866	exact	2	htc:0275; htc:doc_acacia	Cutch; Acacia	htc:grp_vegetable_tannins	hides skins tanning
+1359	Wheat Barley	864		0				
+153221	Total Leather	857		0				
+574	Boric Acid	856	exact	1	htc:1487	Boracic Acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+10184	Oak Timber	856		0				
+408	Flake (Fish)	855		0				
+2660	Tea Tobacco	853		0				
+9340	Sausage	853	exact	1	htc:1432	Sausages	htc:grp_meats_provisions	food and drink
+1492	Sorghum	852	head	2	htc:doc_karri; htc:doc_texas_millet	Karri; Texas Millet	htc:grp_hewn_round_timber; htc:grp_cereals_grains	forestry timber
+1828	Knitting	849		0				
+1350	Cocoa Coffee	847		0				
+590	Seed Oils	847	exact	1	htc:0790	Seed Oil	htc:grp_vegetable_oils	oils fats waxes
+65514	Tie Rods	845		0				
+295400	West Firle West Ham	845		0				
+4398	Calvados (Brandy)	843		0				
+428	Coca	838	exact	1	htc:doc_coca	Coca	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+74560	Woven Hair	836		0				
+291614	Blue Pits	830		0				
+685	Hyacinth (Plant)	828		0				
+288255	Market Bos	827		0				
+158372	Seven Oaks	826		0				
+18586	Sea Cow	825		0				
+437632	Dyed Yam	824		0				
+4429	Nova Scotia Coal	824		0				
+422	Porphyry (Geology)	820		0				
+4787	Chert	820		0				
+9039	May Flower	819		0				
+2411	Safflower	813	exact	1	htc:0339	Safflower	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+516	Basil	811	exact	1	htc:doc_basil	Basil	htc:grp_hewn_round_timber	forestry timber
+780	Beetroot Sugar	808		0				
+578	Whale Oil	806	exact	1	htc:0250	Train or Blubber (Whale Oils)	htc:grp_marine_oils	oils fats waxes
+21633	Liverpool Cork	805		0				
+284614	Total Hides	805		0				
+346881	Ports Madras	802		0				
+878	Seal Oil	801		0				
+951	Goat Skins	797	exact	1	htc:0690	Goat Skins	htc:grp_raw_hides_skins	hides skins tanning
+31881	Bessemer Steel	791		0				
+394100	Soindo Madras	790		0				
+32349	Poison Iron	787		0				
+24448	Steam Coal	786		0				
+4308	Butter Cheese	785		0				
+9240	Fish Products	783		0				
+784	Magnetite	781		0				
+273099	Clonmel Cork	778		0				
+3508	Foal	777		0				
+440	Stoat	771		0				
+4615	Frieze (Textile)	769		0				
+39671	Coal Coal	766		0				
+151964	Total Tobacco	766		0				
+10242	Paraffin Wax	765		0				
+996	Aloe	763	exact	1	htc:1020	Aloes	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+39943	Wire Rods	762		0				
+4068	Yellow Ochre	762		0				
+17467	White Horse	761		0				
+328730	Galle Madras	759		0				
+312	Mango	759	exact	1	htc:doc_mango	Mango	htc:grp_fruits_nuts_vegetables	food and drink
+4139	Haricot Beans	758		0				
+5463	Ultramarine	753	exact	1	htc:0564	Ultramarine	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+288557	Ryde Rye	750		0				
+528	Linseed Oil	749	head	3	htc:0323; htc:1382; htc:1745	Oil Seed Cakes; Linseed Oil Pure; Linseed Oil Not Pure	htc:grp_vegetable_oils; htc:grp_fodder_oilcakes	oils fats waxes
+1809	Hoof	748	exact	1	htc:1081	Hoofs	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+4341	Sugar Molasses	748		0				
+25162	Ore Metal	746		0				
+2197	Shellfish	746		0				
+4062	Ceratonia Siliqua	746		0				
+339947	Total Cheese	745		0				
+58048	Dimension Timber	743		0				
+131703	A. S. Irving, Esq. R. D. Perry	740		0				
+10783	Manitoba Wheat	740		0				
+11805	Nickel Ore	740	exact	1	htc:1111	Nickel Ore	htc:grp_metallic_ores	minerals metals manufactures
+148027	Sea Fish	735	head	3	htc:0387; htc:0775; htc:0789	Sea Fish Unenumerated Pickled; Sea Fish Unenumerated Preserved; Sea Fish Unenumerated Fresh	htc:grp_fish_seafood	food and drink
+292957	Lambs Swine	734		0				
+699	Plumage	734		0				
+130137	Total Coal	733		0				
+266	Palm Sugar	732		0				
+266508	Cochineal Cocoa	732		0				
+799	Fish Oils	731	exact	1	htc:0157	Fish Oil	htc:grp_marine_oils	oils fats waxes
+51113	All Wool	730		0				
+2713	Raspberry	729		0				
+3644	Cranberry	726	exact	1	htc:0331	Cranberries	htc:grp_fruits_nuts_vegetables	food and drink
+20393	Cast Steel	726		0				
+264884	Warrington Wigan	723		0				
+353	Venison	723	exact	1	htc:0312	Venison	htc:grp_meats_provisions	food and drink
+421	Preservative	722		0				
+13369	Tussore	718		0				
+4672	Kersey (Cloth)	715		0				
+3882	Pearl Ashes	714	exact	1	htc:0150	Pearl Ashes	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+295918	Faversham Flint	713		0				
+2305	Piassava	712	exact	1	htc:0869	Piassava Fibre and other Fibres for Brush Making	htc:grp_bast_plant_fibres	fibres textiles
+1686	Taro	710	exact	1	htc:doc_taro	Taro	htc:grp_fruits_nuts_vegetables	food and drink
+448	Pith	707		0				
+4160	Light Horse	706		0				
+477	Citron	705	head	1	htc:led_citron_and_peel_preserved_in_salt	Citron and Peel preserved in Salt	htc:grp_fruits_nuts_vegetables	food and drink
+4556	Cured Fish	705		0				
+363141	Total Petroleum	703		0				
+2634	Gold Quartz	702		0				
+10676	Mr. Mare	702		0				
+139487	Cows Calves	700		0				
+382564	Sulphur Quicksilver	699		0				
+447555	Imitation Lard	698	exact	1	htc:1249	Imitation Lard	htc:grp_animal_fats_tallow	oils fats waxes
+3010	Clover Seed	698	exact	1	htc:0241	Clover Seeds	htc:grp_fodder_oilcakes	livestock fodder
+270439	Brain Tree	697		0				
+16814	Grant Ham	696		0				
+4447	Rabbit Skins	694	head	1	htc:0656	Rabbit Skins Undressed	htc:grp_raw_hides_skins	hides skins tanning
+4022	Milch Cows	693		0				
+5611	Apple Trees	692		0				
+694	Holly	692		0				
+610	Cassava	692	exact	1	htc:doc_cassava	Cassava	htc:grp_spices_condiments	food and drink
+32054	Canada Coals	689		0				
+17565	Paraffine Wax	688		0				
+183379	Islands Turkey	688		0				
+3724	Daphne (Plant)	687		0				
+2496	Gooseberry	687		0				
+156	Curd	687		0				
+1417	Welsh Coal	686		0				
+2338	Hominy	683		0				
+251576	Calves Sheep	683		0				
+11432	Zinc Oxide	682	head	1	htc:1352	Zinc Oxide or White of	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+13169	Spun Silk	682		0				
+4785	Ginseng	681	exact	1	htc:1303	Ginseng	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+949	Salt Pork	681		0				
+4883	Silk Stuffs	679		0				
+339505	Slabs Tobacco	679		0				
+152212	Total Wool	678		0				
+293546	Derby Wigan	677		0				
+65529	Canned Salmon	677		0				
+1985	Viola (Plant)	670		0				
+39266	Montreal Steel	669		0				
+17850	Birch Timber	669		0				
+3903	Juniper	668	exact	1	htc:1520	Juniper Berries	htc:grp_fruits_nuts_vegetables	food and drink
+7334	Chamois	667	head	1	htc:doc_chamois_leather	Chamois Leather	htc:grp_tanned_leather	hides skins tanning
+378771	Seed Oil	665	exact	1	htc:0790	Seed Oil	htc:grp_vegetable_oils	oils fats waxes
+272474	Hex Ham	664		0				
+434	Hazel	663		0				
+2022	Bunting (Textile)	663		0				
+4859	Rye Flour	660		0				
+598	Bantam (Poultry)	659		0				
+2633	Silver Standard	658		0				
+4155	Curry Stuffs	658	exact	1	htc:doc_curry_stuff	Curry Stuff	htc:grp_spices_condiments	food and drink
+611	Fruit Pulp	657		0				
+4957	Colla (Moth)	655		0				
+11838	Total Rubber	653		0				
+117979	Liverpool. Cork	652		0				
+1759	Indian Sugar	651		0				
+9781	White Herrings	651		0				
+402765	Assam Madras	650		0				
+73844	Total Lard	644		0				
+1886	Magnolia	643		0				
+266868	Colerainc Cork	643		0				
+5521	Beef Mutton	643		0				
+4539	Gelding	642	exact	1	htc:0533	Geldings	htc:grp_draft_animals	livestock fodder
+4157	Fustian	641		0				
+7977	Caraway	640		0				
+1112	Asparagus (Genus)	639		0				
+20301	Scrap Iron	638	exact	1	htc:0444	Scrap Iron	htc:grp_metals_semi_finished	minerals metals manufactures
+269720	Ken Mare	637		0				
+99114	Bengal Opium	636		0				
+5146	Waste Silk	636		0				
+1027	Carmine	634	exact	1	htc:doc_carmine	Carmine	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+436450	Coorg Madras	634		0				
+4203	Old Deer	631		0				
+4680	Caviar	631	exact	1	htc:doc_caviar	Caviar	htc:grp_fish_seafood	food and drink
+484438	Limestone Sandstone	630		0				
+11267	United Slate	630		0				
+132679	Sheep Lambs	625		0				
+11375	Irish Linen	624		0				
+11280	Steel Ingots	622	head	1	htc:1517	Steel Ingots Blooms Billets Slabs Sheet Bars or Tin Plate Bars	htc:grp_metals_semi_finished	minerals metals manufactures
+2433	Ngapi	622		0				
+9994	Colonial Spirits	621		0				
+3721	Pita	619		0				
+1540	Lemon Juice	617		0				
+332446	Hove Rye	617		0				
+482	Water Witch	616		0				
+4595	Calf Skins	612		0				
+289167	Presidency Madras	611		0				
+54233	Baltic Timber	610		0				
+1150	Fenugreek	610	exact	1	htc:doc_fenugreek	Fenugreek	htc:grp_spices_condiments	food and drink
+150744	Margarine Cheese	609	exact	1	htc:1668	Margarine Cheese	htc:grp_dairy_eggs	food and drink
+286490	Printed Brass	608		0				
+4529	Gibraltar Gold	607		0				
+9003	Number Gunpowder	605		0				
+15317	Punjab Madras	605		0				
+141066	Casks Wine	603		0				
+4919	Tripe	600	exact	1	htc:1641	Tripe	htc:grp_meats_provisions	food and drink
+56406	Sparkling Wine	599		0				
+16649	Loyal Orange	599		0				
+2115	Incubator (Egg)	599		0				
+4276	English Tongue	598		0				
+329258	Langport Chard	596		0				
+284455	Glasgow Cork	595		0				
+2500	Sandalwood	595		0				
+4999	European Turkey	594		0				
+1781	Deer Dance (Folk Dance)	593		0				
+415	Adjuncts	590		0				
+3073	Chica (Dye)	588		0				
+292255	Ogley Hay	588		0				
+142753	Foreign Cattle	587		0				
+190925	Unmalted Grain	587		0				
+25518	Metropolitan Cattle	587		0				
+471178	Germany Coal	586		0				
+314180	Total Tallow	586		0				
+481	Salted Fish	584		0				
+324251	Op Silk	584		0				
+26265	Black Horse	583		0				
+128408	Royal Gunpowder	583		0				
+1769	Coriander	583	exact	1	htc:doc_coriander	Coriander	htc:grp_spices_condiments	food and drink
+8934	Orcein	582		0				
+1752	Newfoundland Fish	582		0				
+622	Ripening	581		0				
+331	Crimson	581	head	1	htc:doc_carmine	Carmine	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+4630	Salt Beef	581		0				
+9440	Fresh Fish	577		0				
+304000	Bandon Cork	576		0				
+2335	Morocco Leather	575		0				
+4603	Preserved Fruits	575		0				
+515	Poke (Hawaii)	572		0				
+270685	Cork Cork	571		0				
+10587	Fur Skins	571		0				
+2431	Lacquer	570		0				
+814	Cod Liver Oil	568	exact	1	htc:0431	Codfish	htc:grp_fish_seafood	food and drink
+2859	Chicle	568	exact	1	htc:doc_chicle	Chicle	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+3047	Cumin	568	exact	1	htc:doc_cummin	Cummin	htc:grp_spices_condiments	food and drink
+3475	Locust Beans	567	exact	1	htc:1253	Locust Beans	htc:grp_pulses_legumes	food and drink
+284188	Greece Turkey	566		0				
+1056	Raw Sugar	565	exact	1	htc:0496	Raw Sugar	htc:grp_sugars_sweeteners	food and drink
+3572	Coix	563		0				
+303147	Countries Cotton	562		0				
+9584	Dry Cod	559		0				
+473	Peppermint	558	exact	1	htc:1773	Peppermint	htc:grp_customs_residuals	unclassified residuals
+138116	East Cork	557		0				
+543	Timber Trees	557		0				
+2623	China Silk	556		0				
+2698	Gold Silver	555		0				
+24952	Vark	555		0				
+2278	Gruel	554		0				
+151960	Total Tin	552		0				
+2135	Noah (Grape)	551		0				
+3940	Copper Pyrites	551		0				
+557	Para Rubber	550		0				
+276468	Antrim Cork	550		0				
+5502	Sienna	550	exact	1	htc:doc_sienna	Sienna	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+280	Cherry Blossom (Candy)	550		0				
+151953	Total Cocoa	549		0				
+40186	Total Steel	549		0				
+345324	Total Opium	548		0				
+1874	Anise	548		0				
+2400	Quail	546		0				
+421994	West Bromwich West Ham	545		0				
+4396	Soap Spirits	545		0				
+3935	Red Sandstone	545		0				
+2891	Mountain Cranberry (Arctostaphylos)	544		0				
+295447	Whittlesey Wigan	542		0				
+24112	Scotch Coal	540		0				
+1344	Cattle Sheep	540		0				
+1748	Kiang	539		0				
+279378	Total Skins	539		0				
+336	Quill	538	head	4	htc:0945; htc:0959; htc:1958; htc:1959	Quills Goose; Quills Goose and Swan; Quills Swan; Quills Unrated	htc:grp_animal_fibres	fibres textiles
+315402	County Down Cork	537		0				
+12837	Ogi (Cereal Ferment)	537		0				
+71881	Pebble Grain	535		0				
+5148	Silk Waste	535	exact	1	htc:1376	Silk Waste	htc:grp_animal_fibres	fibres textiles
+4177	Fur Seal	534		0				
+269110	Hoy Wood	534		0				
+2639	Cotton Silk	532		0				
+169191	Coal Coke	531		0				
+1409	Oil Cakes	531	exact	1	htc:0166	Oil Cake	htc:grp_fodder_oilcakes	livestock fodder
+273267	Coleraino Cork	530		0				
+831	Soya Beans	529	exact	1	htc:doc_soy_bean	Soy Bean	htc:grp_oilseeds	oils fats waxes
+290126	Carnarvon Chard	529		0				
+248632	Light Gold	528		0				
+1997	Ergot	528		0				
+364881	Torridge Camel	528		0				
+2700	Citric Acid	528	exact	1	htc:doc_citric_acid	Citric Acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+4019	Lynx	527	exact	1	htc:0520	Skins Furs Pelts Lynx	htc:grp_furs_marine_pelts	hides skins tanning
+3986	Charcoal Iron	526		0				
+11929	Ozokerite	526		0				
+51602	Cotton Flags	525		0				
+521	Zest (Ingredient)	525		0				
+1339	Tortoiseshell Material	524		0				
+337207	Apparatus Wool	524		0				
+2683	Copper Lead	523		0				
+3336	Hebe (Genus)	522		0				
+106417	Liquorice Juice	520	exact	1	htc:0832	Liquorice Juice	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+272478	Petworth Rye	520		0				
+266542	Ditto Cork	518		0				
+4993	Saye	518		0				
+943	Cinnabar	517	exact	2	htc:1765; htc:doc_cinnabar	Vermillion; Cinnabar	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+1586	Cotton Oil	514	head	1	htc:0323	Oil Seed Cakes	htc:grp_fodder_oilcakes	livestock fodder
+269477	Oak Ham	513		0				
+136467	Fruit Oranges	512		0				
+9028	Rennet	512	head	1	htc:led_rennet_and_calves_velves	Rennet and Calves' Velves	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+298521	Colcraine Cork	510		0				
+3873	Salmon Trout	509		0				
+11313	Sesamum Seed	508	exact	1	htc:doc_sesame	Sesame	htc:grp_oilseeds	oils fats waxes
+300	Phosphoric Acid	508		0				
+832	Ground Nuts	507	exact	1	htc:1391	Nuts and Kernels Ground Nuts	htc:grp_oilseeds	oils fats waxes
+5509	Kingwood (Wood)	507	exact	1	htc:doc_kingwood	Kingwood	htc:grp_hewn_round_timber	forestry timber
+2106	Cocoanut Oil	505	exact	1	htc:0625	Cocoa-nut Oil	htc:grp_vegetable_oils	oils fats waxes
+3038	New Orleans Cotton	504		0				
+485	Jalap	504	exact	1	htc:1201	Jalap	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+125477	North Cork	504		0				
+9522	Chrome Iron	504		0				
+250804	Madras Madras	504		0				
+3951	Molybdenite	503		0				
+1972	Amaranth	502		0				
+1418	Newcastle Coal	501		0				
+280138	King- Horn	501		0				
+14486	Tea Timber	500		0				
+12624	Sugar Tea	500		0				
+320053	Midland Groat	500		0				
+1902	Maple Sugar	499	exact	1	htc:0079	Maple Sugar	htc:grp_sugars_sweeteners	food and drink
+270059	Find Horn	499		0				
+9410	White Pine	499	exact	1	htc:0082	White Pine	htc:grp_hewn_round_timber	forestry timber
+131830	Corporation. Gold	496		0				
+1250	Narcissus (Plant)	496		0				
+151515	Total Flax	494		0				
+309874	Total Gum	493		0				
+269302	Bottles Wine	492		0				
+1315	Bramble	492		0				
+206	Nori	491		0				
+10359	Mess Pork	490		0				
+391813	Wardha Coal	489		0				
+2157	Ceylon Tea	489		0				
+22201	Scotia Steel	489		0				
+14493	Woodworking	488		0				
+75678	Cocoa Husks	488	head	1	htc:0833	Cocoa Husks and Shells	htc:grp_stimulant_beverages	food and drink
+648	Bombyx Mori	488		0				
+9066	Scotch Herrings	488		0				
+1473	Cinchona Bark	487	exact	1	htc:0199	Bark Peruvian	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+415366	Canada Swine	486		0				
+5071	Walnut Wood	485		0				
+274577	Armagh Cork	484		0				
+128385	London. Gold	482		0				
+35235	Royal Oak	481		0				
+272027	Wexford Cork	480		0				
+4192	Sago Flour	480		0				
+16412	Coutil	479		0				
+9034	Capelin	479		0				
+151737	Hay Wood	478		0				
+1817	Kali (Plant)	478		0				
+322131	Total Bacon	478		0				
+375364	Countries Total Tin	475		0				
+1349	Silk Yarn	475		0				
+2030	Alfalfa	475	exact	1	htc:doc_lucerne	Lucerne	htc:grp_oilseeds	oils fats waxes
+7640	Poppy Seed	475	exact	1	htc:1534	Poppy Seeds	htc:grp_oilseeds	oils fats waxes
+834	Mimosa	474	head	1	htc:doc_mimosa_bark	Mimosa Bark	htc:grp_vegetable_tannins	hides skins tanning
+346419	Seinde Madras	474		0				
+10091	Methylated Spirits	474		0				
+4739	Baize	474		0				
+440081	Countries Total Sheep	474		0				
+4745	Grass Seed	473	exact	1	htc:0462	Grass Seeds	htc:grp_fodder_oilcakes	livestock fodder
+231	Sprat	473		0				
+936	Hellebore	473	exact	1	htc:1830	Hellebore	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+1600	Caesalpinia Coriaria	473		0				
+4205	Rayon	473		0				
+283021	Husk Saltpetre	473		0				
+110218	Hemel Hemp	471		0				
+131534	Manufactured Mahogany	471		0				
+4689	Foreign Sugar	470		0				
+136959	New Deer	470		0				
+45468	Con Tin	470		0				
+152248	Total Potatoes	470		0				
+99117	Arsenical Pyrites	469		0				
+275114	Run Corn	469		0				
+4360	Dipsacus	468	exact	1	htc:1722	Teasles	htc:grp_customs_residuals	unclassified residuals
+2645	Refined Sugar	467		0				
+22593	Bull Calves	467		0				
+886	Soapstone	467	exact	1	htc:doc_steatite	Steatite	htc:grp_industrial_minerals	minerals metals manufactures
+148632	Total Eggs	467		0				
+459	Sperm Oil	463		0				
+2395	Liverpool Mercury	462		0				
+637	Tuna	462		0				
+422410	Rod Steel	462		0				
+294017	Bridgewater Chard	461		0				
+20345	Coffee Copper	459		0				
+266436	Scotch Spirits	458		0				
+170519	Brown Coal	458		0				
+1896	Myrrh	458	exact	1	htc:1702	Myrrh	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+1745	Cobble (Geology)	458		0				
+265894	Key Ham	458		0				
+31283	China Crape	457		0				
+9002	Flour Cotton	456		0				
+2191	Croton (Plant)	456	exact	1	htc:doc_croton_oil	Croton Oil	htc:grp_vegetable_oils	oils fats waxes
+12695	Wheat Wheat	455		0				
+4168	Latin Tongue	454		0				
+337683	Total Meat	454		0				
+286965	High Horn	453		0				
+4555	Tortoise Shell	452	exact	1	htc:1181	Tortoise Shell	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+2646	The Golden Fleece (Painting)	452		0				
+503	Aspen	451		0				
+11532	Ii Umber	450		0				
+9618	Raw Wool	449		0				
+865	Roux	449		0				
+110362	Norwich Mercury	449		0				
+17830	Millstone Grit	449		0				
+82321	And Pulp	448		0				
+342152	Belgium Wool	448		0				
+366171	Burma Madras	447		0				
+5389	Sloe	446		0				
+279	Triadica Sebifera	446		0				
+245478	Tons Copper	445		0				
+313090	Clonakilty Cork	445		0				
+779	Kauri Gum	444	exact	1	htc:0799	Gum Kowrie	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+304529	Claro Cork	443		0				
+6253	Fuel Oil	443		0				
+362022	Glossop Devon	443		0				
+314167	Provinces Madras	443		0				
+800	Mineral Oils	443	exact	1	htc:1114	Mineral Oil	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+288241	Burnley Burton	442		0				
+4498	Casein	442	exact	1	htc:doc_casein	Casein	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+2345	Quince	442		0				
+5188	Sea Flower	442		0				
+18446	Port Wine	442		0				
+263663	Yards Wool	440		0				
+9142	Broom Corn	439	exact	1	htc:doc_broom_corn	Broom Corn	htc:grp_bast_plant_fibres	fibres textiles
+18704	British Corn	439		0				
+18901	Berkshire Pigs	438		0				
+364569	Germany Iron	437		0				
+1183	Snipe	437		0				
+5319	Ormolu	437		0				
+17802	Square Timber	436		0				
+279396	Cambridge Camel	434		0				
+3863	Quartzite	434		0				
+939	Caper	434	exact	1	htc:1426	Capers	htc:grp_spices_condiments	food and drink
+24527	Nickel Steel	434		0				
+52026	Hoop Iron	434		0				
+990	Muscovado Sugar	433		0				
+935	Salt Butter	432		0				
+3458	Loaf Sugar	431		0				
+1319	Fennel	431	exact	1	htc:doc_fennel	Fennel	htc:grp_oilseeds	oils fats waxes
+139711	Wheat Flour	429		0				
+25504	United States Cattle	428		0				
+1278	Carrot	428	head	1	htc:doc_carrot_seed	Carrot Seed	htc:grp_oilseeds	oils fats waxes
+55960	Haywards (Pickles)	427		0				
+2468	Sericulture	426		0				
+12368	Chemical Manure	426		0				
+5451	Scotch Grain	425		0				
+267813	Wheat Wheatmeal	425		0				
+4035	Muskrat	425	exact	1	htc:0222	Skins Furs Pelts Musquash	htc:grp_furs_marine_pelts	hides skins tanning
+2656	Leeds Mercury	425		0				
+32071	Canada Sugar	424		0				
+268918	Ennis Cork	424		0				
+418	Agave	423	exact	1	htc:doc_agave	Agave	htc:grp_bast_plant_fibres	fibres textiles
+553269	Aleppo Leather	422		0				
+2546	Latex	422	exact	1	htc:0015	Caoutchouc	htc:grp_latexes_elastic_gums	botanicals dyes chemicals
+6118	Hemp Seed	420	exact	1	htc:1137	Hemp Seeds	htc:grp_oilseeds	oils fats waxes
+9700	Arnica	420	exact	1	htc:doc_arnica	Arnica	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+31924	Dominion Cotton	419		0				
+71293	Life Ass	419		0				
+11943	Rapeseed	419	head	1	htc:1686	Rapeseed Oil	htc:grp_vegetable_oils	oils fats waxes
+3946	Bog Ore	418		0				
+430	Mushroom	418		0				
+789	Leech	418	exact	1	htc:1348	Leeches	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+4681	Cotton Stuffs	417		0				
+230350	Lemons Nuts	416		0				
+2699	Pearl Shells	416	exact	1	htc:0861	Mother of Pearl Shells	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+427647	Torpedo Nets	416		0				
+3069	Petroleum Oil	415	head	1	htc:1684	Petroleum Oil Spirit	htc:grp_fossil_fuels_mineral_oils	minerals metals manufactures
+15605	Oxo (Food)	414		0				
+262012	Total Timber	413		0				
+352008	Sindc Madras	413		0				
+467	Frankincense	413	exact	1	htc:1914	Olibanum	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+337172	Sugar Candy Molasses	413		0				
+321958	Saddleworth Saffron	411		0				
+53853	White Hart	409		0				
+66324	Arsenic Ore	408		0				
+1256	Tusk	408		0				
+25012	Bistre	406	exact	1	htc:doc_bistre	Bistre	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+265235	Colcrainc Cork	406		0				
+1214	And Silver	405		0				
+3078	Pine Trees	405		0				
+33086	Stamford Mercury	405		0				
+132361	Chick Pea	405		0				
+375055	Dover Down Ham	405		0				
+186762	St Gall	405		0				
+5419	Old Oak	404		0				
+274846	Herrings Coals	403		0				
+11300	Sea Horse	403		0				
+5531	Truffle	401	exact	1	htc:1764	Truffles	htc:grp_fruits_nuts_vegetables	food and drink
+1226	Allspice	401	exact	1	htc:1001	Pimento	htc:grp_spices_condiments	food and drink
+905	Camellia Sinensis	401	exact	2	htc:0081; htc:1984	Tea; Tea for the Manufacture of Caffeine	htc:grp_stimulant_beverages	food and drink
+23478	Kip Skins	400		0				
+71531	Total Corn	399		0				
+4964	Wolverine	399	exact	1	htc:0461	Wolverine Furs	htc:grp_furs_marine_pelts	hides skins tanning
+1148	Digitalis	399		0				
+17722	Bull Dog	398		0				
+349282	Rags Esparto	396		0				
+33611	Tho Gold	396		0				
+111101	Galvanised Iron	396		0				
+125833	Derby Mercury	395		0				
+4631	Fresh Meat	395		0				
+45616	St. Martins	395		0				
+858	Sunflower	394		0				
+7612	Whey	393		0				
+4198	Staining	393		0				
+9090	Salt Herrings	393		0				
+900	Pigeon Pea	393		0				
+297015	Total Coke	392		0				
+12140	Devia	391		0				
+142811	Loch Broom	391		0				
+375461	Total Pig	391		0				
+551	Palm Oil	391	exact	1	htc:0181	Palm Oil	htc:grp_vegetable_oils	oils fats waxes
+3015	Cleveland Iron	390		0				
+721	Cubeb	390	exact	1	htc:1346	Cubebs	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+267196	Total Beef	390		0				
+285611	Coals Potatoes	389		0				
+372712	Total Wax	389		0				
+7301	Pine Tree	387		0				
+264082	Carlow Cork	387		0				
+349360	Rag Wool	387		0				
+2156	Ceylon Teas	386		0				
+269206	Kerry Cork	386		0				
+3498	Gum Copal	383	exact	1	htc:0860	Gum Copal	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+2523	Sheep Research Center (Mannavanur)	382		0				
+1879	Voile	382		0				
+4644	Ramp (Wild Herb)	382		0				
+54833	British Copper	382		0				
+3923	Sea Trout	381		0				
+50472	Carbon Rods	381		0				
+4626	Pottage	380		0				
+331837	Cigars Wine	379		0				
+101703	And Gelatine	379		0				
+3163	Paraffin Oil	379		0				
+52920	And Game	378		0				
+1007	Citrus	378	head	2	htc:0659; htc:1553	Oranges; Lemons	htc:grp_fruits_nuts_vegetables	food and drink
+1330	Neat Cattle	378		0				
+32121	Canada Cotton	377		0				
+24326	Structural Steel	377		0				
+1368	Sisal Hemp	376	exact	1	htc:doc_sisal_hemp	Sisal Hemp	htc:grp_bast_plant_fibres	fibres textiles
+436704	Hair Mohair	375		0				
+5614	Dahlia	375		0				
+273401	Romford Saffron	374		0				
+2631	Malleable Iron	374		0				
+404670	Roumania Turkey	373		0				
+276968	Lamp Oils	373		0				
+151910	Metals Copper	371		0				
+16398	Quercitron	370	exact	1	htc:1304	Bark Quercitron	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+274733	Carmarthen Flint	370		0				
+19021	And Games	368		0				
+364877	Exe Otter	368		0				
+171733	Bulls Cows	368		0				
+1587	Cocoa Butter	366	exact	1	htc:1461	Cocoa Butter	htc:grp_stimulant_beverages	food and drink
+4831	Bacon Bark	366		0				
+22001	Southdown Sheep	366		0				
+172522	Black Bull	366		0				
+19169	White Oak	365		0				
+422440	Countries Eggs	365		0				
+3736	Drill Sheds	364		0				
+4706	Argol	363	exact	1	htc:0871	Argol	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+151898	Total Lead	363		0				
+4037	Cobbler (Food)	363		0				
+51664	Oak Sole	362		0				
+600	Staple Food	362		0				
+3007	Broadcloth	361		0				
+2447	Onyx	360		0				
+327414	India Madras	360		0				
+22564	Bull Calf	359		0				
+10787	Capo Horn	359		0				
+274437	Colcraino Cork	359		0				
+264906	City Cork	359		0				
+10330	Cows Sheep	358		0				
+13901	Dosa	358		0				
+3919	Raccoon	358	exact	1	htc:0249	Skins Furs Pelts Racoon	htc:grp_furs_marine_pelts	hides skins tanning
+342681	Felt Straw	357		0				
+146291	Pack Duck	357		0				
+144145	Gambia Gold	357		0				
+1613	Nettle	356		0				
+11246	Ice Cream	356		0				
+75520	Drawn Steel	356		0				
+25835	Pekin Ducks	356		0				
+5129	Gold Leaf	356		0				
+11401	Lubricating Oil	355		0				
+268349	Down Cork	354		0				
+9820	Estovers	352		0				
+38548	Chromic Iron	352		0				
+11676	Frozen Meat	352		0				
+334	Sea Cucumber (Food)	352		0				
+267038	Wine Wool	351		0				
+4253	Oats Barley	351		0				
+273935	Northampton Mercury	350		0				
+10059	Lard Oil	350		0				
+81476	Southern Gold	350		0				
+273789	Rogart Tongue	350		0				
+349283	Soinde Madras	349		0				
+301224	Yarn Leather	348		0				
+14046	Cardiff Coal	348		0				
+2494	Dresden China	347		0				
+1819	Berlin Wool	347		0				
+1938	China Teas	346		0				
+13608	Pongee	345		0				
+12559	English Coal	345		0				
+363264	Scind Madras	344		0				
+288729	Hastings Rye	344		0				
+305392	Total Gunpowder	343		0				
+210216	Scotch Oil	343		0				
+419218	Countries Cheese	341		0				
+266543	Cavan Cork	341		0				
+20077	White Salt	341		0				
+6356	Sea Island Cotton	341	exact	1	htc:0141	Cotton Raw	htc:grp_bast_plant_fibres	fibres textiles
+9499	Bloater (Herring)	341	exact	1	htc:0259	Herring Smoked	htc:grp_fish_seafood	food and drink
+486	Sassafras	340	exact	1	htc:doc_sassafras	Sassafras	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+12565	Persian Opium	340		0				
+75222	Ontario Lime	339		0				
+71747	Hamilton Cotton	339		0				
+289429	Carnarvon Flint	338		0				
+193	Betel	338	exact	1	htc:doc_betel_leaf	Betel Leaf	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+11458	Feeding Stuffs	338		0				
+3479	Holy Trinity (Cuisine)	337		0				
+456022	Tomato Paste	337		0				
+305257	Guano Gum	336		0				
+272479	Kings Wood	336		0				
+234160	Cotton Yam	336		0				
+33776	Colored Cotton	335		0				
+24110	South Wales Coal	334		0				
+1404	Kerosine Oil	334		0				
+24444	Total Silver	334		0				
+426	Teak Timber	333		0				
+10063	Fresh Fruit	333		0				
+475006	Bulgaria Turkey	333		0				
+5335	Gorse	332		0				
+308272	Southampton Cork	332		0				
+144182	Snuff Wine	332		0				
+22621	Fall Wheat	331		0				
+24847	Foreign Corn	331		0				
+270512	Select Committee Ox	331		0				
+324125	Molasses Tallow	331		0				
+434971	Coast Cork	331		0				
+9596	Pansy	330		0				
+847	Coir Yarn	330	exact	1	htc:1819	Coir Yarn	htc:grp_yarns_cordage	fibres textiles
+295934	Ormskirk Wigan	330		0				
+50773	Beam Warps	329		0				
+10436	Beef Cattle	329		0				
+4355	Cotton Warp	329		0				
+346396	Total Zinc	328		0				
+3732	Manchester Cotton	328		0				
+1939	Japan Teas	327		0				
+2507	Cocoa Beans	327	exact	1	htc:0138	Cocoa	htc:grp_stimulant_beverages	food and drink
+10911	White Herring	327		0				
+327215	Salted Fruit	327		0				
+12620	Dried Fruits	327	exact	1	htc:0453	Dried Fruit	htc:grp_fruits_nuts_vegetables	food and drink
+356649	Raw Hops	327		0				
+3905	White Cedar	326		0				
+490057	Co-Operative Pig	326		0				
+946	Pearl Barley	326	exact	1	htc:led_pearl_barley	Pearl Barley	htc:grp_cereals_grains	food and drink
+17637	Canada Timber	325		0				
+2353	English Oak	325		0				
+4782	Scammony	325	exact	1	htc:1349	Scammony	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+21063	Cheshire Cheese	325		0				
+389229	Total Quicksilver	324		0				
+32538	Scotch Tweeds	324		0				
+529662	Basutoland Orange	323		0				
+49543	Lath Yarn	323		0				
+315937	Total Oranges	323		0				
+1868	Angostura (Genus)	322		0				
+1864	Phormium Tenax	321	exact	1	htc:doc_new_zealand_flax	New Zealand Flax	htc:grp_bast_plant_fibres	fibres textiles
+9633	Canned Fish	321	head	1	htc:1466	Canned Fish other than Sardines	htc:grp_fish_seafood	food and drink
+369157	Patagonia Whale	321		0				
+363134	Cloths Stuffs	321		0				
+303863	Total Wine	320		0				
+310627	Tongland Tongue	320		0				
+5140	Merino Wool	320		0				
+3026	So So	320		0				
+17584	Bobbinet	319		0				
+3783	Pterocarpus Erinaceus	319	exact	1	htc:doc_barwood	Barwood	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+31428	Red Cow	319		0				
+18900	Ayrshire Cattle	317		0				
+13124	Almeria (Grape)	317		0				
+17792	Red Deer	317		0				
+404	Faggot (Wood)	317		0				
+140579	Foreign Hops	317		0				
+144131	Fresh Potatoes	317		0				
+366499	Hops Lard	317		0				
+332234	Unrefined Molasses	316		0				
+3087	Mistletoe	316		0				
+706	Jersey Cattle	316		0				
+3319	Turtle Shell	315	exact	1	htc:1444	Turtle Shell	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+2624	Thrown Silk	315		0				
+24312	Coal Pits	315		0				
+32053	Toronto Steel	315		0				
+552989	Germany Flax	315		0				
+562728	J Stuffs	313		0				
+133263	Colonial Grain	313		0				
+3311	Red Deer	312		0				
+17701	White Wax	312		0				
+3973	Spring Wheat	312		0				
+1439	Caesalpinia Sappan	312	exact	1	htc:0633	Wood and Timber Dye Woods Sapan Wood	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+339969	Total Seeds	312		0				
+552991	Germany Yarns	311		0				
+9409	Soft Coal	311		0				
+3188	Buttermilk	310		0				
+311582	Total Cork	310		0				
+18624	Gravel Pits	310		0				
+8743	Peckham Rye	309		0				
+274578	Tyrone Cork	309		0				
+24111	Lancashire Coal	309		0				
+423131	Russia Herrings	309		0				
+3309	Zebra	309	head	1	htc:doc_zebra_wood	Zebra Wood	htc:grp_hewn_round_timber	forestry timber
+128650	Pale Amber	309		0				
+17119	Dun Cow	309		0				
+3469	Garri	308		0				
+37832	Hardwood Lumber	308		0				
+352366	Copper Quicksilver	307		0				
+371410	Mutton Oil	307		0				
+438228	Jelly Beans	307		0				
+4647	Tan Bark	306		0				
+71697	Black Sheet Iron	306		0				
+345723	Shields Cork	306		0				
+530	Scotch Pig	306		0				
+19167	Upper Leather	306		0				
+403310	Germany Cotton	306		0				
+159005	Newark Mercury	306		0				
+288859	Salt Coals	306		0				
+3343	Orpiment	305	exact	1	htc:doc_orpiment	Orpiment	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+255136	Galway Cork	305		0				
+334441	Coffee Fruit	305		0				
+952	Verdigris	305	exact	1	htc:doc_verdigris	Verdigris	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+1192	Psychotria Ipecacuanha	304		0				
+316886	Montgomery Flint	304		0				
+12686	Lamb Skins	303	exact	1	htc:0235	Skins Furs Pelts Lamb Undressed	htc:grp_furs_marine_pelts	hides skins tanning
+12078	Woollen Yarns	302	exact	1	htc:1582	Woollen Yarn	htc:grp_woven_fabrics_apparel	fibres textiles
+405328	District Warp	302		0				
+1240	Little Basses	302		0				
+3573	Grape Fruit	302		0				
+23037	And Flower	301		0				
+778	Wheat Wool	301		0				
+342139	Wet Hops	301		0				
+1398	Hydrochloric Acid	301	exact	1	htc:doc_muriatic_acid	Muriatic Acid	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+300650	North Witch	300		0				
+6879	Mauritius Sugar	300		0				
+2486	Manila Hemp	300	exact	1	htc:doc_abaca	Abaca	htc:grp_bast_plant_fibres	fibres textiles
+1197	Rice Flour	300		0				
+9437	United Mates	299		0				
+5744	Congo Tree	299		0				
+31159	Charcoal Pig	299		0				
+32929	Box Calf	298		0				
+57532	Benares Opium	298		0				
+137605	Ground Game	298		0				
+52333	Pure Spirits	298		0				
+144165	Total Pork	298		0				
+31334	Lock Wood	297		0				
+166920	Rotation Grasses	297		0				
+15602	Spirits Turpentine	297		0				
+2629	Colonial Timber	296		0				
+286625	Durham Flint	296		0				
+9167	Barley Beans	296		0				
+1118	Squash (Plant)	296		0				
+342667	Germany Wool	296		0				
+31470	Black Dog	295		0				
+373	Pigment	295		0				
+363247	Total Maize	295		0				
+14251	Millet Seed	295	exact	1	htc:1068	Millet Seeds	htc:grp_cereals_grains	food and drink
+88049	Rice Flour	294		0				
+4855	Lac Dye	294	exact	1	htc:0677	Gum Lac, Seed, Shell, Stick, and Dye	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+16639	Cotton Duck	293		0				
+975	Pine Apples	293		0				
+134746	Olivo Oil	293		0				
+13060	Jute Yarns	293	exact	1	htc:0882	Jute Yarn	htc:grp_yarns_cordage	fibres textiles
+11478	Pig Tin	293		0				
+10224	Maple Syrup	292	exact	1	htc:1644	Maple Syrup	htc:grp_sugars_sweeteners	food and drink
+66357	Chemical Wood Pulp	292		0				
+18774	Brose	292		0				
+14614	Railway Coal	292		0				
+428689	Silvered Flint	292		0				
+16695	Nickel Silver	292		0				
+3985	Flower Seeds	291		0				
+302894	Countries Copper	291		0				
+436754	Seed Olive	290		0				
+51578	United States Silk	290		0				
+482992	Germany Hemp	289		0				
+311201	Bengal Coal	289		0				
+7337	White Tea	289		0				
+31890	Canadian Rubber	288		0				
+215186	And Worsted	288		0				
+17105	And Leather	288		0				
+25163	Metallic Copper	288		0				
+2636	Total Oils	288		0				
+26469	Round Timber	288		0				
+10096	Assessment Rolls	287		0				
+10144	Old Iron	287		0				
+326839	Porcelain Fish	287		0				
+414409	Valley Cork	286		0				
+139909	Valuation Rolls	286		0				
+56028	Victoria Rice	286		0				
+340125	Westphalian Coal	286		0				
+2516	Wooden Box	286		0				
+3521	Bone Ash	286		0				
+4238	Copaiba	285		0				
+656	Palm Kernel	285	exact	1	htc:0223	Nuts and Kernels for expressing Oil	htc:grp_oilseeds	oils fats waxes
+393095	Hill Flint	285		0				
+337196	Countries Total Jute	284		0				
+10756	Mohair Yarn	284		0				
+2457	Castor Bean Seed	284		0				
+950	Galangal	284	exact	1	htc:doc_galangal	Galangal	htc:grp_spices_condiments	food and drink
+339428	Countries Total Silk	284		0				
+10041	Spruce Lumber	283		0				
+351807	Kettleness Steel	283		0				
+5021	Salt Cod	283		0				
+4036	Cape Breton Coal	283		0				
+14200	Iron Steel	283	head	4	htc:0665; htc:1355; htc:1546; htc:1662	Iron Steel Unwrought; Iron Steel Bar of all Kinds; Iron Steel Sheets; Iron Steel Cast in Ingots	htc:grp_metals_semi_finished	minerals metals manufactures
+117162	Glove Grain	282		0				
+365395	Switzerland Turkey	282		0				
+714	Camwood	282	exact	1	htc:doc_camwood	Camwood	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+476	Rosemary	281		0				
+275113	Portsmouth Rye	281		0				
+485796	Kearsley Leek	281		0				
+16425	Chinchilla	281	exact	1	htc:1206	Skins Furs Pelts Chinchilla	htc:grp_furs_marine_pelts	hides skins tanning
+318728	Husk Rosin	281		0				
+10407	Fruit Juice	281	head	3	htc:0179; htc:0816; htc:1342	Fruit Juice Unenumerated; Fruit Juice Not Sweetened All Other Sorts; Fruit Juice not containing Spirit	htc:grp_fruits_nuts_vegetables	food and drink
+15305	Flagstone	280		0				
+368601	Alloy Metal	280		0				
+24382	Uranium Ore	280		0				
+5184	Government Grain	280		0				
+16672	Lemon Peel	279		0				
+302946	Countries Hides	278		0				
+269475	Brent Wood	278		0				
+442020	Cuba Hay	278		0				
+158370	Rye Saffron	277		0				
+351979	Tons Vegetable	277		0				
+4692	Burl	276		0				
+766	Sugar Coffee	276		0				
+442140	Islands Gold	276		0				
+8235	Leicester Sheep	276		0				
+268945	Fife Flint	276		0				
+9001	Tons Coffee	275		0				
+102741	Chester Cork	274		0				
+1787	Conch	274		0				
+4304	Wheat Rye	274		0				
+275928	Tipperary Cork	273		0				
+4601	Grape Juice	273		0				
+57674	Bismuth Ore	273		0				
+101483	Shredded Wheat	273	exact	1	htc:0926	Shredded Wheat	htc:grp_cereals_grains	food and drink
+416228	Imported Cattle	273		0				
+306879	Coke Corn	272		0				
+464	Vegetable Oil	272		0				
+19597	White Wine	272		0				
+439021	Total Copra	272		0				
+49797	Coin Silver	272		0				
+3257	Cumberland Coal	271		0				
+269065	Gay Wood	271		0				
+342147	Countries Tea	271		0				
+20868	Yorkshire Coal	270		0				
+5192	United Kino	270		0				
+487675	District Hair	269		0				
+280873	Kingswinford Leek	269		0				
+4506	West India Sugar	269		0				
+284613	Total Hemp	269		0				
+3867	Cobalt Ore	269	exact	1	htc:1873	Cobalt Ore	htc:grp_metallic_ores	minerals metals manufactures
+32209	Dodge Wood	269		0				
+303209	Total Ivory	269		0				
+128811	Spruce Ochre	268		0				
+38507	Spring Hill Coal	268		0				
+13489	Chass	268		0				
+17108	And Naval Stores	268		0				
+233713	Unwrought Steel	268		0				
+325781	France Copper	267		0				
+2151	Tree Cotton	267		0				
+153474	Total Copper	267		0				
+67046	British Iron	266		0				
+24289	And Grain	266		0				
+359810	Spices Steel	265		0				
+839	Fish Manure	265	exact	1	htc:led_fish_manure	Fish manure	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+147503	Cleaned Rice	265		0				
+145079	Tons Pig	265		0				
+152771	Total Pickles	264		0				
+375456	Total Asphalt	264		0				
+400	Shark	264		0				
+372703	Total Flowers	264		0				
+4281	Grass Seeds	264	exact	1	htc:0462	Grass Seeds	htc:grp_fodder_oilcakes	livestock fodder
+337164	Ports Seeds	263		0				
+438333	Karachi Madras	263		0				
+281329	Cookstown Cork	263		0				
+419339	Descriptions Hops	263		0				
+4625	Peach Trees	263		0				
+924	Wood Oil	262	exact	1	htc:doc_gurjun	Gurjun	htc:grp_vegetable_oils	oils fats waxes
+4952	Merino Sheep	262		0				
+282168	Edinburgh Corn	262		0				
+50738	Montreal Cotton	262		0				
+364269	Germany Cheese	261		0				
+321600	Hanley Leek	261		0				
+284775	Total Dye	261		0				
+12165	Dm Ham	261		0				
+38884	Foreign Copper	261		0				
+27417	Port Perry	260		0				
+517	Imitation Butter	260		0				
+40339	London Coal	260		0				
+304347	Total Rice	260		0				
+273309	Colchester Cork	259		0				
+307527	Countries Silk	259		0				
+39649	Bunker Coal	259		0				
+302201	Haverfordwest Hay	259		0				
+130288	Essex. Niagara	259		0				
+3789	Java Sugar	259		0				
+268952	Norwich Oxford	259		0				
+72549	Planed Lumber	259		0				
+3264	Great Basses	258		0				
+25233	Lubricating Oils	258		0				
+32000	Dominion Coal	257		0				
+288010	Coke Coffee	257		0				
+323864	Norton Canes	257		0				
+2471	Dunnage	257		0				
+19220	Noke (Worms)	257		0				
+5202	Gravel Pit	257		0				
+292765	Cheadle Leek	257		0				
+448022	Oranges Pears	256		0				
+24298	And Brass	256		0				
+422431	Raw Oranges	256		0				
+438781	Germany Hides	256		0				
+3035	Manufactured Iron	255		0				
+322786	Culsamond Deer	255		0				
+4319	Bacon Butter	255		0				
+10384	Angostura Bitters	255		0				
+38738	Glasgow Iron	254		0				
+264079	Saltpetre Seeds	254		0				
+66982	Tin Zinc	254		0				
+352	Relish	254		0				
+538	Hardening (Botany)	254		0				
+118069	Bank. Chica	254		0				
+559	Ceara Rubber	254	exact	2	htc:0015; htc:0142	Caoutchouc; India Rubber	htc:grp_latexes_elastic_gums	botanicals dyes chemicals
+73945	Irish Spirits	253		0				
+1773	Pear Trees	253		0				
+5374	Miso	253		0				
+269573	Kil Berry	253		0				
+22013	And Flour	253		0				
+545807	Germany Metal	252		0				
+1841	Beaver Skins	252		0				
+16284	Lead Leather	252		0				
+9210	Bread Stuffs	251		0				
+146797	Australia Wool	251		0				
+197285	Cotton Jute	251		0				
+31899	Canada Iron	251		0				
+22672	Blackthorn	250		0				
+1601	Tannic Acid	250		0				
+5613	Argan	250		0				
+11227	Raw Jute	250		0				
+378920	Total Horns	250		0				
+364	Gamboge	250	exact	1	htc:doc_gamboge	Gamboge	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+278062	Paillasse Straw	250		0				
+435646	Bristol Burton	250		0				
+1103	Damson	250		0				
+64041	Standard Steel	250		0				
+3377	Granule (Geology)	250		0				
+115813	Single Gold	250		0				
+367832	Brown Iron	249		0				
+52156	Pale Seal	249		0				
+307466	Countries Cows	249		0				
+379111	Gorman Coal	249		0				
+4075	Pearl Shell	249	exact	1	htc:0861	Mother of Pearl Shells	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+33597	Tho Groat	249		0				
+963	Acorn	249		0				
+580	Paris Green	248		0				
+3704	Sansevieria	248	head	1	htc:doc_bowstring_hemp	Bowstring Hemp	htc:grp_bast_plant_fibres	fibres textiles
+323396	Sussex Flint	248		0				
+9586	Hemp Yarn	248	exact	1	htc:1514	Hemp Yarn	htc:grp_yarns_cordage	fibres textiles
+286638	Salted Flax	248		0				
+13353	Billon (Alloy)	247		0				
+283074	Coals Salt	247		0				
+254	Black Pepper	247		0				
+144846	Total Malt	247		0				
+3956	Blueberry	247		0				
+270726	Preston Rye	247		0				
+2180	Essential Oils	247		0				
+369143	Manufactures Jute	247		0				
+32223	Queen City Oil	246		0				
+294483	Branch Rye	246		0				
+544245	Paving Brooms	246		0				
+340032	Bere Rye	246		0				
+21045	Greenland Whale	246		0				
+9137	Dried Codfish	245		0				
+88083	Dry Hides	245		0				
+34059	St. Lawrence Sugar	245		0				
+1157	Tulip	245		0				
+80277	Straw Seal	245		0				
+4299	Iron Pig	245	exact	1	htc:0342	Iron Pig	htc:grp_metals_semi_finished	minerals metals manufactures
+121208	Scotch Salmon	245		0				
+30653	Daily Mercury	244		0				
+330762	Coalbrookdale Cork	244		0				
+16414	Camlet	244		0				
+10225	Grape Sugar	244		0				
+2412	Drugget	244		0				
+2352	Silage	244		0				
+284439	Pair Horse	244		0				
+2182	Japan Tea	244		0				
+403331	Sauces Pickles	244		0				
+2627	Olive Oils	244	exact	1	htc:0172	Olive Oil	htc:grp_vegetable_oils	oils fats waxes
+1353	Cotton Flax	244		0				
+1280	Seed Wheat	243		0				
+262681	Number Sheep	243		0				
+369254	Total Husks	243		0				
+5625	Sandarac	243	exact	1	htc:doc_sandarac	Sandarac	htc:grp_gums_resins_naval_stores	botanicals dyes chemicals
+351192	Ripon Saffron	243		0				
+10606	Buckskin (Leather)	242		0				
+20361	Starch Steel	242		0				
+400521	Oils Flour	242		0				
+5306	Joss Sticks	241		0				
+261474	Ore Copper	241		0				
+309504	Caoutchouc Cheese	241		0				
+382062	Burma Rice	241		0				
+300695	Cootchill Cork	240		0				
+364008	Skins Firewood	240		0				
+349709	Burmah Madras	240		0				
+146754	Salt Pit	240		0				
+52057	French Calf	240		0				
+267832	Tons Wool	239		0				
+337150	Countries Total Barley	239		0				
+1026	Madeira Wine	239		0				
+264686	Italy Turkey	239		0				
+32253	Tea Lead	239		0				
+337154	Countries Flax	239		0				
+8996	Buck Wheat	239		0				
+13175	Pure Silk	238		0				
+46274	Ring Wood	238		0				
+22155	New Steel	238		0				
+33561	Dog Meat	238		0				
+553268	Germany Gum	238		0				
+71683	Pure Aniline	238		0				
+18991	Globe Tobacco	238		0				
+5095	Second Mate	238		0				
+271080	Tar Tea	237		0				
+130064	English Wine	237		0				
+277846	Monaghan Cork	237		0				
+279939	Jersey Spirits	236		0				
+360463	Total Poultry	236		0				
+9022	St. Hyacinth	236		0				
+2315	Madder Roots	236	exact	1	htc:0242	Madder Root	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+277845	Roscommon Cork	235		0				
+9754	Scotch Herring	235		0				
+26874	Port Hop	235		0				
+155564	Londonderry Cork	235		0				
+3371	Bunter (Geology)	235		0				
+23020	Black Spanish (Grape)	235		0				
+138232	Freshwater Fish	235		0				
+155538	Post Horse	234		0				
+50883	Chamois Skins	234		0				
+3677	Poplin	234		0				
+478	Thyme	234		0				
+324	Tamarind	233	exact	1	htc:0597	Tamarinds	htc:grp_fruits_nuts_vegetables	food and drink
+544362	Countries Cakes	233		0				
+38592	Orford Copper	233		0				
+16410	Cotton Warps	233		0				
+64511	Canada Dye	233		0				
+18923	North-West Coal	232		0				
+150435	Pack Horse	232		0				
+302250	Split Timber	232		0				
+319628	Leek Leek	231		0				
+18971	Norway Pine	231		0				
+454682	Silicon Iron	231		0				
+427743	United Kingdom Turkey	231		0				
+478812	Olive Oil Fruit	231		0				
+372704	Total Nuts	231		0				
+24983	Artificial Manure	231		0				
+3688	Plum Trees	231		0				
+342401	Total Manure	231		0				
+58778	Fishing Nets	230	head	1	htc:2052	Fishing Nets Twines and Lines	htc:grp_yarns_cordage	fibres textiles
+891	Medicinal Plants	230		0				
+317504	Coal Copper	230		0				
+15485	Lead Seals	230		0				
+192928	Ful Ham	230		0				
+167366	Oats Beans	229		0				
+25268	Manilla Tea	229		0				
+255303	Memel Timber	229		0				
+22126	Wine Wine	229		0				
+254914	Apples Oranges	229		0				
+959	Palladium	228		0				
+227293	Per Gall	228		0				
+279207	Total Guano	228		0				
+323814	Railway Madras	228		0				
+11306	Oats Rye	228		0				
+272538	County Cork	228		0				
+446651	Hopo Orange	228		0				
+274240	Ballast Timber	227		0				
+67343	Pit Coals	227		0				
+300648	Wrexham Flint	227		0				
+167799	Light Cork	227		0				
+1487	Menthol	227	exact	1	htc:doc_menthol	Menthol	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+237946	Cake Linseed	227		0				
+776	Railway Iron	226		0				
+37526	Polson Iron	226		0				
+144256	Limestone Salt	226		0				
+547454	Coke Gravel	226		0				
+271071	Number Goat	226		0				
+10276	Rolled Oats	226	head	1	htc:0779	Rolled Oats including Quaker Oats	htc:grp_cereals_grains	food and drink
+9030	Port Mutton	226		0				
+149712	Oil Seed Cakes	225	exact	1	htc:0323	Oil Seed Cakes	htc:grp_fodder_oilcakes	livestock fodder
+83322	York. Pulp	225		0				
+13979	Senega	225		0				
+8315	Ivory Nuts	225		0				
+541146	Chiefly Flour	224		0				
+342174	Cinnamon Ginger	224		0				
+355065	Countries Wheat	224		0				
+12043	India Horse	224		0				
+261111	Canned Sardines	223		0				
+320136	Crook Hay	223		0				
+23322	Shropshire Sheep	223		0				
+2693	Sugar Tobacco	223		0				
+2445	Bengal Silk	222		0				
+13410	Bristol Mercury	222		0				
+371662	Maldon Saffron	222		0				
+5466	Buckram	222		0				
+288737	Kent Flint	222		0				
+271502	Alford Deer	222		0				
+1660	Kola Nuts	222	exact	1	htc:doc_kola_nuts	Kola Nuts	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+191341	Mid Cork	222		0				
+275735	Wicklow Cork	222		0				
+139609	Counterfeit Gold	221		0				
+58134	Hard Coal	221		0				
+151516	Total Fruits	221		0				
+277140	Chester Cattle	221		0				
+44699	Canadian Tweeds	221		0				
+261393	Broken Iron	221		0				
+279297	Richmond Rye	220		0				
+16306	Catgut	220	exact	1	htc:led_catgut_catlings_and_harp_strings	Catgut, Catlings and Harp Strings	htc:grp_fertilizers_animal_materials	botanicals dyes chemicals
+24371	Tharsis Sulphur	219		0				
+87961	Extract Logwood	219		0				
+114894	And Jute	219		0				
+9081	Canada Wheat	219		0				
+22691	Shorthorn Cattle	219		0				
+118749	Ont. Clinton	219		0				
+447	Phoenix Dactylifera	219	exact	1	htc:1042	Dates	htc:grp_fruits_nuts_vegetables	food and drink
+458899	Pollution Salmon	218		0				
+264118	Cable Yarn	218		0				
+4083	Spruce Timber	218		0				
+124200	Coals Coals	217		0				
+268114	Tallow Tea	217		0				
+532319	Unrefined Olive	217		0				
+11689	Crude Petroleum	217		0				
+2534	Bombay Cotton	217		0				
+1915	Angelica	217	exact	1	htc:led_angelica	Angelica	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+267483	Navy Timber	217		0				
+1202	Seed Corn	216		0				
+1646	Cola Nuts	216		0				
+21673	Chambre Fur	216		0				
+198363	Sugared Almonds	216		0				
+106234	Foreign Wine	216		0				
+4394	Flour Fruit	216		0				
+11459	Sausage Skins	216		0				
+321986	Oil Seed	216	exact	1	htc:1504	Oil Seed	htc:grp_vegetable_oils	oils fats waxes
+7939	Sodium Nitrate	216	exact	1	htc:1158	Nitrate of Soda	htc:grp_industrial_chemicals_alkalis	botanicals dyes chemicals
+55031	New Cork	215		0				
+357	Areca Nut	215		0				
+2341	Rice Starch	215		0				
+313197	Glamorgan Flint	215		0				
+12049	Lentil	215	exact	1	htc:1628	Lentils	htc:grp_pulses_legumes	food and drink
+114604	Lead Pig	215	exact	1	htc:0700	Lead Pig	htc:grp_metals_semi_finished	minerals metals manufactures
+25741	Grey Mare	215		0				
+385852	Countries Total Hides	215		0				
+64186	Toronto. Steel	215		0				
+24395	Coke Coal	215		0				
+73763	Berlin Felt	215		0				
+441965	Co-Operative Poultry	215		0				
+242193	Herrings Salt	215		0				
+237881	Printed Butter	215		0				
+12514	Chrome Ore	214		0				
+17080	Canadian Ore	214		0				
+33936	Are Sole	214		0				
+4248	Preserved Meat	214		0				
+505407	Caoutchouc Leather	213		0				
+271853	Barnard Cattle	213		0				
+31187	Communion Wine	213		0				
+26076	Store Cattle	213		0				
+25647	Cork Butter	213		0				
+31922	Lace Leather	212		0				
+553575	Afghanistan Silk	212		0				
+145569	Unmanufactured Tobacco	212		0				
+382695	Sdnde Madras	212		0				
+275736	Sligo Cork	212		0				
+133878	Perfumed Spirits	211	head	1	htc:0670	Perfumed Spirits and Cologne Water	htc:grp_waxes_soap_candles	oils fats waxes
+1867	Nux Vomica	211	exact	1	htc:doc_nux_vomica	Nux Vomica	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+38987	American Silver	211		0				
+14030	Food Grains	211		0				
+302897	Countries Sheep	211		0				
+110979	Received Gold	211		0				
+4271	Cork Trees	211		0				
+38398	English Iron	210		0				
+2364	Oregon Pine	210		0				
+9287	Act Fur	210		0				
+287699	Leicestershire Mercury	209		0				
+7318	Hair Oil	209		0				
+166008	And Cakes	209		0				
+17109	Pictou Coal	209		0				
+1223	Mandrake (Plant)	209		0				
+317284	Caerwys Flint	209		0				
+1141	Potato Starch	209		0				
+5716	Rubber Seeds	208		0				
+372553	Ordnance Butter	208		0				
+22861	Rouen Ducks	208		0				
+1461	Cotton Seeds	208	exact	1	htc:0367	Cotton Seeds	htc:grp_oilseeds	oils fats waxes
+12870	Bar Silver	208		0				
+369984	Sind Madras	208		0				
+1119	Sorrel	208		0				
+116738	Wrot Iron	208		0				
+369004	Coal Gravel	208		0				
+2846	Cherry Trees	208		0				
+9208	Great Seals	208		0				
+5387	Coal Pit	208		0				
+22583	Elm Timber	207		0				
+267353	Cook Ham	207		0				
+9233	Sea Otter	207	exact	1	htc:0968	Skins Furs Pelts Otter Sea	htc:grp_furs_marine_pelts	hides skins tanning
+54521	Iron Coal	207		0				
+3930	Flounder	207		0				
+398091	Countries Total Fish	206		0				
+12253	Chiffon (Fabric)	206		0				
+340283	Bars Tin	205		0				
+10610	Coal Iron	205		0				
+10080	California Fruit	204		0				
+11773	Silver Tea	204		0				
+329487	Tons Quicksilver	204		0				
+267781	Walt Ham	204		0				
+391	Essential Oil	204		0				
+23733	Oxen Sheep	204		0				
+360251	Republic Sheep	204		0				
+382569	Chicory Cocoa	204		0				
+98172	Gas Coal	204		0				
+28010	Canadian Steel	204		0				
+376296	Grass Cotton	204		0				
+114302	Raw Silk	203		0				
+612	Palm Kernel Oil	203		0				
+123616	Black Tin	203		0				
+23861	Scotch Cattle	203		0				
+5324	Court Rolls	203		0				
+273930	Sherborne Mercury	203		0				
+283278	Sandstone Slate	203		0				
+13401	Synthetic Indigo	203	exact	1	htc:1196	Synthetic Indigo	htc:grp_natural_dyestuffs	botanicals dyes chemicals
+375	Animal Fat	202		0				
+4764	Railroad Iron	202		0				
+291048	Total Butter	202		0				
+364994	Sciude Madras	202		0				
+4331	Coal Coffee	202		0				
+34677	Baked Beans	202		0				
+10188	Brussels Sugar	202		0				
+21899	Live Cattle	201		0				
+4685	Colonial Wheat	201		0				
+301262	Raw Cocoa	201		0				
+1554	Quassia	201	exact	1	htc:1701	Lignum Quassia	htc:grp_drugs_medicinal_botanicals	botanicals dyes chemicals
+9411	United States Flour	201		0				
+4892	Gall Bladder	201		0				
+4004	Antler	201		0				
+737	Spring Rice	201		0				
+4296	Flour Wheat	201		0				
+4909	Ruta	200		0				
+153288	Total Sugar	200		0				
+154171	Norway Timber	200		0				
+4290	Skins Horns	200		0				
+6623	Three Sisters (Agriculture)	200		0				
+275006	Coleraiue Cork	200		0				
+120793	Creosote Oil	200		0				

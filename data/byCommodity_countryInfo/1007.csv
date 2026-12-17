@@ -1,0 +1,215 @@
+loID,location,country,continent,lat,lon,feature,year,collection,count
+49,Cuba,CU,NA,22.000,-79.500,country,1800,106,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1800,106,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1887,108,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1903,109,1
+51,India,IN,AS,22.000,79.000,country,1881,120,1
+51,India,IN,AS,22.000,79.000,country,1885,108,1
+51,India,IN,AS,22.000,79.000,country,1886,108,2
+51,India,IN,AS,22.000,79.000,country,1913,120,2
+52,Africa,,,7.188,21.094,continent,1887,120,1
+52,Africa,,,7.188,21.094,continent,1900,118,1
+56,England,GB,EU,52.160,-0.703,civila,1873,120,1
+56,England,GB,EU,52.160,-0.703,civila,1911,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1913,120,2
+69,Europe,,,48.691,9.141,continent,1873,119,1
+69,Europe,,,48.691,9.141,continent,1897,119,1
+75,Ceylon,LK,AS,7.750,80.750,country,1885,108,1
+75,Ceylon,LK,AS,7.750,80.750,country,1913,120,5
+97,France,FR,EU,46.000,2.000,country,1896,120,1
+97,France,FR,EU,46.000,2.000,country,1906,120,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1856,120,2
+110,China,CN,AS,35.000,105.000,country,1902,120,1
+110,China,CN,AS,35.000,105.000,country,1913,120,1
+129,Italy,IT,EU,42.833,12.833,country,1899,120,1
+129,Italy,IT,EU,42.833,12.833,country,1906,120,2
+177,Asia,,,29.841,89.297,continent,1887,120,1
+177,Asia,,,29.841,89.297,continent,1913,120,1
+313,Malay,PH,AS,11.883,121.950,civil,1917,107,1
+318,Greece,GR,EU,39.000,22.000,country,1896,120,1
+318,Greece,GR,EU,39.000,22.000,country,1906,120,1
+319,Seychelles,SC,AF,-4.583,55.667,country,1906,120,2
+319,Seychelles,SC,AF,-4.583,55.667,country,1908,120,3
+327,Madagascar,MG,AF,-20.000,47.000,country,1909,120,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1913,120,2
+346,Canada,CA,NA,60.109,-113.643,country,1910,120,1
+346,Canada,CA,NA,60.109,-113.643,country,1913,120,1
+346,Canada,CA,NA,60.109,-113.643,country,1914,120,1
+346,Canada,CA,NA,60.109,-113.643,country,1916,109,2
+347,United States,US,NA,39.760,-98.500,country,1884,120,1
+347,United States,US,NA,39.760,-98.500,country,1899,120,1
+347,United States,US,NA,39.760,-98.500,country,1900,120,1
+347,United States,US,NA,39.760,-98.500,country,1906,120,2
+347,United States,US,NA,39.760,-98.500,country,1916,109,1
+347,United States,US,NA,39.760,-98.500,country,1920,107,1
+347,United States,US,NA,39.760,-98.500,country,1920,120,1
+371,Spain,ES,EU,40.000,-4.000,country,1848,118,1
+371,Spain,ES,EU,40.000,-4.000,country,1874,120,1
+372,North America,,,46.073,-100.547,continent,1856,120,2
+372,North America,,,46.073,-100.547,continent,1887,120,1
+373,Australia,AU,OC,-25.000,135.000,country,1887,120,1
+373,Australia,AU,OC,-25.000,135.000,country,1913,120,2
+375,Valencia,ES,EU,39.470,-0.377,ppla,1909,120,1
+380,Germany,DE,EU,51.500,10.500,country,1913,120,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1894,118,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1914,120,2
+433,New Orleans,US,NA,29.955,-90.075,ppl,1894,118,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1898,120,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,10
+455,California,US,NA,37.250,-119.751,civila,1897,120,1
+455,California,US,NA,37.250,-119.751,civila,1899,116,1
+455,California,US,NA,37.250,-119.751,civila,1899,118,1
+455,California,US,NA,37.250,-119.751,civila,1905,120,2
+455,California,US,NA,37.250,-119.751,civila,1914,120,2
+455,California,US,NA,37.250,-119.751,civila,1916,109,1
+455,California,US,NA,37.250,-119.751,civila,1916,120,3
+456,Stratford,GB,EU,52.192,-1.707,ppl,1804,120,1
+520,Ventura County,US,NA,34.278,-119.293,ppl,1920,107,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1914,120,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1916,120,1
+553,Gold Coast,GH,AF,8.100,-1.200,country,1887,120,1
+553,Gold Coast,GH,AF,8.100,-1.200,country,1894,120,1
+618,British Honduras,BZ,NA,17.250,-88.750,country,1916,109,1
+654,Barbados,BB,NA,13.167,-59.533,country,1903,109,1
+655,British Guiana,GY,SA,5.000,-59.000,country,1907,120,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1916,109,1
+657,Florida,US,NA,28.751,-82.500,civila,1800,106,2
+657,Florida,US,NA,28.751,-82.500,civila,1891,120,2
+657,Florida,US,NA,28.751,-82.500,civila,1904,120,1
+657,Florida,US,NA,28.751,-82.500,civila,1905,120,2
+657,Florida,US,NA,28.751,-82.500,civila,1914,120,2
+657,Florida,US,NA,28.751,-82.500,civila,1916,120,1
+657,Florida,US,NA,28.751,-82.500,civila,1917,107,1
+658,Singapore,SG,AS,1.367,103.800,country,1904,108,1
+664,Corozal,BZ,NA,18.250,-88.333,civila,1916,109,1
+687,Guiana,GY,SA,5.000,-59.000,country,1906,120,1
+687,Guiana,GY,SA,5.000,-59.000,country,1907,120,1
+709,Naples,IT,EU,40.883,14.417,civil,1913,120,2
+840,Trinidad,TT,NA,11.000,-61.000,country,1906,120,1
+906,Chicago,US,NA,41.850,-87.650,ppl,1891,120,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1913,120,2
+959,Portugal,PT,EU,39.695,-8.131,country,1868,120,1
+961,Union Of South Africa,ZA,AF,-29.000,24.000,country,1913,120,6
+961,Union Of South Africa,ZA,AF,-29.000,24.000,country,1916,120,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1862,120,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1887,120,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,8
+1091,Porto,PT,EU,41.150,-8.611,ppla,1908,120,1
+1107,New Jersey,US,NA,40.167,-74.500,civila,1899,116,1
+1109,Dominica,DM,NA,15.500,-61.333,country,1800,106,4
+1109,Dominica,DM,NA,15.500,-61.333,country,1906,120,2
+1109,Dominica,DM,NA,15.500,-61.333,country,1907,120,1
+1109,Dominica,DM,NA,15.500,-61.333,country,1913,120,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1914,120,1
+1123,San Diego,US,NA,32.715,-117.157,ppl,1906,120,2
+1396,South Australia,AU,OC,-25.000,135.000,country,1887,120,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1906,120,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1907,120,2
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1913,120,1
+1407,Sweden,SE,EU,62.000,15.000,country,1916,120,1
+1472,Papua,PG,OC,-6.000,147.000,country,1913,120,1
+1551,Melbourne,AU,OC,-37.814,144.963,ppla,1874,120,1
+1643,Sicily,IT,EU,37.750,14.250,civila,1873,120,1
+1643,Sicily,IT,EU,37.750,14.250,civila,1884,118,1
+1643,Sicily,IT,EU,37.750,14.250,civila,1902,120,4
+1643,Sicily,IT,EU,37.750,14.250,civila,1905,120,16
+1643,Sicily,IT,EU,37.750,14.250,civila,1906,120,2
+1643,Sicily,IT,EU,37.750,14.250,civila,1907,120,4
+1643,Sicily,IT,EU,37.750,14.250,civila,1908,120,2
+1643,Sicily,IT,EU,37.750,14.250,civila,1909,120,6
+1643,Sicily,IT,EU,37.750,14.250,civila,1910,120,2
+1643,Sicily,IT,EU,37.750,14.250,civila,1911,120,2
+1643,Sicily,IT,EU,37.750,14.250,civila,1914,120,2
+1644,Persia,IR,AS,32.000,53.000,country,1911,108,1
+1769,Malta,MT,EU,35.917,14.433,country,1906,120,1
+1769,Malta,MT,EU,35.917,14.433,country,1907,120,3
+1769,Malta,MT,EU,35.917,14.433,country,1913,120,1
+1792,West India,IN,AS,22.000,79.000,country,1883,120,1
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1914,120,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1894,120,2
+2023,Oxford,GB,EU,51.752,-1.256,ppl,1804,120,1
+2042,Cassia,PH,AS,11.767,122.177,ppl,1862,120,3
+2139,British Columbia,CA,NA,54.000,-125.003,civila,1918,120,1
+2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1907,120,1
+2337,Washington,US,NA,38.895,-77.036,pplc,1800,106,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1906,120,1
+2497,Madeira,US,NA,39.191,-84.364,ppl,1884,120,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1906,120,1
+2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1913,120,2
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1884,120,1
+3086,Constantinople,TR,AS,41.014,28.950,ppla,1882,120,1
+3324,San,US,NA,32.715,-117.157,ppl,1898,120,1
+3347,Cyprus,CY,EU,35.000,33.000,country,1899,120,2
+4364,California,US,NA,38.300,-76.507,ppl,1920,107,2
+6715,Los Angeles,US,NA,34.052,-118.244,ppl,1885,120,1
+6715,Los Angeles,US,NA,34.052,-118.244,ppl,1909,120,2
+6813,Marsala,IT,EU,37.797,12.435,ppl,1907,120,2
+6957,U.S.A.,US,NA,39.760,-98.500,country,1909,120,1
+7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1907,120,1
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1913,120,1
+7286,Porto Rico,PR,NA,18.248,-66.500,civil,1907,120,1
+7286,Porto Rico,PR,NA,18.248,-66.500,civil,1909,120,1
+7303,Miami,US,NA,25.774,-80.194,ppl,1800,106,1
+7317,Porterville District,US,NA,36.065,-119.017,ppl,1920,107,1
+7334,Florida Keys,US,NA,24.667,-81.583,rgn,1800,106,1
+7477,County Of Cumberland,US,NA,41.967,-71.433,ppl,1920,107,1
+7479,Gosford District,AU,OC,-33.424,151.344,ppl,1920,107,1
+7623,Fresno,US,NA,36.748,-119.772,ppl,1899,118,1
+7633,Brandis,DE,EU,51.336,12.610,ppl,1894,119,1
+7807,Trieste,IT,EU,45.649,13.780,ppla,1909,120,2
+7991,Seville,ES,EU,37.382,-5.976,ppla,1874,120,1
+8036,Crete,GR,EU,35.156,24.895,civila,1899,120,1
+8162,Palestine,PS,AS,31.922,35.203,civil,1916,120,1
+9429,Catania,IT,EU,37.502,15.087,ppl,1907,120,2
+9429,Catania,IT,EU,37.502,15.087,ppl,1909,120,2
+10452,Nassau,BS,NA,25.058,-77.343,pplc,1918,120,1
+10457,New Providence,BS,NA,25.033,-77.283,civila,1904,120,1
+10457,New Providence,BS,NA,25.033,-77.283,civila,1919,120,2
+10609,Caledonia,GB,EU,56.000,-4.000,civila,1913,120,2
+11086,Districts Of Florida,US,NA,28.751,-82.500,civila,1800,106,1
+11153,Chicago,US,NA,42.586,-87.825,ppl,1891,120,1
+11402,Syracuse,IT,EU,37.085,15.273,ppl,1908,120,2
+11402,Syracuse,IT,EU,37.085,15.273,ppl,1909,120,2
+12935,Messina,IT,EU,38.193,15.550,ppl,1905,120,2
+12935,Messina,IT,EU,38.193,15.550,ppl,1909,120,2
+12935,Messina,IT,EU,38.193,15.550,ppl,1910,120,2
+13558,Pretoria,ZA,AF,-25.745,28.188,pplc,1916,120,1
+14110,Pymble,AU,OC,-33.750,151.150,ppl,1900,106,1
+15074,Grootfontein,NA,AF,-19.567,18.117,ppl,1920,120,1
+15143,Valencia,VE,SA,10.162,-68.008,ppla,1909,120,1
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1887,120,1
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1894,120,1
+16540,Fiume,HR,EU,45.343,14.409,ppla,1909,120,1
+17724,Palermo,IT,EU,38.116,13.360,ppla,1902,120,8
+17724,Palermo,IT,EU,38.116,13.360,ppla,1905,120,12
+17724,Palermo,IT,EU,38.116,13.360,ppla,1906,120,2
+17724,Palermo,IT,EU,38.116,13.360,ppla,1907,120,4
+17724,Palermo,IT,EU,38.116,13.360,ppla,1908,120,13
+17724,Palermo,IT,EU,38.116,13.360,ppla,1909,120,3
+17724,Palermo,IT,EU,38.116,13.360,ppla,1910,120,2
+20862,Polk,US,NA,40.945,-82.215,ppl,1890,118,1
+22896,Pai,TH,AS,19.362,98.440,ppl,1905,120,1
+25294,Sri Lanka,LK,AS,7.750,80.750,country,1885,108,1
+26821,Arbutus,US,NA,39.255,-76.700,ppl,1856,120,2
+29964,Syra,GR,EU,37.450,24.933,ppl,1906,120,1
+43329,Walk Districts,EE,EU,57.778,26.047,ppla,1916,109,1
+49517,City Of Tampa,US,NA,27.948,-82.458,ppl,1914,120,2
+49675,Ensenada,MX,NA,31.866,-116.600,ppl,1913,120,2
+51128,California,US,NA,38.628,-92.567,ppl,1897,120,1
+52683,San Bernardino,US,NA,34.108,-117.290,ppl,1889,118,1
+114451,Hernando,US,NA,28.900,-82.375,ppl,1890,118,1
+132172,Marion,US,NA,36.835,-81.515,ppl,1890,118,1
+195992,Marion,US,NA,43.143,-77.189,ppl,1890,118,1
+227370,Balsamo,HN,NA,15.483,-86.333,ppl,1906,120,1
+228461,Trapani,IT,EU,38.016,12.511,ppl,1907,120,1
+387342,Rustenburg District,ZA,AF,-25.668,27.242,ppl,1916,120,4
+1082640,Gingin,AU,OC,-31.347,115.904,ppl,1914,120,1
+1098293,Province Of Palermo,IT,EU,38.116,13.360,ppla,1902,120,4
+1408202,Province Of Reggio,IT,EU,44.698,10.631,ppl,1910,120,2
+1552697,Reggio Calabria,IT,EU,38.110,15.661,ppl,1910,120,2
+1913831,Oudtshoorn District,ZA,AF,-33.591,22.201,ppl,1916,120,1
+1953604,Carini District,IT,EU,38.157,13.178,ppl,1902,120,4

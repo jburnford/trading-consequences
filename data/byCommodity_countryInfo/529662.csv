@@ -1,0 +1,186 @@
+loID,location,country,continent,lat,lon,feature,year,collection,count
+50,Jamaica,JM,NA,18.167,-77.250,country,1905,120,3
+50,Jamaica,JM,NA,18.167,-77.250,country,1906,120,2
+50,Jamaica,JM,NA,18.167,-77.250,country,1907,120,1
+51,India,IN,AS,22.000,79.000,country,1905,120,2
+52,Africa,,,7.188,21.094,continent,1907,120,7
+52,Africa,,,7.188,21.094,continent,1910,120,1
+52,Africa,,,7.188,21.094,continent,1911,120,1
+75,Ceylon,LK,AS,7.750,80.750,country,1905,120,4
+75,Ceylon,LK,AS,7.750,80.750,country,1906,120,1
+75,Ceylon,LK,AS,7.750,80.750,country,1907,120,4
+75,Ceylon,LK,AS,7.750,80.750,country,1908,120,1
+75,Ceylon,LK,AS,7.750,80.750,country,1911,120,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1911,120,1
+235,Bengal,IN,AS,24.000,88.000,civila,1910,120,1
+235,Bengal,IN,AS,24.000,88.000,civila,1911,120,2
+319,Seychelles,SC,AF,-4.583,55.667,country,1905,120,3
+319,Seychelles,SC,AF,-4.583,55.667,country,1906,120,1
+319,Seychelles,SC,AF,-4.583,55.667,country,1907,120,4
+319,Seychelles,SC,AF,-4.583,55.667,country,1908,120,1
+319,Seychelles,SC,AF,-4.583,55.667,country,1910,120,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1905,120,6
+341,Mauritius,MU,AF,-20.300,57.583,country,1906,120,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1907,120,4
+341,Mauritius,MU,AF,-20.300,57.583,country,1908,120,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1910,120,2
+346,Canada,CA,NA,60.109,-113.643,country,1907,120,1
+346,Canada,CA,NA,60.109,-113.643,country,1911,120,2
+373,Australia,AU,OC,-25.000,135.000,country,1905,120,6
+373,Australia,AU,OC,-25.000,135.000,country,1906,120,1
+373,Australia,AU,OC,-25.000,135.000,country,1907,120,7
+373,Australia,AU,OC,-25.000,135.000,country,1908,120,2
+373,Australia,AU,OC,-25.000,135.000,country,1910,120,2
+373,Australia,AU,OC,-25.000,135.000,country,1911,120,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,2
+521,South Africa,ZA,AF,-29.000,24.000,country,1910,120,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1911,120,2
+553,Gold Coast,GH,AF,8.100,-1.200,country,1905,120,1
+553,Gold Coast,GH,AF,8.100,-1.200,country,1910,120,1
+554,Labuan,MY,AS,5.277,115.242,ppla,1905,120,2
+554,Labuan,MY,AS,5.277,115.242,ppla,1907,120,1
+554,Labuan,MY,AS,5.277,115.242,ppla,1908,120,1
+558,Lagos,NG,AF,6.453,3.396,ppl,1906,120,2
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1910,120,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1910,120,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1911,120,1
+573,Borneo,ID,AS,1.000,114.000,rgn,1911,120,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1905,120,3
+607,New South Wales,AU,OC,-33.000,146.000,civila,1907,120,2
+607,New South Wales,AU,OC,-33.000,146.000,civila,1908,120,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1911,120,1
+608,Gambia,GM,AF,13.500,-15.500,country,1905,120,4
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1910,120,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1911,120,2
+618,British Honduras,BZ,NA,17.250,-88.750,country,1911,120,1
+653,Honduras,HN,NA,15.000,-86.500,country,1905,120,2
+653,Honduras,HN,NA,15.000,-86.500,country,1911,120,1
+654,Barbados,BB,NA,13.167,-59.533,country,1905,120,3
+655,British Guiana,GY,SA,5.000,-59.000,country,1905,120,2
+687,Guiana,GY,SA,5.000,-59.000,country,1906,120,1
+687,Guiana,GY,SA,5.000,-59.000,country,1911,120,2
+804,Nigeria,NG,AF,10.000,8.000,country,1907,120,3
+804,Nigeria,NG,AF,10.000,8.000,country,1910,120,2
+804,Nigeria,NG,AF,10.000,8.000,country,1911,120,2
+838,Pemba,MZ,AF,-12.974,40.518,ppla,1911,120,1
+840,Trinidad,TT,NA,11.000,-61.000,country,1905,120,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1905,120,4
+929,Fiji,FJ,OC,-18.000,178.000,country,1906,120,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1907,120,4
+929,Fiji,FJ,OC,-18.000,178.000,country,1908,120,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1910,120,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1905,120,3
+963,Queensland,AU,OC,-20.000,145.000,civila,1907,120,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1908,120,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1910,120,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1911,120,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1911,120,3
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1905,120,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1906,120,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1907,120,3
+1109,Dominica,DM,NA,15.500,-61.333,country,1905,120,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1906,120,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1907,120,4
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1911,120,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1905,120,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1906,120,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1905,120,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1906,120,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1907,120,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1905,120,2
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1905,120,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1911,120,1
+1311,Cai,EG,AF,30.063,31.250,pplc,1905,120,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1905,120,3
+1396,South Australia,AU,OC,-25.000,135.000,country,1907,120,3
+1396,South Australia,AU,OC,-25.000,135.000,country,1908,120,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1910,120,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1911,120,2
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1906,120,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1911,120,1
+1472,Papua,PG,OC,-6.000,147.000,country,1907,120,1
+1523,Burmah,MM,AS,21.000,96.000,country,1911,120,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1905,120,2
+1596,Quebec,CA,NA,52.000,-71.999,civila,1907,120,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1905,120,2
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1906,120,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1907,120,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1905,120,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1906,120,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1907,120,1
+1769,Malta,MT,EU,35.917,14.433,country,1905,120,2
+1769,Malta,MT,EU,35.917,14.433,country,1906,120,2
+1769,Malta,MT,EU,35.917,14.433,country,1907,120,1
+1769,Malta,MT,EU,35.917,14.433,country,1910,120,1
+1769,Malta,MT,EU,35.917,14.433,country,1911,120,1
+1792,West India,IN,AS,22.000,79.000,country,1905,120,1
+1792,West India,IN,AS,22.000,79.000,country,1911,120,2
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1905,120,2
+1949,Assam,IN,AS,26.000,93.000,civila,1910,120,1
+1949,Assam,IN,AS,26.000,93.000,civila,1911,120,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1910,120,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1911,120,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1905,120,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1907,120,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1908,120,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1910,120,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1911,120,1
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1905,120,3
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1906,120,1
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1907,120,3
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1908,120,1
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1910,120,1
+2147,Tasmania,AU,OC,-42.000,147.000,civila,1911,120,2
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1905,120,1
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1907,120,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1911,120,1
+2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1905,120,3
+2169,North America,US,NA,39.760,-98.500,country,1905,120,2
+2333,Labrador,PH,AS,16.028,120.144,ppl,1911,120,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1905,120,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1905,120,2
+2546,Grenada,GD,NA,12.117,-61.667,country,1905,120,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1905,120,3
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1906,120,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1907,120,5
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1908,120,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1910,120,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1911,120,2
+2595,Victoria,HK,AS,22.286,114.158,pplc,1905,120,3
+2595,Victoria,HK,AS,22.286,114.158,pplc,1907,120,1
+2595,Victoria,HK,AS,22.286,114.158,pplc,1911,120,1
+2909,Windward Islands,PF,OC,-17.500,-149.500,civila,1905,120,1
+2911,Bermudas,BM,NA,32.333,-64.750,civil,1911,120,2
+3294,Hong,DK,EU,55.512,11.290,ppl,1905,120,2
+3294,Hong,DK,EU,55.512,11.290,ppl,1906,120,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1907,120,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1908,120,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1911,120,1
+3347,Cyprus,CY,EU,35.000,33.000,country,1906,120,2
+3347,Cyprus,CY,EU,35.000,33.000,country,1907,120,1
+7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1905,120,1
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1908,120,1
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1909,120,1
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1910,120,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1905,120,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1911,120,1
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1907,120,1
+10127,Victoria,CA,NA,48.433,-123.369,ppla,1907,120,2
+10201,Northern Territory,AU,OC,-20.000,134.000,civila,1905,120,2
+10201,Northern Territory,AU,OC,-20.000,134.000,civila,1907,120,1
+10201,Northern Territory,AU,OC,-20.000,134.000,civila,1911,120,1
+12040,Nyasaland,MW,AF,-13.500,34.000,country,1908,120,1
+12245,Uganda Protectorate,UG,AF,1.250,32.500,country,1907,120,1
+12245,Uganda Protectorate,UG,AF,1.250,32.500,country,1911,120,2
+12910,Brunei,BN,AS,4.500,114.667,country,1911,120,1
+14955,Southern Rhodesia,ZW,AF,-19.000,29.750,country,1905,120,1
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1907,120,4
+16062,Swaziland,SZ,AF,-26.500,31.500,country,1905,120,1
+16062,Swaziland,SZ,AF,-26.500,31.500,country,1908,120,1
+16062,Swaziland,SZ,AF,-26.500,31.500,country,1910,120,1
+16062,Swaziland,SZ,AF,-26.500,31.500,country,1911,120,1
+26072,Bechuanaland Protectorate,BW,AF,-22.000,24.000,country,1907,120,2
+26072,Bechuanaland Protectorate,BW,AF,-22.000,24.000,country,1910,120,1
+29855,North Borneo,ID,AS,1.000,114.000,rgn,1911,120,2
+31014,Falkland,GB,EU,56.251,-3.206,ppl,1905,120,1

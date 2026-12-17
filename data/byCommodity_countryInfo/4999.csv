@@ -1,0 +1,255 @@
+loID,location,country,continent,lat,lon,feature,year,collection,count
+48,Mexico,MX,NA,23.000,-102.000,country,1898,120,3
+48,Mexico,MX,NA,23.000,-102.000,country,1899,120,2
+48,Mexico,MX,NA,23.000,-102.000,country,1903,120,1
+52,Africa,,,7.188,21.094,continent,1877,118,1
+52,Africa,,,7.188,21.094,continent,1881,118,1
+52,Africa,,,7.188,21.094,continent,1896,120,1
+52,Africa,,,7.188,21.094,continent,1897,120,8
+52,Africa,,,7.188,21.094,continent,1898,120,6
+52,Africa,,,7.188,21.094,continent,1900,120,4
+52,Africa,,,7.188,21.094,continent,1902,120,9
+52,Africa,,,7.188,21.094,continent,1903,120,1
+52,Africa,,,7.188,21.094,continent,1904,120,1
+52,Africa,,,7.188,21.094,continent,1905,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1892,118,1
+61,Egypt,EG,AF,27.000,30.000,country,1895,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1896,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1897,120,3
+61,Egypt,EG,AF,27.000,30.000,country,1898,120,2
+61,Egypt,EG,AF,27.000,30.000,country,1899,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1900,120,1
+61,Egypt,EG,AF,27.000,30.000,country,1902,120,3
+61,Egypt,EG,AF,27.000,30.000,country,1903,120,1
+69,Europe,,,48.691,9.141,continent,1877,118,2
+69,Europe,,,48.691,9.141,continent,1908,120,1
+90,America,US,NA,39.760,-98.500,country,1877,118,1
+90,America,US,NA,39.760,-98.500,country,1895,120,1
+90,America,US,NA,39.760,-98.500,country,1896,120,1
+90,America,US,NA,39.760,-98.500,country,1900,120,1
+90,America,US,NA,39.760,-98.500,country,1902,120,1
+90,America,US,NA,39.760,-98.500,country,1903,120,2
+97,France,FR,EU,46.000,2.000,country,1896,120,1
+97,France,FR,EU,46.000,2.000,country,1898,120,1
+97,France,FR,EU,46.000,2.000,country,1899,120,2
+97,France,FR,EU,46.000,2.000,country,1900,120,2
+97,France,FR,EU,46.000,2.000,country,1903,120,2
+110,China,CN,AS,35.000,105.000,country,1898,120,2
+110,China,CN,AS,35.000,105.000,country,1900,120,1
+110,China,CN,AS,35.000,105.000,country,1902,120,1
+112,Ireland,IE,EU,53.000,-8.000,country,1877,118,1
+112,Ireland,IE,EU,53.000,-8.000,country,1881,118,1
+129,Italy,IT,EU,42.833,12.833,country,1898,120,4
+129,Italy,IT,EU,42.833,12.833,country,1899,120,2
+129,Italy,IT,EU,42.833,12.833,country,1900,120,3
+129,Italy,IT,EU,42.833,12.833,country,1902,120,3
+129,Italy,IT,EU,42.833,12.833,country,1903,120,1
+129,Italy,IT,EU,42.833,12.833,country,1905,120,1
+162,Macao,MO,AS,22.201,113.546,pplc,1902,120,1
+177,Asia,,,29.841,89.297,continent,1877,118,1
+177,Asia,,,29.841,89.297,continent,1881,118,1
+247,Tunis,TN,AF,34.000,9.000,country,1897,120,4
+247,Tunis,TN,AF,34.000,9.000,country,1899,120,2
+247,Tunis,TN,AF,34.000,9.000,country,1900,120,1
+247,Tunis,TN,AF,34.000,9.000,country,1902,120,2
+247,Tunis,TN,AF,34.000,9.000,country,1903,120,1
+247,Tunis,TN,AF,34.000,9.000,country,1905,120,1
+283,Austria,AT,EU,47.333,13.333,country,1892,118,1
+318,Greece,GR,EU,39.000,22.000,country,1881,118,1
+318,Greece,GR,EU,39.000,22.000,country,1899,120,1
+318,Greece,GR,EU,39.000,22.000,country,1900,120,3
+318,Greece,GR,EU,39.000,22.000,country,1902,120,1
+319,Seychelles,SC,AF,-4.583,55.667,country,1905,120,1
+332,Amsterdam,NL,EU,52.374,4.890,pplc,1834,120,1
+340,Good Hope,US,NA,34.116,-86.864,ppl,1899,120,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1904,120,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1905,120,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1877,118,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1881,118,1
+346,Canada,CA,NA,60.109,-113.643,country,1898,120,1
+347,United States,US,NA,39.760,-98.500,country,1895,120,1
+347,United States,US,NA,39.760,-98.500,country,1896,120,1
+347,United States,US,NA,39.760,-98.500,country,1898,120,1
+347,United States,US,NA,39.760,-98.500,country,1900,120,1
+347,United States,US,NA,39.760,-98.500,country,1902,120,1
+347,United States,US,NA,39.760,-98.500,country,1903,120,2
+371,Spain,ES,EU,40.000,-4.000,country,1898,120,4
+371,Spain,ES,EU,40.000,-4.000,country,1899,120,2
+371,Spain,ES,EU,40.000,-4.000,country,1900,120,3
+371,Spain,ES,EU,40.000,-4.000,country,1902,120,2
+371,Spain,ES,EU,40.000,-4.000,country,1903,120,1
+373,Australia,AU,OC,-25.000,135.000,country,1908,120,1
+380,Germany,DE,EU,51.500,10.500,country,1898,120,5
+380,Germany,DE,EU,51.500,10.500,country,1899,120,2
+380,Germany,DE,EU,51.500,10.500,country,1900,120,2
+380,Germany,DE,EU,51.500,10.500,country,1903,120,2
+383,Peru,PE,SA,-10.000,-75.250,country,1898,120,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1898,120,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1899,120,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1903,120,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1899,120,3
+441,Algeria,DZ,AF,28.000,3.000,country,1898,120,4
+441,Algeria,DZ,AF,28.000,3.000,country,1900,120,2
+441,Algeria,DZ,AF,28.000,3.000,country,1902,120,1
+441,Algeria,DZ,AF,28.000,3.000,country,1903,120,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,2
+463,Marseilles,FR,EU,43.297,5.381,ppla,1834,120,2
+476,Russia,RU,EU,60.000,100.000,country,1834,120,15
+476,Russia,RU,EU,60.000,100.000,country,1876,106,1
+476,Russia,RU,EU,60.000,100.000,country,1892,118,1
+476,Russia,RU,EU,60.000,100.000,country,1896,120,1
+476,Russia,RU,EU,60.000,100.000,country,1898,120,5
+476,Russia,RU,EU,60.000,100.000,country,1899,120,2
+476,Russia,RU,EU,60.000,100.000,country,1900,120,3
+476,Russia,RU,EU,60.000,100.000,country,1903,120,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1898,120,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1898,120,6
+562,West Africa,TN,AF,35.505,11.062,ppla,1899,120,5
+562,West Africa,TN,AF,35.505,11.062,ppla,1902,120,2
+562,West Africa,TN,AF,35.505,11.062,ppla,1905,120,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1898,120,1
+687,Guiana,GY,SA,5.000,-59.000,country,1900,120,2
+687,Guiana,GY,SA,5.000,-59.000,country,1902,120,1
+959,Portugal,PT,EU,39.695,-8.131,country,1834,120,11
+959,Portugal,PT,EU,39.695,-8.131,country,1896,120,1
+959,Portugal,PT,EU,39.695,-8.131,country,1898,120,4
+959,Portugal,PT,EU,39.695,-8.131,country,1899,120,2
+959,Portugal,PT,EU,39.695,-8.131,country,1900,120,3
+959,Portugal,PT,EU,39.695,-8.131,country,1902,120,3
+959,Portugal,PT,EU,39.695,-8.131,country,1903,120,2
+959,Portugal,PT,EU,39.695,-8.131,country,1905,120,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1898,120,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1902,120,2
+965,East Africa,TN,AF,35.505,11.062,ppla,1905,120,2
+968,Philippine Islands,PH,AS,13.000,122.000,country,1898,120,1
+968,Philippine Islands,PH,AS,13.000,122.000,country,1902,120,1
+968,Philippine Islands,PH,AS,13.000,122.000,country,1904,120,1
+982,Belgium,BE,EU,50.750,4.500,country,1834,120,16
+982,Belgium,BE,EU,50.750,4.500,country,1898,120,2
+982,Belgium,BE,EU,50.750,4.500,country,1899,120,1
+982,Belgium,BE,EU,50.750,4.500,country,1900,120,2
+982,Belgium,BE,EU,50.750,4.500,country,1902,120,1
+982,Belgium,BE,EU,50.750,4.500,country,1903,120,2
+1013,Norway,NO,EU,62.000,10.000,country,1834,120,15
+1013,Norway,NO,EU,62.000,10.000,country,1898,120,4
+1013,Norway,NO,EU,62.000,10.000,country,1899,120,2
+1013,Norway,NO,EU,62.000,10.000,country,1900,120,2
+1013,Norway,NO,EU,62.000,10.000,country,1902,120,1
+1013,Norway,NO,EU,62.000,10.000,country,1903,120,2
+1028,Roumania,RO,EU,46.000,25.000,country,1898,120,2
+1028,Roumania,RO,EU,46.000,25.000,country,1900,120,1
+1028,Roumania,RO,EU,46.000,25.000,country,1902,120,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1899,120,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1900,120,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1902,120,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1899,120,2
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1905,120,1
+1402,Antwerp,BE,EU,51.266,4.371,civil,1834,120,16
+1407,Sweden,SE,EU,62.000,15.000,country,1898,120,2
+1407,Sweden,SE,EU,62.000,15.000,country,1899,120,2
+1407,Sweden,SE,EU,62.000,15.000,country,1900,120,1
+1407,Sweden,SE,EU,62.000,15.000,country,1902,120,1
+1407,Sweden,SE,EU,62.000,15.000,country,1903,120,2
+1408,Denmark,DK,EU,56.000,10.000,country,1834,120,2
+1408,Denmark,DK,EU,56.000,10.000,country,1898,120,3
+1408,Denmark,DK,EU,56.000,10.000,country,1899,120,2
+1408,Denmark,DK,EU,56.000,10.000,country,1900,120,2
+1408,Denmark,DK,EU,56.000,10.000,country,1902,120,1
+1408,Denmark,DK,EU,56.000,10.000,country,1903,120,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1903,120,1
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1899,120,1
+1644,Persia,IR,AS,32.000,53.000,country,1900,120,1
+1644,Persia,IR,AS,32.000,53.000,country,1902,120,1
+1644,Persia,IR,AS,32.000,53.000,country,1904,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1889,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1895,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1897,120,3
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1898,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1900,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1902,120,2
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1903,120,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1905,120,1
+1769,Malta,MT,EU,35.917,14.433,country,1899,120,3
+1769,Malta,MT,EU,35.917,14.433,country,1905,120,1
+1785,Azores,PT,EU,37.741,-25.673,rgn,1834,120,15
+1785,Azores,PT,EU,37.741,-25.673,rgn,1898,120,1
+1785,Azores,PT,EU,37.741,-25.673,rgn,1899,120,1
+1785,Azores,PT,EU,37.741,-25.673,rgn,1900,120,2
+1785,Azores,PT,EU,37.741,-25.673,rgn,1902,120,3
+1785,Azores,PT,EU,37.741,-25.673,rgn,1905,120,1
+1792,West India,IN,AS,22.000,79.000,country,1898,120,4
+1792,West India,IN,AS,22.000,79.000,country,1899,120,6
+1792,West India,IN,AS,22.000,79.000,country,1900,120,1
+1792,West India,IN,AS,22.000,79.000,country,1902,120,2
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1898,120,1
+1860,Sardinia,IT,EU,40.000,9.000,civila,1834,120,4
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1898,120,4
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1899,120,3
+2015,Greenwich,GB,EU,51.450,0.050,civil,1908,120,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1896,120,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1899,120,3
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1903,120,2
+2497,Madeira,US,NA,39.191,-84.364,ppl,1898,120,2
+2497,Madeira,US,NA,39.191,-84.364,ppl,1899,120,2
+2497,Madeira,US,NA,39.191,-84.364,ppl,1900,120,1
+2497,Madeira,US,NA,39.191,-84.364,ppl,1902,120,1
+2502,North Africa,TN,AF,35.505,11.062,ppla,1898,120,1
+2502,North Africa,TN,AF,35.505,11.062,ppla,1902,120,1
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1899,120,1
+2825,Havre,FR,EU,49.494,0.108,ppl,1834,120,2
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1834,120,6
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1898,120,2
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1899,120,2
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1900,120,3
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1902,120,2
+2965,Madeira,PT,EU,32.667,-16.750,civila,1903,120,1
+3086,Constantinople,TR,AS,41.014,28.950,ppla,1913,118,4
+3118,Iceland,IS,EU,65.000,-18.000,country,1896,120,1
+3118,Iceland,IS,EU,65.000,-18.000,country,1900,120,1
+3122,Faroe Islands,FO,EU,62.000,-7.000,rgn,1902,120,1
+3122,Faroe Islands,FO,EU,62.000,-7.000,rgn,1903,120,1
+3227,Bulgaria,BG,EU,42.667,25.250,country,1899,120,1
+3227,Bulgaria,BG,EU,42.667,25.250,country,1900,120,1
+3227,Bulgaria,BG,EU,42.667,25.250,country,1902,120,2
+3318,Wurtemberg,DE,EU,48.500,9.000,civila,1834,120,12
+3347,Cyprus,CY,EU,35.000,33.000,country,1897,120,2
+3347,Cyprus,CY,EU,35.000,33.000,country,1900,120,1
+3347,Cyprus,CY,EU,35.000,33.000,country,1902,120,1
+3347,Cyprus,CY,EU,35.000,33.000,country,1903,120,1
+3347,Cyprus,CY,EU,35.000,33.000,country,1910,120,2
+3388,Colombia,CO,SA,4.000,-73.250,country,1899,120,1
+3869,Cambodia,KH,AS,13.000,105.000,country,1900,120,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1896,120,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1898,120,3
+4629,Chile,CL,SA,-30.000,-71.000,country,1899,120,2
+4629,Chile,CL,SA,-30.000,-71.000,country,1903,120,2
+5575,Poland,PL,EU,52.000,20.000,country,1892,118,1
+6875,Ostend,BE,EU,51.223,2.912,ppl,1834,120,17
+7073,Maranham,BR,SA,-5.000,-45.000,civila,1834,120,11
+7113,Greenland,BB,NA,13.250,-59.567,ppla,1900,120,1
+7113,Greenland,BB,NA,13.250,-59.567,ppla,1903,120,1
+7135,Patras,GR,EU,38.244,21.734,ppla,1834,120,13
+7154,Aden,YE,AS,12.779,45.037,ppla,1904,120,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1905,120,1
+7177,Bremen,DE,EU,53.075,8.808,ppla,1834,120,15
+7711,Congo Free State,CD,AF,-2.500,23.500,country,1900,120,1
+7711,Congo Free State,CD,AF,-2.500,23.500,country,1902,120,1
+7711,Congo Free State,CD,AF,-2.500,23.500,country,1903,120,1
+8036,Crete,GR,EU,35.156,24.895,civila,1900,120,1
+8147,Saxony,DE,EU,51.000,13.250,civila,1834,120,13
+9534,Macedonia,MK,EU,41.667,21.750,country,1905,120,1
+9810,Tripoli,LB,AS,34.437,35.850,ppla,1910,120,2
+11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1898,120,1
+11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1899,120,1
+11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1903,120,1
+22465,New York,US,NA,43.000,-75.500,civila,1834,120,2
+26477,Azores,PT,EU,38.500,-28.000,civila,1903,120,1
+47408,Jan Mayen,SJ,EU,70.983,-8.500,civila,1881,118,1
+53971,San Marino,SM,EU,43.937,12.446,country,1877,118,1
+63624,South Sweden,SE,EU,62.000,15.000,country,1898,120,1
+63624,South Sweden,SE,EU,62.000,15.000,country,1900,120,1
+89503,North Russia,RU,EU,60.000,100.000,country,1898,120,1
+89503,North Russia,RU,EU,60.000,100.000,country,1900,120,1
+96198,Eski Zagra,BG,EU,42.433,25.642,ppla,1872,118,1
+1174171,North Sweden,SE,EU,62.000,15.000,country,1900,120,1
+1880890,North Guatemala,GT,NA,15.500,-90.250,country,1898,120,1

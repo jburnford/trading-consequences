@@ -1,0 +1,80 @@
+# Trading Consequences: Location Cloud, rebuilt
+
+A rebuild of the Location Cloud from the Trading Consequences project (2012–2014), which text-mined
+about 200,000 nineteenth-century documents for mentions of commodities and the places printed near them.
+The original site is offline. This version runs from static files: open the page, enter a commodity, and
+it shows the fifty places most often mentioned with that commodity in each decade from 1800 to 1919.
+
+**Site:** https://jburnford.github.io/trading-consequences/?com=Coffee
+
+Background: Clifford, Alex, Coates, Klein, Watson, "Geoparsing history: Locating commodities in ten million
+pages of nineteenth-century sources", *Historical Methods* 49:3 (2016).
+
+## What is original and what is new
+
+Recovered from the Wayback Machine capture of the 2017 site, written by the original project team
+(credits are under ABOUT on the page; no licence was published with them):
+
+- the page layout and About text in `index.html`
+- `css/styleFile.css`, `icons/`
+- `scripts/about.js` (lightly changed so that it no longer needs jQuery)
+
+The Wayback Machine never archived the scripts that drew the cloud, or its data. These were written new
+in December 2026 against the project database:
+
+- every other file in `scripts/`, and `css/rebuild.css`
+- everything in `data/` and `build/`
+
+`libraries/d3.v3.min.js` is D3 version 3 (BSD licence).
+
+The rebuild differs from the original in four ways:
+
+1. **One label per name.** The geoparser often put one printed name on several gazetteer entries, so the
+   old page could show two "Italy" labels in a decade. Labels are now merged by printed name; clicking a
+   label lists the entries behind it.
+2. **Collection filter.** Mentions can be limited to one or more of the source collections.
+3. **Commodity list.** The search offers by default only the commodity names that match the commodity
+   vocabulary of the [Global Ghost Acres](https://github.com/jburnford/spark-drive-archive) project
+   (544 of 2,009). The match is an unreviewed first pass; choose "all" in the menu for the full list.
+4. **United Kingdom.** Places the gazetteer puts in the United Kingdom are left out unless the box is
+   ticked. Ireland is coded separately and stays.
+
+The continent selector and the minimum-mentions slider are new designs, not copies of the originals.
+The original's example sentences and document lists are not included.
+
+## Data
+
+`data/` holds counts only, no text from the documents.
+
+- `byCommodity_countryInfo/{id}.csv`: for each of the 2,009 commodities with at least 200
+  commodity–place relations in 1800–1920, the count by place, year and collection
+- `commodities.csv`, `collections.csv`, `continentData.csv`
+- `allCommodityLocationCounts_byYear.csv`: all relations by year and collection, used to scale the yearly chart
+
+A "relation" is a commodity mention and a place mention that the original text-mining pipeline linked
+within a sentence. The counts come from the project's PostgreSQL database as it was dumped, with one set
+of corrections applied.
+
+## Corrections
+
+`corrections/` documents the first correction batch: 244 gazetteer placements of 44 country names
+(447,546 mentions) that the geoparser had put on towns, embassies and farms of the same name, such as
+"Italy" on Italy, Texas. They are moved to the country.
+
+- `curated_country_placements.tsv`: each correction, with its rationale
+- `country_corrections.sql`: the script that applies them as a view; the original tables are not altered
+- `country_corrections.md`: the write-up, with sample sentences
+
+Known errors not yet corrected include people's names placed as towns ("Captain Cook" in Hawaii) and
+city names read as commodities ("Madras (Cloth)", "Cork (Material)").
+
+## Run locally
+
+```bash
+python3 -m http.server 8765
+```
+
+Then open http://127.0.0.1:8765/index.html?com=Coffee
+
+`build/build_data.py` regenerates `data/` from tab-separated exports of the database;
+`build/build_commodity_crosswalk.py` matches commodity names to the vocabulary.
