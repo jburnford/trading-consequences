@@ -1,7 +1,7 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 50,Jamaica,JM,NA,18.167,-77.250,country,1891,120,1,1
 51,India,IN,AS,22.000,79.000,country,1883,120,1,2
-52,Africa,,,7.188,21.094,continent,1840,120,0,1
+52,Africa,,,7.188,21.094,continent,1840,120,1,1
 52,Africa,,,7.188,21.094,continent,1853,120,1,2
 52,Africa,,,7.188,21.094,continent,1894,120,1,2
 52,Africa,,,7.188,21.094,continent,1897,120,1,2
@@ -23,7 +23,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 99,York,GB,EU,53.958,-1.083,ppl,1887,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1894,120,1,4
 103,Scotland,GB,EU,56.000,-4.000,civila,1897,120,1,1
-105,Mil,IT,EU,45.464,9.190,ppla,1891,120,0,1
+105,Mil,IT,EU,45.464,9.190,ppla,1891,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1908,120,1,1
 110,China,CN,AS,35.000,105.000,country,1897,120,1,1
 110,China,CN,AS,35.000,105.000,country,1898,120,1,3
@@ -33,7 +33,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 129,Italy,IT,EU,42.833,12.833,country,1877,120,1,1
 140,Uk,GB,EU,54.758,-2.695,country,1899,120,1,1
 140,Uk,GB,EU,54.758,-2.695,country,1919,120,1,3
-150,Bombay,IN,AS,19.073,72.883,ppla,1877,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1877,120,1,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1883,120,1,2
 198,Belfast,GB,EU,54.583,-5.933,ppla,1869,120,1,1
 210,Us,US,NA,39.760,-98.500,country,1839,120,1,1
@@ -75,7 +75,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 380,Germany,DE,EU,51.500,10.500,country,1896,120,1,2
 380,Germany,DE,EU,51.500,10.500,country,1909,120,0,1
 383,Peru,PE,SA,-10.000,-75.250,country,1877,120,1,1
-438,Ohio,US,NA,40.250,-83.000,civila,1891,120,0,1
+438,Ohio,US,NA,40.250,-83.000,civila,1891,120,1,1
 441,Algeria,DZ,AF,28.000,3.000,country,1877,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1906,120,1,1
 449,Swansea,GB,EU,51.621,-3.943,ppl,1879,120,1,1
@@ -83,15 +83,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 476,Russia,RU,EU,60.000,100.000,country,1877,120,1,1
 481,Burma,MM,AS,21.000,96.000,country,1883,120,1,2
 501,Canterbury,AU,OC,-37.825,145.085,ppl,1880,120,1,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1840,120,0,1
-608,Gambia,GM,AF,13.500,-15.500,country,1840,120,0,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1840,120,1,1
+608,Gambia,GM,AF,13.500,-15.500,country,1840,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1875,120,1,1
 703,Mysore,IN,AS,13.500,76.000,civila,1883,120,1,2
-703,Mysore,IN,AS,13.500,76.000,civila,1914,120,0,1
+703,Mysore,IN,AS,13.500,76.000,civila,1914,120,1,1
 726,Ipswich,GB,EU,52.059,1.155,ppl,1863,120,1,1
 728,Cambridge,US,NA,42.375,-71.106,ppl,1900,120,1,1
 865,Central Provinces,GH,AF,5.500,-1.000,civila,1883,120,1,1
-880,Lisbon,PT,EU,38.717,-9.133,pplc,1888,120,0,1
+880,Lisbon,PT,EU,38.717,-9.133,pplc,1888,120,1,1
 906,Chicago,US,NA,41.850,-87.650,ppl,1877,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1877,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1877,120,1,1
@@ -99,11 +99,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1897,120,1,1
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1898,120,1,3
 1030,Birmingham,GB,EU,52.481,-1.900,ppl,1900,120,1,1
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1891,120,0,2
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1891,120,1,2
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1899,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1904,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1914,120,1,2
-1043,Kashmir,IN,AS,33.917,76.667,civila,1914,120,0,1
+1043,Kashmir,IN,AS,33.917,76.667,civila,1914,120,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1875,120,1,1
 1148,Stirling,GB,EU,56.119,-3.937,ppl,1904,120,1,1
 1187,Co,US,NA,39.000,-105.501,civila,1839,120,1,1
@@ -130,7 +130,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2441,Chatham,GB,EU,51.379,0.528,ppl,1874,120,0,1
 2504,Wandsworth,GB,EU,51.457,-0.191,civil,1868,120,1,2
 2559,Cardiff,GB,EU,51.480,-3.180,ppla,1900,120,1,1
-2584,Dundee,GB,EU,56.469,-2.975,ppl,1891,120,0,1
+2584,Dundee,GB,EU,56.469,-2.975,ppl,1891,120,1,1
 2966,Co Co,US,NA,39.000,-105.501,civila,1844,120,1,2
 2966,Co Co,US,NA,39.000,-105.501,civila,1864,120,1,2
 2966,Co Co,US,NA,39.000,-105.501,civila,1894,120,1,1
@@ -149,14 +149,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 4605,Alabama,US,NA,32.750,-86.750,civila,1877,120,1,1
 4784,Oudh,IN,AS,26.800,82.204,ppl,1883,120,1,1
 4956,Hi,DE,EU,52.127,9.965,civil,1866,120,1,2
-4968,Baluchistan,PK,AS,28.478,65.644,civila,1914,120,0,1
+4968,Baluchistan,PK,AS,28.478,65.644,civila,1914,120,1,1
 4975,Hyderabad,IN,AS,17.384,78.456,ppla,1883,120,1,1
-4975,Hyderabad,IN,AS,17.384,78.456,ppla,1914,120,0,1
-5356,Holt,US,NA,42.641,-84.515,ppl,1868,120,0,1
+4975,Hyderabad,IN,AS,17.384,78.456,ppla,1914,120,1,1
+5356,Holt,US,NA,42.641,-84.515,ppl,1868,120,1,1
 6905,Kent,GB,EU,51.167,0.667,civil,1871,120,1,1
-6906,Bangor,GB,EU,54.653,-5.669,ppl,1901,120,0,1
+6906,Bangor,GB,EU,54.653,-5.669,ppl,1901,120,1,1
 7112,Leicester,GB,EU,52.639,-1.132,ppl,1855,120,1,2
-7130,Punjab,IN,AS,30.917,75.417,civila,1914,120,0,1
+7130,Punjab,IN,AS,30.917,75.417,civila,1914,120,1,1
 7137,Sc,US,NA,34.000,-81.000,civila,1858,120,1,2
 7153,Moldavia,MD,EU,47.250,28.583,country,1877,120,1,1
 7764,Os Co,KG,AS,40.515,72.808,ppla,1908,107,1,1
@@ -165,7 +165,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9201,Indiana,US,NA,40.000,-86.250,civila,1877,120,1,1
 9204,West Virginia,US,NA,38.500,-80.500,civila,1877,120,1,1
 10201,Northern Territory,AU,OC,-20.000,134.000,civila,1896,120,1,1
-10618,Yarmouth,GB,EU,52.608,1.731,ppl,1868,120,0,1
+10618,Yarmouth,GB,EU,52.608,1.731,ppl,1868,120,1,1
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1879,120,1,1
 12551,Bournemouth,GB,EU,50.720,-1.880,ppl,1879,120,1,1
 12816,Bua,SE,EU,57.567,12.667,ppl,1887,120,1,1
@@ -174,45 +174,45 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 13724,Stornoway,GB,EU,58.209,-6.386,ppl,1914,120,1,2
 15788,Ripon,GB,EU,54.135,-1.521,ppl,1860,120,1,1
 15892,Donegal,IE,EU,54.917,-8.000,civil,1914,120,1,1
-16321,Limerick,IE,EU,52.665,-8.623,ppl,1891,120,0,1
+16321,Limerick,IE,EU,52.665,-8.623,ppl,1891,120,1,1
 16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1869,120,1,1
-16881,Cyclades,GR,EU,37.417,24.917,civil,1911,120,0,1
+16881,Cyclades,GR,EU,37.417,24.917,civil,1911,120,1,1
 17191,Athlone,IE,EU,53.433,-7.950,ppl,1885,120,1,1
 17191,Athlone,IE,EU,53.433,-7.950,ppl,1886,120,1,1
 17427,Clonmel,IE,EU,52.355,-7.704,ppl,1914,120,1,1
-17430,Wexford,IE,EU,52.500,-6.667,civil,1891,120,0,1
-17451,Wrexham,GB,EU,53.047,-2.991,ppl,1901,120,0,1
+17430,Wexford,IE,EU,52.500,-6.667,civil,1891,120,1,1
+17451,Wrexham,GB,EU,53.047,-2.991,ppl,1901,120,1,1
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1879,120,1,2
 18895,Aldershot,GB,EU,51.248,-0.764,ppl,1874,120,0,1
 18917,Warwick,BM,NA,32.266,-64.807,civila,1887,120,1,1
 19578,Keighley,GB,EU,53.868,-1.907,ppl,1871,120,1,1
-20277,Llandudno,GB,EU,53.325,-3.831,ppl,1901,120,0,1
+20277,Llandudno,GB,EU,53.325,-3.831,ppl,1901,120,1,1
 20335,Hythe,GB,EU,50.860,-1.402,ppl,1871,120,1,1
 20357,Oxford,US,NA,44.132,-70.493,ppl,1900,120,1,1
 21068,Liskeard,GB,EU,50.455,-4.465,ppl,1872,120,1,1
 22692,Kandahar,AF,AS,31.000,65.750,civila,1883,120,1,1
 23825,Oakham,GB,EU,52.667,-0.733,ppl,1855,120,1,2
 23974,Kendal,GB,EU,54.327,-2.748,ppl,1871,120,1,1
-24895,Mountain Ash,GB,EU,51.684,-3.380,ppl,1901,120,0,1
+24895,Mountain Ash,GB,EU,51.684,-3.380,ppl,1901,120,1,1
 25210,Hurstpierpoint,GB,EU,50.934,-0.180,ppl,1871,120,1,1
 25711,Kenilworth,GB,EU,52.343,-1.580,ppl,1871,120,1,1
 27233,Clapham,AU,OC,-34.991,138.600,ppl,1868,120,1,2
-27990,East Lothian,GB,EU,55.917,-2.750,civil,1891,120,0,1
+27990,East Lothian,GB,EU,55.917,-2.750,civil,1891,120,1,1
 28169,Keswick,AU,OC,-34.933,138.567,ppl,1871,120,1,1
 30091,Penzance,GB,EU,50.119,-5.537,ppl,1872,120,1,1
 32317,Kinross,GB,EU,56.205,-3.421,ppl,1895,120,1,1
-34827,Dol,FR,EU,49.357,0.070,ppl,1883,120,0,1
+34827,Dol,FR,EU,49.357,0.070,ppl,1883,120,1,1
 36043,Ut,US,NA,39.250,-111.751,civila,1887,120,1,1
 42232,So Co,CM,AF,3.983,11.600,ppl,1854,120,1,2
 42232,So Co,CM,AF,3.983,11.600,ppl,1864,120,1,2
 42232,So Co,CM,AF,3.983,11.600,ppl,1903,120,1,1
-46370,Llangollen,GB,EU,52.968,-3.171,ppl,1901,120,0,1
-82730,Go Co,BR,SA,-15.581,-49.636,civila,1853,120,0,2
+46370,Llangollen,GB,EU,52.968,-3.171,ppl,1901,120,1,1
+82730,Go Co,BR,SA,-15.581,-49.636,civila,1853,120,1,2
 82730,Go Co,BR,SA,-15.581,-49.636,civila,1894,120,1,1
 82730,Go Co,BR,SA,-15.581,-49.636,civila,1906,120,1,2
 92644,Fah,AF,AS,32.375,62.116,ppla,1888,120,1,1
 104881,Church,GB,EU,53.752,-2.391,ppl,1894,120,1,5
-115865,St. Asaph,GB,EU,53.267,-3.450,ppl,1901,120,0,1
+115865,St. Asaph,GB,EU,53.267,-3.450,ppl,1901,120,1,1
 115867,Kettering,GB,EU,52.398,-0.726,ppl,1871,120,1,1
 116053,West York,US,NA,39.953,-76.751,ppl,1887,120,1,1
 118132,East York,US,NA,39.974,-76.686,ppl,1887,120,1,1
@@ -226,14 +226,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 143378,Colo,US,NA,39.000,-105.501,civila,1887,120,1,1
 147066,Waterford,IE,EU,52.250,-7.500,civil,1898,120,1,1
 149533,Mitchell,US,NA,43.709,-98.030,ppl,1908,120,1,1
-150549,Louth,IE,EU,53.833,-6.500,civil,1891,120,0,1
+150549,Louth,IE,EU,53.833,-6.500,civil,1891,120,1,1
 160903,Aldgate,AU,OC,-35.017,138.733,ppl,1868,120,1,2
-169747,Merthyr Tydfil,GB,EU,51.748,-3.378,ppl,1901,120,0,1
+169747,Merthyr Tydfil,GB,EU,51.748,-3.378,ppl,1901,120,1,1
 238957,Blaby,GB,EU,52.576,-1.164,ppl,1855,120,1,2
-239360,Bridgend,GB,EU,51.506,-3.577,ppl,1901,120,0,1
+239360,Bridgend,GB,EU,51.506,-3.577,ppl,1901,120,1,1
 268805,Glenties,IE,EU,54.798,-8.283,ppl,1866,120,1,1
-282028,Roscommon,IE,EU,53.633,-8.183,ppl,1891,120,0,1
-313983,Mountrath,IE,EU,52.999,-7.473,ppl,1891,120,0,1
+282028,Roscommon,IE,EU,53.633,-8.183,ppl,1891,120,1,1
+313983,Mountrath,IE,EU,52.999,-7.473,ppl,1891,120,1,1
 488361,Dover District,GB,EU,51.133,1.300,ppl,1879,120,1,1
 548945,Deal,GB,EU,51.223,1.404,ppl,1880,120,1,1
 556467,Kidwelly,GB,EU,51.736,-4.303,ppl,1871,120,1,1

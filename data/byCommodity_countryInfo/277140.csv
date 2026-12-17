@@ -18,7 +18,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 467,Nottingham,GB,EU,52.954,-1.150,ppl,1870,120,1,1
 471,Richmond,CA,NA,49.170,-123.137,ppl,1869,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1869,120,1,1
-505,Manchester,GB,EU,53.481,-2.237,ppl,1841,120,0,1
+505,Manchester,GB,EU,53.481,-2.237,ppl,1841,120,1,1
 505,Manchester,GB,EU,53.481,-2.237,ppl,1869,120,1,1
 628,Brighton,GB,EU,50.828,-0.139,ppl,1869,120,1,1
 630,Sheffield,GB,EU,53.383,-1.466,ppl,1864,120,1,1
@@ -31,7 +31,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1030,Birmingham,GB,EU,52.481,-1.900,ppl,1864,120,1,1
 1030,Birmingham,GB,EU,52.481,-1.900,ppl,1869,120,1,1
 1030,Birmingham,GB,EU,52.481,-1.900,ppl,1870,120,1,1
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1849,120,0,1
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1849,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1866,120,0,2
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1867,120,0,1
 1239,Tipperary,IE,EU,52.473,-8.156,ppl,1866,120,0,1
@@ -72,7 +72,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 10576,Halifax,CA,NA,44.645,-63.572,ppla,1864,120,1,1
 10618,Yarmouth,GB,EU,52.608,1.731,ppl,1869,120,1,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1869,120,1,1
-11350,Stockport,GB,EU,53.410,-2.158,ppl,1841,120,0,1
+11350,Stockport,GB,EU,53.410,-2.158,ppl,1841,120,1,1
 11350,Stockport,GB,EU,53.410,-2.158,ppl,1864,120,1,1
 11350,Stockport,GB,EU,53.410,-2.158,ppl,1869,120,1,1
 11350,Stockport,GB,EU,53.410,-2.158,ppl,1870,120,1,1
@@ -89,16 +89,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 15511,St. Clement,JE,EU,49.166,-2.077,civila,1869,120,1,1
 15627,Scarborough,TT,NA,11.183,-60.733,ppla,1869,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1869,120,1,1
-16423,North Britain,GB,EU,54.758,-2.695,country,1849,120,0,1
+16423,North Britain,GB,EU,54.758,-2.695,country,1849,120,1,1
 16780,Shrewsbury,GB,EU,52.710,-2.752,ppl,1869,120,1,1
 17196,Wolverhampton,GB,EU,52.585,-2.123,ppl,1869,120,1,1
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1864,120,1,2
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1869,120,1,2
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1869,120,1,1
-17957,Harwich,GB,EU,51.942,1.284,ppl,1849,120,0,1
+17957,Harwich,GB,EU,51.942,1.284,ppl,1849,120,1,1
 18917,Warwick,BM,NA,32.266,-64.807,civila,1864,120,1,1
 18917,Warwick,BM,NA,32.266,-64.807,civila,1870,120,1,1
-19575,Bolton,GB,EU,53.583,-2.433,ppl,1841,120,0,1
+19575,Bolton,GB,EU,53.583,-2.433,ppl,1841,120,1,1
 19575,Bolton,GB,EU,53.583,-2.433,ppl,1864,120,1,1
 19575,Bolton,GB,EU,53.583,-2.433,ppl,1869,120,1,1
 19576,Macclesfield,GB,EU,53.260,-2.126,ppl,1864,120,1,1
@@ -126,7 +126,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1864,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1869,120,1,1
 23391,Leigh,GB,EU,53.483,-2.517,ppl,1869,120,1,1
-23688,Manchester District,GB,EU,53.481,-2.237,ppl,1849,120,0,1
+23688,Manchester District,GB,EU,53.481,-2.237,ppl,1849,120,1,1
 23756,Doncaster,GB,EU,53.523,-1.137,ppl,1864,120,1,2
 23756,Doncaster,GB,EU,53.523,-1.137,ppl,1869,120,1,2
 23932,Todmorden,GB,EU,53.714,-2.097,ppl,1864,120,1,1
@@ -167,9 +167,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 93700,Llanelly,GB,EU,51.682,-4.162,ppl,1869,120,1,1
 125009,Caistor,GB,EU,53.497,-0.315,ppl,1864,120,1,1
 125009,Caistor,GB,EU,53.497,-0.315,ppl,1869,120,1,1
-145773,Market Drayton,GB,EU,52.905,-2.490,ppl,1873,120,0,1
+145773,Market Drayton,GB,EU,52.905,-2.490,ppl,1873,120,1,1
 148884,Steyning,GB,EU,50.887,-0.328,ppl,1869,120,1,1
-162080,Dublin District,IE,EU,53.333,-6.249,pplc,1849,120,0,1
+162080,Dublin District,IE,EU,53.333,-6.249,pplc,1849,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1864,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1869,120,1,1
 168615,Bath,GB,EU,51.378,-2.359,ppl,1864,120,1,1
@@ -180,12 +180,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 414327,Sub District,ID,AS,-7.249,112.751,ppla,1864,120,1,1
 414327,Sub District,ID,AS,-7.249,112.751,ppla,1869,120,1,2
 556487,Melksham,GB,EU,51.373,-2.140,ppl,1869,120,1,1
-561526,Eaton,AU,OC,-33.317,115.705,ppl,1894,120,0,1
+561526,Eaton,AU,OC,-33.317,115.705,ppl,1894,120,1,1
 665379,Halifax,GB,EU,53.717,-1.850,ppl,1869,120,1,1
 684789,Nottingham,US,NA,43.115,-71.100,ppl,1864,120,1,1
 827491,Hereford City,GB,EU,52.057,-2.715,ppl,1864,120,1,1
 827491,Hereford City,GB,EU,52.057,-2.715,ppl,1869,120,1,1
-827624,Liverpool Borough,GB,EU,53.411,-2.978,ppl,1841,120,0,1
+827624,Liverpool Borough,GB,EU,53.411,-2.978,ppl,1841,120,1,1
 840530,Kempston,GB,EU,52.116,-0.500,ppl,1869,120,1,1
-854604,Borough Of Richmond,AU,OC,-37.818,145.002,ppl,1841,120,0,1
+854604,Borough Of Richmond,AU,OC,-37.818,145.002,ppl,1841,120,1,1
 1006400,West Macclesfield,GB,EU,53.260,-2.126,ppl,1870,120,1,1

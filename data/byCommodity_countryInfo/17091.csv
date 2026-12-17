@@ -5,10 +5,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 305,Windsor,AU,OC,-37.855,144.993,ppl,1894,116,1,3
 346,Canada,CA,NA,60.109,-113.643,country,1893,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1894,116,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1895,116,0,3
-346,Canada,CA,NA,60.109,-113.643,country,1895,116,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1895,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1895,116,1,4
 346,Canada,CA,NA,60.109,-113.643,country,1896,116,1,1
-406,New York,US,NA,40.714,-74.006,ppl,1893,118,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1893,118,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1899,116,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1900,116,1,5
 406,New York,US,NA,40.714,-74.006,ppl,1916,116,1,2
@@ -24,8 +24,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1893,116,1,4
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1894,116,1,7
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1895,116,1,7
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1896,116,0,2
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1896,116,1,5
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1896,116,1,7
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1899,116,1,2
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1900,116,1,6
 1187,Co,US,NA,39.000,-105.501,civila,1895,116,1,1
@@ -49,8 +48,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1893,116,1,7
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,116,1,13
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1895,116,1,11
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,116,0,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,116,1,6
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,116,1,8
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1899,116,1,3
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1900,116,1,5
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1893,116,1,3
@@ -59,11 +57,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1896,116,1,5
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1900,116,1,4
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1893,116,1,14
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1893,118,0,2
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1893,118,1,2
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1894,116,1,20
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1895,116,1,24
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1896,116,0,6
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1896,116,1,16
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1896,116,1,22
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1899,116,1,2
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1900,116,1,16
 1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,1,1
@@ -80,8 +77,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1893,116,1,1
 2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1894,116,1,4
 2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1895,116,1,5
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1896,116,0,1
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1896,116,1,5
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1896,116,1,6
 2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1899,116,1,2
 2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1900,116,1,5
 2278,Columbia,CO,SA,4.000,-73.250,country,1893,116,1,1
@@ -105,8 +101,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7259,Ottawa,CA,NA,45.411,-75.698,pplc,1893,116,1,6
 7259,Ottawa,CA,NA,45.411,-75.698,pplc,1894,116,1,13
 7259,Ottawa,CA,NA,45.411,-75.698,pplc,1895,116,1,17
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1896,116,0,1
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1896,116,1,8
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1896,116,1,9
 7259,Ottawa,CA,NA,45.411,-75.698,pplc,1899,116,1,7
 7259,Ottawa,CA,NA,45.411,-75.698,pplc,1900,116,1,14
 7381,Farnham,GB,EU,51.214,-0.796,ppl,1893,116,1,1
@@ -121,7 +116,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 10565,Que,CA,NA,52.000,-71.999,civila,1895,116,1,1
 10566,Pictou County,CA,NA,45.683,-62.715,ppl,1891,118,0,1
 10576,Halifax,CA,NA,44.645,-63.572,ppla,1892,116,1,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1894,118,0,2
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1894,118,1,2
 10576,Halifax,CA,NA,44.645,-63.572,ppla,1901,116,1,3
 10581,Renfrew,GB,EU,55.872,-4.393,ppl,1893,116,1,1
 10581,Renfrew,GB,EU,55.872,-4.393,ppl,1894,116,1,4
@@ -149,8 +144,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11411,Gatineau,CA,NA,45.477,-75.702,ppl,1896,116,1,3
 11411,Gatineau,CA,NA,45.477,-75.702,ppl,1899,116,1,3
 11411,Gatineau,CA,NA,45.477,-75.702,ppl,1900,116,1,5
-11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1896,116,0,1
-11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1896,116,1,2
+11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1896,116,1,3
 11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1900,116,1,3
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1893,116,1,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1895,116,1,1
@@ -167,17 +161,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11666,Long Lake,US,NA,42.371,-88.128,ppl,1895,116,1,3
 11666,Long Lake,US,NA,42.371,-88.128,ppl,1900,116,1,3
 11807,Chester,US,NA,39.850,-75.356,ppl,1901,116,1,1
-11848,New Glasgow,CA,NA,45.583,-62.649,ppl,1894,118,0,1
+11848,New Glasgow,CA,NA,45.583,-62.649,ppl,1894,118,1,1
 11848,New Glasgow,CA,NA,45.583,-62.649,ppl,1901,116,1,2
 11848,New Glasgow,CA,NA,45.583,-62.649,ppl,1901,118,0,1
-11934,Co.,US,NA,39.000,-105.501,civila,1894,118,0,1
+11934,Co.,US,NA,39.000,-105.501,civila,1894,118,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1898,116,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1916,116,1,2
 12069,Champlain,US,NA,44.986,-73.447,ppl,1893,116,1,1
 12069,Champlain,US,NA,44.986,-73.447,ppl,1894,116,1,1
 12147,Moncton,CA,NA,46.116,-64.802,ppl,1893,116,1,1
 12147,Moncton,CA,NA,46.116,-64.802,ppl,1895,116,1,1
-12157,North Shore,NZ,OC,-36.800,174.750,ppl,1896,116,0,1
+12157,North Shore,NZ,OC,-36.800,174.750,ppl,1896,116,1,1
 12157,North Shore,NZ,OC,-36.800,174.750,ppl,1900,116,1,1
 12195,Owen Sound,CA,NA,44.567,-80.943,ppl,1895,116,1,1
 12195,Owen Sound,CA,NA,44.567,-80.943,ppl,1896,116,1,1
@@ -194,12 +188,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 14218,Erie,US,NA,42.129,-80.085,ppl,1894,116,1,1
 14218,Erie,US,NA,42.129,-80.085,ppl,1895,116,1,1
 14218,Erie,US,NA,42.129,-80.085,ppl,1899,116,1,1
-14219,Sault,FR,EU,49.500,4.362,ppl,1892,116,0,2
+14219,Sault,FR,EU,49.500,4.362,ppl,1892,116,1,2
 14289,Sorel,CA,NA,46.033,-73.116,ppl,1893,116,1,3
 14289,Sorel,CA,NA,46.033,-73.116,ppl,1894,116,1,5
 14289,Sorel,CA,NA,46.033,-73.116,ppl,1895,116,1,4
-14289,Sorel,CA,NA,46.033,-73.116,ppl,1896,116,0,1
-14289,Sorel,CA,NA,46.033,-73.116,ppl,1896,116,1,2
+14289,Sorel,CA,NA,46.033,-73.116,ppl,1896,116,1,3
 14289,Sorel,CA,NA,46.033,-73.116,ppl,1900,116,1,2
 14721,Woodstock,CA,NA,43.133,-80.750,ppl,1894,116,1,1
 16474,Lansdowne,US,NA,39.938,-75.272,ppl,1893,116,1,1
@@ -223,7 +216,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 31032,Port Stanley,FK,SA,-51.700,-57.850,pplc,1895,116,1,4
 31032,Port Stanley,FK,SA,-51.700,-57.850,pplc,1896,116,1,3
 31604,Okanagan,CA,NA,50.364,-119.350,ppl,1893,116,1,1
-32304,Three Rivers,US,NA,41.944,-85.632,ppl,1893,118,0,1
+32304,Three Rivers,US,NA,41.944,-85.632,ppl,1893,118,1,1
 33097,Cobourg,CA,NA,43.960,-78.165,ppl,1893,116,1,1
 33097,Cobourg,CA,NA,43.960,-78.165,ppl,1894,116,1,1
 33097,Cobourg,CA,NA,43.960,-78.165,ppl,1895,116,1,4
@@ -240,7 +233,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 36058,Pembroke,US,NA,43.147,-71.458,ppl,1894,116,1,3
 36200,Lunenburg,CA,NA,44.383,-64.315,ppl,1894,116,1,1
 36200,Lunenburg,CA,NA,44.383,-64.315,ppl,1895,116,1,1
-36754,Westport,US,NA,41.141,-73.358,ppl,1892,116,0,2
+36754,Westport,US,NA,41.141,-73.358,ppl,1892,116,1,2
 36757,Yarmouth,CA,NA,43.833,-66.116,ppl,1896,116,1,1
 37575,Sydney,CA,NA,46.135,-60.183,ppl,1900,116,1,4
 44740,Centreville,US,NA,38.840,-77.429,ppl,1894,116,1,1
@@ -253,7 +246,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 49472,Parry Sound,CA,NA,45.347,-80.035,ppl,1900,116,1,5
 51281,Que.,CA,NA,52.000,-71.999,civila,1894,116,1,1
 54705,Spring Hill,AU,OC,-27.461,153.023,ppl,1892,116,1,1
-104976,Shawville,CA,NA,45.600,-76.483,ppl,1900,116,0,1
+104976,Shawville,CA,NA,45.600,-76.483,ppl,1900,116,1,1
 107955,Napanee,CA,NA,44.250,-76.949,ppl,1893,116,1,1
 107955,Napanee,CA,NA,44.250,-76.949,ppl,1894,116,1,1
 108514,Appelle,FR,EU,43.581,1.952,ppl,1893,116,1,1
@@ -266,7 +259,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 108548,South Norfolk,US,NA,36.847,-76.285,ppl,1895,116,1,5
 108548,South Norfolk,US,NA,36.847,-76.285,ppl,1896,116,1,1
 108588,Nakusp,CA,NA,50.250,-117.802,ppl,1895,116,1,4
-108588,Nakusp,CA,NA,50.250,-117.802,ppl,1896,116,0,1
+108588,Nakusp,CA,NA,50.250,-117.802,ppl,1896,116,1,1
 108596,West Ontario,CA,NA,49.250,-84.500,civila,1895,116,1,1
 108617,Pontypool,GB,EU,51.701,-3.044,ppl,1895,116,1,1
 108832,Oshawa,CA,NA,43.900,-78.850,ppl,1895,116,1,1
@@ -287,15 +280,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 131972,Pembroke,CA,NA,45.817,-77.116,ppl,1893,116,1,2
 131972,Pembroke,CA,NA,45.817,-77.116,ppl,1900,116,1,4
 139052,Pacific Junction,US,NA,41.019,-95.799,ppl,1900,116,1,2
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1892,116,0,2
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1893,116,0,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1892,116,1,2
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1893,116,1,1
 139087,Bridgeville,US,NA,40.837,-75.026,ppl,1894,116,0,1
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1895,116,0,1
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1895,118,0,1
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1896,116,0,1
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1899,116,0,1
-139087,Bridgeville,US,NA,40.837,-75.026,ppl,1900,116,0,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1895,116,1,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1895,118,1,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1896,116,1,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1899,116,1,1
+139087,Bridgeville,US,NA,40.837,-75.026,ppl,1900,116,1,1
 143566,Three Forks,US,NA,45.892,-111.552,ppl,1895,116,1,1
-149054,Springville,US,NA,40.165,-111.611,ppl,1895,118,0,1
+149054,Springville,US,NA,40.165,-111.611,ppl,1895,118,1,1
 150630,Kingston,US,NA,41.995,-70.724,ppl,1893,116,1,1
 150920,Morris,CA,NA,49.355,-97.366,ppl,1895,116,1,1

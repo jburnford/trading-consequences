@@ -14,7 +14,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1874,109,0,7
 347,United States,US,NA,39.760,-98.500,country,1877,116,0,11
 347,United States,US,NA,39.760,-98.500,country,1878,116,0,11
-347,United States,US,NA,39.760,-98.500,country,1878,120,0,8
+347,United States,US,NA,39.760,-98.500,country,1878,120,0,6
+347,United States,US,NA,39.760,-98.500,country,1878,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1880,116,0,1
 347,United States,US,NA,39.760,-98.500,country,1881,116,0,1
 347,United States,US,NA,39.760,-98.500,country,1886,109,0,2
@@ -35,7 +36,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1874,109,0,10
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1877,116,0,10
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1878,116,0,11
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1878,120,0,10
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1878,120,0,8
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1878,120,1,2
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1879,109,0,5
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1880,116,0,6
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1880,120,0,1
@@ -51,7 +53,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1889,116,0,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1890,109,0,3
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1890,116,0,10
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,116,0,3
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,116,0,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,116,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,116,0,3
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1909,109,0,12
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1910,109,0,12
@@ -67,7 +70,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1587,La Perouse,AU,OC,-33.983,151.233,ppl,1891,109,0,2
 1596,Quebec,CA,NA,52.000,-71.999,civila,1894,116,0,1
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1870,118,0,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1869,118,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1869,118,1,1
 1836,St. George,AU,OC,-33.960,151.121,rgn,1904,109,0,2
 2038,Cape Breton,CA,NA,46.000,-60.315,civil,1835,109,0,1
 2038,Cape Breton,CA,NA,46.000,-60.315,civil,1883,116,1,1
@@ -139,7 +142,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 14529,Grand Bank,CA,NA,47.100,-55.765,ppl,1909,109,0,4
 14529,Grand Bank,CA,NA,47.100,-55.765,ppl,1910,109,0,2
 15944,Bon,DE,EU,50.734,7.095,ppl,1881,116,1,1
-16362,Arran,GB,EU,55.581,-5.212,ppl,1850,116,0,1
+16362,Arran,GB,EU,55.581,-5.212,ppl,1850,116,1,1
 16624,Ottawa District,CA,NA,45.411,-75.698,pplc,1864,118,0,1
 17389,Salem,US,NA,44.943,-123.035,ppla,1874,109,0,2
 17389,Salem,US,NA,44.943,-123.035,ppla,1878,116,0,2

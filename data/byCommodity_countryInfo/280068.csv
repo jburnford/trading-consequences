@@ -1,11 +1,12 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-49,Cuba,CU,NA,22.000,-79.500,country,1831,120,0,2
-49,Cuba,CU,NA,22.000,-79.500,country,1836,120,0,1
+49,Cuba,CU,NA,22.000,-79.500,country,1831,120,1,2
+49,Cuba,CU,NA,22.000,-79.500,country,1836,120,1,1
 49,Cuba,CU,NA,22.000,-79.500,country,1844,120,0,4
 49,Cuba,CU,NA,22.000,-79.500,country,1847,120,0,1
 49,Cuba,CU,NA,22.000,-79.500,country,1848,120,0,6
 49,Cuba,CU,NA,22.000,-79.500,country,1850,120,0,4
-49,Cuba,CU,NA,22.000,-79.500,country,1853,120,0,28
+49,Cuba,CU,NA,22.000,-79.500,country,1853,120,0,26
+49,Cuba,CU,NA,22.000,-79.500,country,1853,120,1,2
 49,Cuba,CU,NA,22.000,-79.500,country,1854,120,0,4
 49,Cuba,CU,NA,22.000,-79.500,country,1856,120,0,16
 49,Cuba,CU,NA,22.000,-79.500,country,1857,120,0,18
@@ -17,8 +18,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 49,Cuba,CU,NA,22.000,-79.500,country,1863,120,0,2
 49,Cuba,CU,NA,22.000,-79.500,country,1865,120,0,8
 49,Cuba,CU,NA,22.000,-79.500,country,1871,120,0,2
-50,Jamaica,JM,NA,18.167,-77.250,country,1850,120,0,2
-52,Africa,,,7.188,21.094,continent,1831,120,0,5
+50,Jamaica,JM,NA,18.167,-77.250,country,1850,120,1,2
+52,Africa,,,7.188,21.094,continent,1831,120,1,5
 52,Africa,,,7.188,21.094,continent,1839,120,0,1
 52,Africa,,,7.188,21.094,continent,1842,120,0,3
 52,Africa,,,7.188,21.094,continent,1848,120,0,1
@@ -43,7 +44,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 348,Puerto Rico,PR,NA,18.248,-66.500,civil,1860,120,0,1
 371,Spain,ES,EU,40.000,-4.000,country,1848,120,0,1
 371,Spain,ES,EU,40.000,-4.000,country,1853,120,0,2
-391,Copenhagen,DK,EU,55.676,12.566,pplc,1831,120,0,1
+391,Copenhagen,DK,EU,55.676,12.566,pplc,1831,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1850,120,0,4
 401,Brazil,BR,SA,-10.000,-55.000,country,1853,120,0,4
 401,Brazil,BR,SA,-10.000,-55.000,country,1855,120,0,2
@@ -74,7 +75,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2508,Rio,BR,SA,-22.903,-43.208,ppla,1848,120,0,1
 2511,De,US,NA,39.000,-75.500,civila,1865,120,0,1
 2545,Bahia,BR,SA,-12.971,-38.511,ppla,1848,120,0,1
-2750,Havana,CU,NA,23.133,-82.383,pplc,1831,120,0,1
+2750,Havana,CU,NA,23.133,-82.383,pplc,1831,120,1,1
 2750,Havana,CU,NA,23.133,-82.383,pplc,1842,120,0,1
 2750,Havana,CU,NA,23.133,-82.383,pplc,1844,120,0,2
 2750,Havana,CU,NA,23.133,-82.383,pplc,1847,120,0,3
@@ -84,7 +85,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2750,Havana,CU,NA,23.133,-82.383,pplc,1853,120,0,8
 2750,Havana,CU,NA,23.133,-82.383,pplc,1854,120,0,4
 2750,Havana,CU,NA,23.133,-82.383,pplc,1856,120,0,12
-2750,Havana,CU,NA,23.133,-82.383,pplc,1857,120,0,8
+2750,Havana,CU,NA,23.133,-82.383,pplc,1857,120,0,6
+2750,Havana,CU,NA,23.133,-82.383,pplc,1857,120,1,2
 2750,Havana,CU,NA,23.133,-82.383,pplc,1858,120,0,2
 2750,Havana,CU,NA,23.133,-82.383,pplc,1861,120,0,1
 2750,Havana,CU,NA,23.133,-82.383,pplc,1868,120,0,1
@@ -93,9 +95,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1853,120,0,4
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1854,120,0,4
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1855,120,0,2
-2752,Cardenas,CU,NA,23.038,-81.205,ppl,1857,120,0,4
+2752,Cardenas,CU,NA,23.038,-81.205,ppl,1857,120,0,2
+2752,Cardenas,CU,NA,23.038,-81.205,ppl,1857,120,1,2
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1858,120,0,4
-2752,Cardenas,CU,NA,23.038,-81.205,ppl,1859,120,0,10
+2752,Cardenas,CU,NA,23.038,-81.205,ppl,1859,120,0,4
+2752,Cardenas,CU,NA,23.038,-81.205,ppl,1859,120,1,6
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1860,120,0,7
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1861,120,0,1
 2752,Cardenas,CU,NA,23.038,-81.205,ppl,1862,120,0,2
@@ -151,7 +155,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 16078,Matanzas,CU,NA,23.041,-81.578,ppla,1865,120,0,1
 17243,Jesus Maria,MX,NA,21.967,-102.350,civil,1839,120,0,2
 17243,Jesus Maria,MX,NA,21.967,-102.350,civil,1843,120,0,1
-18119,Kingdom Of Denmark,DK,EU,56.000,10.000,country,1831,120,0,1
+18119,Kingdom Of Denmark,DK,EU,56.000,10.000,country,1831,120,1,1
 18657,Dio,FR,EU,43.669,3.212,ppl,1855,120,0,2
 19519,Marino,IT,EU,41.762,12.644,ppl,1839,120,0,1
 19738,Bando,MX,NA,20.964,-100.821,ppl,1855,120,0,4
@@ -175,7 +179,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 22798,Sancti Spiritus,CU,NA,21.930,-79.443,ppla,1856,120,0,2
 22798,Sancti Spiritus,CU,NA,21.930,-79.443,ppla,1858,120,0,2
 22798,Sancti Spiritus,CU,NA,21.930,-79.443,ppla,1866,120,0,1
-22800,Mariel,CU,NA,22.988,-82.754,ppl,1849,120,0,9
+22800,Mariel,CU,NA,22.988,-82.754,ppl,1849,120,0,4
+22800,Mariel,CU,NA,22.988,-82.754,ppl,1849,120,1,5
 22800,Mariel,CU,NA,22.988,-82.754,ppl,1853,120,0,12
 22800,Mariel,CU,NA,22.988,-82.754,ppl,1855,120,0,10
 22800,Mariel,CU,NA,22.988,-82.754,ppl,1862,120,0,1
@@ -195,7 +200,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 24983,Santa Isabel,GQ,AF,3.750,8.783,pplc,1862,120,0,1
 26365,Muriel,FR,EU,43.467,1.350,ppl,1849,120,0,1
 30843,Remedios,CU,NA,22.493,-79.545,ppl,1851,120,0,2
-30843,Remedios,CU,NA,22.493,-79.545,ppl,1859,120,0,8
+30843,Remedios,CU,NA,22.493,-79.545,ppl,1859,120,0,2
+30843,Remedios,CU,NA,22.493,-79.545,ppl,1859,120,1,6
 30843,Remedios,CU,NA,22.493,-79.545,ppl,1862,120,0,1
 32469,Guantanamo,CU,NA,20.144,-75.209,ppla,1860,120,0,1
 32469,Guantanamo,CU,NA,20.144,-75.209,ppla,1862,120,0,1
@@ -206,13 +212,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 32663,Pasco,US,NA,46.240,-119.101,ppl,1838,120,0,1
 40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1854,120,0,2
 40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1855,120,0,2
-40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1859,120,0,18
+40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1859,120,0,6
+40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1859,120,1,12
 40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1860,120,0,3
 40689,Sagua La Grande,CU,NA,22.807,-80.076,ppl,1865,120,0,1
 40690,Guines,FR,EU,50.867,1.870,ppl,1862,120,0,1
 40690,Guines,FR,EU,50.867,1.870,ppl,1868,120,0,1
 40693,Sagua,CU,NA,22.807,-80.076,ppl,1855,120,0,2
-40693,Sagua,CU,NA,22.807,-80.076,ppl,1857,120,0,6
+40693,Sagua,CU,NA,22.807,-80.076,ppl,1857,120,0,4
+40693,Sagua,CU,NA,22.807,-80.076,ppl,1857,120,1,2
 40693,Sagua,CU,NA,22.807,-80.076,ppl,1858,120,0,2
 40693,Sagua,CU,NA,22.807,-80.076,ppl,1859,120,0,2
 40693,Sagua,CU,NA,22.807,-80.076,ppl,1860,120,0,5
@@ -243,7 +251,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 266827,Coloma,US,NA,42.186,-86.308,ppl,1864,120,0,2
 292374,Santa Catalina,CO,SA,10.604,-75.288,ppl,1862,120,0,2
 340766,Cabanas,CU,NA,22.976,-82.919,ppl,1847,120,0,5
-340766,Cabanas,CU,NA,22.976,-82.919,ppl,1849,120,0,17
+340766,Cabanas,CU,NA,22.976,-82.919,ppl,1849,120,0,11
+340766,Cabanas,CU,NA,22.976,-82.919,ppl,1849,120,1,6
 340766,Cabanas,CU,NA,22.976,-82.919,ppl,1851,120,0,2
 340766,Cabanas,CU,NA,22.976,-82.919,ppl,1853,120,0,4
 340766,Cabanas,CU,NA,22.976,-82.919,ppl,1855,120,0,8
@@ -255,8 +264,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 603675,El Rosario,CO,SA,3.261,-76.535,ppl,1868,120,0,1
 639182,Caibarien,CU,NA,22.521,-79.467,ppl,1862,120,0,1
 686815,Villa Clara,CU,NA,22.500,-80.000,civila,1856,120,0,2
-686815,Villa Clara,CU,NA,22.500,-80.000,civila,1857,120,0,4
-714410,City Of Cuba,CU,NA,22.000,-79.500,country,1831,120,0,1
+686815,Villa Clara,CU,NA,22.500,-80.000,civila,1857,120,0,2
+686815,Villa Clara,CU,NA,22.500,-80.000,civila,1857,120,1,2
+714410,City Of Cuba,CU,NA,22.000,-79.500,country,1831,120,1,1
 833324,Santa Gertrudis,MX,NA,19.733,-99.367,ppl,1862,120,0,2
 836586,Zarza,ES,EU,38.818,-6.218,ppl,1857,120,0,4
 904065,Chorrera,PA,NA,8.880,-79.783,ppl,1848,120,0,1

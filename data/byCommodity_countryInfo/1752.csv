@@ -24,9 +24,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 97,France,FR,EU,46.000,2.000,country,1904,109,0,1
 97,France,FR,EU,46.000,2.000,country,1904,120,0,3
 97,France,FR,EU,46.000,2.000,country,1906,109,0,1
-97,France,FR,EU,46.000,2.000,country,1908,120,0,3
-109,London,GB,EU,51.509,-0.126,pplc,1892,118,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1894,118,0,1
+97,France,FR,EU,46.000,2.000,country,1908,120,1,3
+109,London,GB,EU,51.509,-0.126,pplc,1892,118,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1894,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1900,118,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1834,120,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1857,120,0,2
@@ -63,7 +63,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 346,Canada,CA,NA,60.109,-113.643,country,1891,120,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1892,109,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1892,116,0,8
-346,Canada,CA,NA,60.109,-113.643,country,1892,118,0,9
+346,Canada,CA,NA,60.109,-113.643,country,1892,118,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1892,118,1,7
 346,Canada,CA,NA,60.109,-113.643,country,1893,116,0,13
 346,Canada,CA,NA,60.109,-113.643,country,1894,109,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1904,109,0,2
@@ -91,7 +92,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1891,120,0,2
 347,United States,US,NA,39.760,-98.500,country,1892,109,0,2
 347,United States,US,NA,39.760,-98.500,country,1892,116,0,8
-347,United States,US,NA,39.760,-98.500,country,1892,118,0,2
+347,United States,US,NA,39.760,-98.500,country,1892,118,1,2
 347,United States,US,NA,39.760,-98.500,country,1893,116,0,5
 347,United States,US,NA,39.760,-98.500,country,1894,109,0,3
 347,United States,US,NA,39.760,-98.500,country,1897,109,0,1
@@ -103,7 +104,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1904,109,0,4
 347,United States,US,NA,39.760,-98.500,country,1905,109,0,1
 347,United States,US,NA,39.760,-98.500,country,1906,109,0,3
-347,United States,US,NA,39.760,-98.500,country,1908,109,0,2
+347,United States,US,NA,39.760,-98.500,country,1908,109,0,1
+347,United States,US,NA,39.760,-98.500,country,1908,109,1,1
 347,United States,US,NA,39.760,-98.500,country,1908,120,0,2
 347,United States,US,NA,39.760,-98.500,country,1910,109,0,2
 347,United States,US,NA,39.760,-98.500,country,1916,120,0,2
@@ -132,11 +134,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 406,New York,US,NA,40.714,-74.006,ppl,1910,120,0,1
 413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1890,116,0,1
 413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1890,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1892,118,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1892,118,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1899,109,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1902,109,0,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1905,109,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,1,4
 462,Genoa,IT,EU,44.406,8.934,ppla,1887,109,0,2
 462,Genoa,IT,EU,44.406,8.934,ppla,1888,109,0,1
 462,Genoa,IT,EU,44.406,8.934,ppla,1899,109,0,2
@@ -172,7 +174,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1013,Norway,NO,EU,62.000,10.000,country,1899,109,0,3
 1013,Norway,NO,EU,62.000,10.000,country,1904,120,0,1
 1013,Norway,NO,EU,62.000,10.000,country,1908,109,0,1
-1013,Norway,NO,EU,62.000,10.000,country,1908,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1908,120,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1834,120,0,8
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1852,116,0,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1857,116,0,2
@@ -191,15 +193,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,109,0,4
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,118,0,2
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,109,0,8
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,109,0,7
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,109,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,116,0,4
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,118,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,0,12
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,118,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,0,11
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1894,109,0,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1897,109,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1901,109,0,3
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1901,109,0,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1901,109,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1904,120,0,2
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1908,120,0,3
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1908,120,0,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1908,120,1,2
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1909,109,0,3
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1910,109,0,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1890,116,0,1
@@ -209,10 +215,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1239,Tipperary,IE,EU,52.473,-8.156,ppl,1837,120,0,1
 1255,Robertson,LR,AF,6.753,-11.369,ppla,1889,116,1,1
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1911,120,0,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1892,118,0,3
+1596,Quebec,CA,NA,52.000,-71.999,civila,1892,118,1,3
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1886,116,0,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1892,118,0,2
-1766,Une,CO,SA,4.403,-74.025,ppl,1893,116,0,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1892,118,1,2
+1766,Une,CO,SA,4.403,-74.025,ppl,1893,116,1,1
 1769,Malta,MT,EU,35.917,14.433,country,1911,120,0,1
 1792,West India,IN,AS,22.000,79.000,country,1848,116,0,1
 2038,Cape Breton,CA,NA,46.000,-60.315,civil,1889,116,1,2
@@ -269,9 +275,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7257,Barcelona,ES,EU,41.389,2.159,ppla,1899,109,0,2
 7257,Barcelona,ES,EU,41.389,2.159,ppla,1901,109,0,1
 7257,Barcelona,ES,EU,41.389,2.159,ppla,1902,109,0,3
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1892,118,0,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1892,118,1,1
 9459,Piraeus,GR,EU,37.947,23.637,ppl,1899,109,0,1
-9479,Cadiz,PH,AS,10.947,123.288,ppl,1844,120,0,1
+9479,Cadiz,PH,AS,10.947,123.288,ppl,1844,120,1,1
 10219,Kenmare,IE,EU,51.883,-9.583,ppl,1837,120,0,1
 10432,Barron,US,NA,45.401,-91.849,ppl,1889,116,1,1
 10501,St. Georges,GD,NA,12.056,-61.748,pplc,1889,116,1,1
@@ -281,7 +287,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11146,Washington,US,NA,47.500,-120.501,civila,1890,118,0,1
 11146,Washington,US,NA,47.500,-120.501,civila,1891,116,0,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1817,120,0,1
-11884,City Of Montreal,CA,NA,45.509,-73.588,ppl,1892,118,0,1
+11884,City Of Montreal,CA,NA,45.509,-73.588,ppl,1892,118,1,1
 14079,Paterson,US,NA,40.917,-74.172,ppl,1889,116,1,1
 15158,Bil,US,NA,45.783,-108.501,ppl,1877,116,1,1
 15328,Bristol,US,NA,41.672,-72.949,ppl,1886,109,0,1
@@ -311,12 +317,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 45398,Brant,CA,NA,43.133,-80.350,ppl,1889,116,1,1
 45819,Bothwell,GB,EU,55.803,-4.068,ppl,1889,116,1,1
 48726,Vigo,ES,EU,42.861,-8.452,ppl,1902,109,0,1
-95764,Teignmouth,GB,EU,50.548,-3.496,ppl,1916,120,0,1
+95764,Teignmouth,GB,EU,50.548,-3.496,ppl,1916,120,1,1
 105080,St. Pierre,PM,NA,46.779,-56.177,pplc,1890,116,0,1
 105080,St. Pierre,PM,NA,46.779,-56.177,pplc,1890,120,0,1
 105080,St. Pierre,PM,NA,46.779,-56.177,pplc,1899,116,0,1
 105609,Soulanges,FR,EU,48.790,4.536,ppl,1889,116,1,1
 107035,Huron,US,NA,44.363,-98.214,ppl,1877,116,1,1
-107035,Huron,US,NA,44.363,-98.214,ppl,1890,116,0,1
+107035,Huron,US,NA,44.363,-98.214,ppl,1890,116,1,1
 110084,Beausoleil,FR,EU,43.749,7.417,ppl,1889,116,1,1
 892600,Bantry,US,NA,48.498,-100.610,ppl,1837,120,0,1

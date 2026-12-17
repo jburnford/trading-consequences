@@ -1,8 +1,7 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-48,Mexico,MX,NA,23.000,-102.000,country,1862,120,0,1
-48,Mexico,MX,NA,23.000,-102.000,country,1862,120,1,1
-48,Mexico,MX,NA,23.000,-102.000,country,1865,120,0,2
-48,Mexico,MX,NA,23.000,-102.000,country,1866,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1862,120,1,2
+48,Mexico,MX,NA,23.000,-102.000,country,1865,120,1,2
+48,Mexico,MX,NA,23.000,-102.000,country,1866,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1874,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1876,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1877,120,1,1
@@ -17,29 +16,28 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 48,Mexico,MX,NA,23.000,-102.000,country,1888,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1889,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1890,120,1,1
-48,Mexico,MX,NA,23.000,-102.000,country,1891,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1891,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1894,120,1,1
-48,Mexico,MX,NA,23.000,-102.000,country,1895,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1895,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1897,120,1,1
 48,Mexico,MX,NA,23.000,-102.000,country,1898,120,1,1
 51,India,IN,AS,22.000,79.000,country,1862,120,1,3
 51,India,IN,AS,22.000,79.000,country,1864,120,1,1
-52,Africa,,,7.188,21.094,continent,1862,120,0,1
-52,Africa,,,7.188,21.094,continent,1862,120,1,2
+52,Africa,,,7.188,21.094,continent,1862,120,1,3
 52,Africa,,,7.188,21.094,continent,1864,120,1,1
 52,Africa,,,7.188,21.094,continent,1865,120,1,4
-52,Africa,,,7.188,21.094,continent,1866,120,0,5
+52,Africa,,,7.188,21.094,continent,1866,120,1,5
 52,Africa,,,7.188,21.094,continent,1868,120,1,3
-52,Africa,,,7.188,21.094,continent,1869,120,0,5
+52,Africa,,,7.188,21.094,continent,1869,120,1,5
 52,Africa,,,7.188,21.094,continent,1870,120,1,3
-52,Africa,,,7.188,21.094,continent,1871,120,0,1
+52,Africa,,,7.188,21.094,continent,1871,120,1,1
 52,Africa,,,7.188,21.094,continent,1874,120,1,2
 52,Africa,,,7.188,21.094,continent,1876,120,1,5
 52,Africa,,,7.188,21.094,continent,1877,120,1,4
 52,Africa,,,7.188,21.094,continent,1879,120,1,2
 52,Africa,,,7.188,21.094,continent,1881,120,1,5
 52,Africa,,,7.188,21.094,continent,1882,120,1,1
-52,Africa,,,7.188,21.094,continent,1884,120,0,2
+52,Africa,,,7.188,21.094,continent,1884,120,1,2
 52,Africa,,,7.188,21.094,continent,1886,120,1,2
 52,Africa,,,7.188,21.094,continent,1887,120,1,2
 52,Africa,,,7.188,21.094,continent,1888,120,1,2
@@ -62,25 +60,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 69,Europe,,,48.691,9.141,continent,1877,120,1,1
 69,Europe,,,48.691,9.141,continent,1879,120,1,1
 69,Europe,,,48.691,9.141,continent,1881,120,1,1
-70,Porte,IT,EU,44.887,7.270,ppl,1863,120,0,1
+70,Porte,IT,EU,44.887,7.270,ppl,1863,120,1,1
 70,Porte,IT,EU,44.887,7.270,ppl,1865,120,1,1
 75,Ceylon,LK,AS,7.750,80.750,country,1862,120,1,2
 75,Ceylon,LK,AS,7.750,80.750,country,1863,120,1,1
 75,Ceylon,LK,AS,7.750,80.750,country,1864,120,1,1
-75,Ceylon,LK,AS,7.750,80.750,country,1865,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1865,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1865,120,1,2
 75,Ceylon,LK,AS,7.750,80.750,country,1868,120,1,1
-75,Ceylon,LK,AS,7.750,80.750,country,1871,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1871,120,1,1
 90,America,US,NA,39.760,-98.500,country,1843,120,0,2
-90,America,US,NA,39.760,-98.500,country,1862,120,0,1
-90,America,US,NA,39.760,-98.500,country,1862,120,1,1
-90,America,US,NA,39.760,-98.500,country,1863,120,0,1
-90,America,US,NA,39.760,-98.500,country,1864,120,0,4
-90,America,US,NA,39.760,-98.500,country,1864,120,1,1
-90,America,US,NA,39.760,-98.500,country,1865,120,0,1
-90,America,US,NA,39.760,-98.500,country,1865,120,1,2
-90,America,US,NA,39.760,-98.500,country,1866,120,0,3
-90,America,US,NA,39.760,-98.500,country,1869,120,0,2
+90,America,US,NA,39.760,-98.500,country,1862,120,1,2
+90,America,US,NA,39.760,-98.500,country,1863,120,1,1
+90,America,US,NA,39.760,-98.500,country,1864,120,1,5
+90,America,US,NA,39.760,-98.500,country,1865,120,1,3
+90,America,US,NA,39.760,-98.500,country,1866,120,1,3
+90,America,US,NA,39.760,-98.500,country,1869,120,1,2
 90,America,US,NA,39.760,-98.500,country,1870,120,1,2
 90,America,US,NA,39.760,-98.500,country,1874,120,1,1
 90,America,US,NA,39.760,-98.500,country,1876,120,1,1
@@ -91,31 +85,29 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 90,America,US,NA,39.760,-98.500,country,1881,120,1,2
 90,America,US,NA,39.760,-98.500,country,1882,120,1,2
 90,America,US,NA,39.760,-98.500,country,1883,120,1,1
-90,America,US,NA,39.760,-98.500,country,1884,120,0,3
-90,America,US,NA,39.760,-98.500,country,1884,120,1,2
+90,America,US,NA,39.760,-98.500,country,1884,120,1,5
 90,America,US,NA,39.760,-98.500,country,1886,120,1,2
 90,America,US,NA,39.760,-98.500,country,1887,120,1,2
 90,America,US,NA,39.760,-98.500,country,1888,120,1,2
 90,America,US,NA,39.760,-98.500,country,1889,120,1,2
 90,America,US,NA,39.760,-98.500,country,1890,120,1,2
-90,America,US,NA,39.760,-98.500,country,1891,120,0,2
-90,America,US,NA,39.760,-98.500,country,1894,120,0,2
-90,America,US,NA,39.760,-98.500,country,1894,120,1,2
-90,America,US,NA,39.760,-98.500,country,1895,120,0,1
+90,America,US,NA,39.760,-98.500,country,1891,120,1,2
+90,America,US,NA,39.760,-98.500,country,1894,120,1,4
+90,America,US,NA,39.760,-98.500,country,1895,120,1,1
 90,America,US,NA,39.760,-98.500,country,1897,120,1,1
 90,America,US,NA,39.760,-98.500,country,1898,120,1,1
 90,America,US,NA,39.760,-98.500,country,1916,120,0,1
 97,France,FR,EU,46.000,2.000,country,1862,120,1,1
-97,France,FR,EU,46.000,2.000,country,1866,120,0,1
-97,France,FR,EU,46.000,2.000,country,1870,120,0,1
-97,France,FR,EU,46.000,2.000,country,1871,120,0,1
-97,France,FR,EU,46.000,2.000,country,1894,120,0,1
+97,France,FR,EU,46.000,2.000,country,1866,120,1,1
+97,France,FR,EU,46.000,2.000,country,1870,120,1,1
+97,France,FR,EU,46.000,2.000,country,1871,120,1,1
+97,France,FR,EU,46.000,2.000,country,1894,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1803,120,0,1
 110,China,CN,AS,35.000,105.000,country,1862,120,1,1
 110,China,CN,AS,35.000,105.000,country,1864,120,1,1
 110,China,CN,AS,35.000,105.000,country,1865,120,1,2
-110,China,CN,AS,35.000,105.000,country,1866,120,0,1
-110,China,CN,AS,35.000,105.000,country,1869,120,0,1
+110,China,CN,AS,35.000,105.000,country,1866,120,1,1
+110,China,CN,AS,35.000,105.000,country,1869,120,1,1
 110,China,CN,AS,35.000,105.000,country,1870,120,1,1
 110,China,CN,AS,35.000,105.000,country,1874,120,1,1
 110,China,CN,AS,35.000,105.000,country,1876,120,1,1
@@ -143,12 +135,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 129,Italy,IT,EU,42.833,12.833,country,1876,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1877,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1881,120,1,1
-129,Italy,IT,EU,42.833,12.833,country,1894,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1894,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1908,120,1,2
 150,Bombay,IN,AS,19.073,72.883,ppla,1863,120,1,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1865,120,1,2
-150,Bombay,IN,AS,19.073,72.883,ppla,1866,120,0,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1871,120,0,4
+150,Bombay,IN,AS,19.073,72.883,ppla,1866,120,1,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1871,120,1,4
 150,Bombay,IN,AS,19.073,72.883,ppla,1908,120,1,1
 162,Macao,MO,AS,22.201,113.546,pplc,1862,120,1,2
 162,Macao,MO,AS,22.201,113.546,pplc,1874,120,1,2
@@ -174,8 +166,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 177,Asia,,,29.841,89.297,continent,1879,120,1,1
 177,Asia,,,29.841,89.297,continent,1881,120,1,1
 235,Bengal,IN,AS,24.000,88.000,civila,1863,120,1,1
-235,Bengal,IN,AS,24.000,88.000,civila,1865,120,0,1
-235,Bengal,IN,AS,24.000,88.000,civila,1871,120,0,2
+235,Bengal,IN,AS,24.000,88.000,civila,1865,120,1,1
+235,Bengal,IN,AS,24.000,88.000,civila,1871,120,1,2
 247,Tunis,TN,AF,34.000,9.000,country,1862,120,1,1
 247,Tunis,TN,AF,34.000,9.000,country,1870,120,1,1
 247,Tunis,TN,AF,34.000,9.000,country,1874,120,1,1
@@ -200,32 +192,26 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 327,Madagascar,MG,AF,-20.000,47.000,country,1888,120,1,1
 327,Madagascar,MG,AF,-20.000,47.000,country,1889,120,1,1
 327,Madagascar,MG,AF,-20.000,47.000,country,1890,120,1,1
-327,Madagascar,MG,AF,-20.000,47.000,country,1894,120,0,1
+327,Madagascar,MG,AF,-20.000,47.000,country,1894,120,1,1
 327,Madagascar,MG,AF,-20.000,47.000,country,1898,120,1,1
 341,Mauritius,MU,AF,-20.300,57.583,country,1864,120,1,2
 341,Mauritius,MU,AF,-20.300,57.583,country,1868,120,1,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1894,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1894,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1803,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1846,120,0,2
-346,Canada,CA,NA,60.109,-113.643,country,1866,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1867,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1846,120,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1866,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1867,120,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1908,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1862,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1862,120,1,3
-347,United States,US,NA,39.760,-98.500,country,1863,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1863,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1864,120,0,4
-347,United States,US,NA,39.760,-98.500,country,1864,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1865,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1865,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1866,120,0,8
-347,United States,US,NA,39.760,-98.500,country,1867,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1868,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1868,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1869,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1870,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1870,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1871,120,0,13
+347,United States,US,NA,39.760,-98.500,country,1862,120,1,6
+347,United States,US,NA,39.760,-98.500,country,1863,120,1,3
+347,United States,US,NA,39.760,-98.500,country,1864,120,1,9
+347,United States,US,NA,39.760,-98.500,country,1865,120,1,8
+347,United States,US,NA,39.760,-98.500,country,1866,120,1,8
+347,United States,US,NA,39.760,-98.500,country,1867,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1868,120,1,4
+347,United States,US,NA,39.760,-98.500,country,1869,120,1,5
+347,United States,US,NA,39.760,-98.500,country,1870,120,1,6
+347,United States,US,NA,39.760,-98.500,country,1871,120,1,13
 347,United States,US,NA,39.760,-98.500,country,1874,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1876,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1877,120,1,2
@@ -235,23 +221,20 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1881,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1882,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1883,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1884,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1884,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1884,120,1,5
 347,United States,US,NA,39.760,-98.500,country,1885,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1886,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1887,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1888,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1889,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1890,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1891,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1894,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1894,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1891,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1894,120,1,4
 347,United States,US,NA,39.760,-98.500,country,1897,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1898,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1916,120,0,1
 351,Red Sea,EG,AF,27.186,33.788,civila,1862,120,1,1
-371,Spain,ES,EU,40.000,-4.000,country,1862,120,0,1
-371,Spain,ES,EU,40.000,-4.000,country,1862,120,1,2
+371,Spain,ES,EU,40.000,-4.000,country,1862,120,1,3
 371,Spain,ES,EU,40.000,-4.000,country,1865,120,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1868,120,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1874,120,1,1
@@ -259,28 +242,24 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 371,Spain,ES,EU,40.000,-4.000,country,1877,120,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1881,120,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1908,120,1,2
-373,Australia,AU,OC,-25.000,135.000,country,1862,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1862,120,1,3
+373,Australia,AU,OC,-25.000,135.000,country,1862,120,1,4
 373,Australia,AU,OC,-25.000,135.000,country,1863,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1864,120,1,2
-373,Australia,AU,OC,-25.000,135.000,country,1865,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1866,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1865,120,1,1
+373,Australia,AU,OC,-25.000,135.000,country,1866,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1868,120,1,2
-373,Australia,AU,OC,-25.000,135.000,country,1871,120,0,5
+373,Australia,AU,OC,-25.000,135.000,country,1871,120,1,5
 378,Siam,TH,AS,15.500,101.000,country,1862,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1889,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1876,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1881,120,1,1
-380,Germany,DE,EU,51.500,10.500,country,1884,120,0,3
+380,Germany,DE,EU,51.500,10.500,country,1884,120,1,3
 380,Germany,DE,EU,51.500,10.500,country,1908,120,1,2
-383,Peru,PE,SA,-10.000,-75.250,country,1862,120,0,3
-383,Peru,PE,SA,-10.000,-75.250,country,1862,120,1,2
-383,Peru,PE,SA,-10.000,-75.250,country,1863,120,0,2
-383,Peru,PE,SA,-10.000,-75.250,country,1863,120,1,1
-383,Peru,PE,SA,-10.000,-75.250,country,1864,120,0,5
-383,Peru,PE,SA,-10.000,-75.250,country,1865,120,0,2
-383,Peru,PE,SA,-10.000,-75.250,country,1865,120,1,1
-383,Peru,PE,SA,-10.000,-75.250,country,1866,120,0,1
+383,Peru,PE,SA,-10.000,-75.250,country,1862,120,1,5
+383,Peru,PE,SA,-10.000,-75.250,country,1863,120,1,3
+383,Peru,PE,SA,-10.000,-75.250,country,1864,120,1,5
+383,Peru,PE,SA,-10.000,-75.250,country,1865,120,1,3
+383,Peru,PE,SA,-10.000,-75.250,country,1866,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1867,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1872,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1876,120,1,1
@@ -295,27 +274,23 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 383,Peru,PE,SA,-10.000,-75.250,country,1888,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1889,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1890,120,1,1
-383,Peru,PE,SA,-10.000,-75.250,country,1891,120,0,1
+383,Peru,PE,SA,-10.000,-75.250,country,1891,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1894,120,1,1
-383,Peru,PE,SA,-10.000,-75.250,country,1895,120,0,1
+383,Peru,PE,SA,-10.000,-75.250,country,1895,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1897,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1898,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1864,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1865,120,1,1
-388,Turkey,TR,AS,39.000,35.000,country,1871,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1871,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1876,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1862,120,0,3
-401,Brazil,BR,SA,-10.000,-55.000,country,1862,120,1,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1864,120,0,4
-401,Brazil,BR,SA,-10.000,-55.000,country,1864,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1862,120,1,5
+401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,1,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1864,120,1,5
+401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,1,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1867,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1869,120,0,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1871,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1869,120,1,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1871,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1874,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1876,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1877,120,1,1
@@ -332,24 +307,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 401,Brazil,BR,SA,-10.000,-55.000,country,1888,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1889,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1890,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1891,120,0,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1894,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1894,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1895,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1891,120,1,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1894,120,1,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1895,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1897,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1898,120,1,1
-402,Chili,CL,SA,-30.000,-71.000,country,1862,120,0,3
-402,Chili,CL,SA,-30.000,-71.000,country,1862,120,1,2
-402,Chili,CL,SA,-30.000,-71.000,country,1863,120,0,2
-402,Chili,CL,SA,-30.000,-71.000,country,1863,120,1,1
-402,Chili,CL,SA,-30.000,-71.000,country,1864,120,0,5
-402,Chili,CL,SA,-30.000,-71.000,country,1864,120,1,2
-402,Chili,CL,SA,-30.000,-71.000,country,1865,120,0,2
-402,Chili,CL,SA,-30.000,-71.000,country,1865,120,1,1
-402,Chili,CL,SA,-30.000,-71.000,country,1866,120,0,2
+402,Chili,CL,SA,-30.000,-71.000,country,1862,120,1,5
+402,Chili,CL,SA,-30.000,-71.000,country,1863,120,1,3
+402,Chili,CL,SA,-30.000,-71.000,country,1864,120,1,7
+402,Chili,CL,SA,-30.000,-71.000,country,1865,120,1,3
+402,Chili,CL,SA,-30.000,-71.000,country,1866,120,1,2
 402,Chili,CL,SA,-30.000,-71.000,country,1867,120,1,1
-402,Chili,CL,SA,-30.000,-71.000,country,1869,120,0,1
-402,Chili,CL,SA,-30.000,-71.000,country,1871,120,0,3
+402,Chili,CL,SA,-30.000,-71.000,country,1869,120,1,1
+402,Chili,CL,SA,-30.000,-71.000,country,1871,120,1,3
 402,Chili,CL,SA,-30.000,-71.000,country,1872,120,1,1
 402,Chili,CL,SA,-30.000,-71.000,country,1874,120,1,1
 402,Chili,CL,SA,-30.000,-71.000,country,1876,120,1,1
@@ -358,14 +328,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 402,Chili,CL,SA,-30.000,-71.000,country,1880,120,1,1
 402,Chili,CL,SA,-30.000,-71.000,country,1881,120,1,1
 402,Chili,CL,SA,-30.000,-71.000,country,1886,120,1,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1862,120,0,3
-408,Uruguay,UY,SA,-33.000,-56.000,country,1862,120,1,2
-408,Uruguay,UY,SA,-33.000,-56.000,country,1863,120,0,2
-408,Uruguay,UY,SA,-33.000,-56.000,country,1863,120,1,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1864,120,0,4
-408,Uruguay,UY,SA,-33.000,-56.000,country,1864,120,1,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1865,120,0,2
-408,Uruguay,UY,SA,-33.000,-56.000,country,1865,120,1,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1862,120,1,5
+408,Uruguay,UY,SA,-33.000,-56.000,country,1863,120,1,3
+408,Uruguay,UY,SA,-33.000,-56.000,country,1864,120,1,5
+408,Uruguay,UY,SA,-33.000,-56.000,country,1865,120,1,3
 408,Uruguay,UY,SA,-33.000,-56.000,country,1867,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1874,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1876,120,1,1
@@ -379,9 +345,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 408,Uruguay,UY,SA,-33.000,-56.000,country,1888,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1889,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1890,120,1,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1891,120,0,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1891,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1894,120,1,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1895,120,0,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1895,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1897,120,1,1
 408,Uruguay,UY,SA,-33.000,-56.000,country,1898,120,1,1
 413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1862,120,1,1
@@ -392,28 +358,26 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,0,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,1
 476,Russia,RU,EU,60.000,100.000,country,1865,120,1,2
-476,Russia,RU,EU,60.000,100.000,country,1870,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1870,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1870,120,1,2
 476,Russia,RU,EU,60.000,100.000,country,1881,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1908,120,1,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1862,120,0,1
-521,South Africa,ZA,AF,-29.000,24.000,country,1862,120,1,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1871,120,0,3
+521,South Africa,ZA,AF,-29.000,24.000,country,1862,120,1,3
+521,South Africa,ZA,AF,-29.000,24.000,country,1871,120,1,3
 553,Gold Coast,GH,AF,8.100,-1.200,country,1862,120,1,1
 553,Gold Coast,GH,AF,8.100,-1.200,country,1876,120,1,1
-553,Gold Coast,GH,AF,8.100,-1.200,country,1884,120,0,1
-562,West Africa,TN,AF,35.505,11.062,ppla,1871,120,0,1
+553,Gold Coast,GH,AF,8.100,-1.200,country,1884,120,1,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1871,120,1,1
 573,Borneo,ID,AS,1.000,114.000,rgn,1897,120,1,1
 573,Borneo,ID,AS,1.000,114.000,rgn,1898,120,1,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1865,120,0,1
-608,Gambia,GM,AF,13.500,-15.500,country,1894,120,0,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1865,120,1,1
+608,Gambia,GM,AF,13.500,-15.500,country,1894,120,1,1
 618,British Honduras,BZ,NA,17.250,-88.750,country,1863,120,1,1
-618,British Honduras,BZ,NA,17.250,-88.750,country,1865,120,0,1
+618,British Honduras,BZ,NA,17.250,-88.750,country,1865,120,1,1
 620,Guatemala,GT,NA,15.500,-90.250,country,1894,120,1,1
 620,Guatemala,GT,NA,15.500,-90.250,country,1897,120,1,1
 620,Guatemala,GT,NA,15.500,-90.250,country,1898,120,1,1
 647,Belize,BZ,NA,17.250,-88.750,country,1863,120,1,1
-647,Belize,BZ,NA,17.250,-88.750,country,1865,120,0,1
+647,Belize,BZ,NA,17.250,-88.750,country,1865,120,1,1
 653,Honduras,HN,NA,15.000,-86.500,country,1897,120,1,1
 653,Honduras,HN,NA,15.000,-86.500,country,1898,120,1,1
 655,British Guiana,GY,SA,5.000,-59.000,country,1863,120,1,1
@@ -421,21 +385,20 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 658,Singapore,SG,AS,1.367,103.800,country,1863,120,1,1
 658,Singapore,SG,AS,1.367,103.800,country,1864,120,1,1
 658,Singapore,SG,AS,1.367,103.800,country,1865,120,1,1
-687,Guiana,GY,SA,5.000,-59.000,country,1865,120,0,1
+687,Guiana,GY,SA,5.000,-59.000,country,1865,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1876,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1877,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1881,120,1,2
 709,Naples,IT,EU,40.883,14.417,civil,1862,120,1,2
 709,Naples,IT,EU,40.883,14.417,civil,1868,120,1,1
 780,Netherlands,NL,EU,52.250,5.750,country,1908,120,1,1
-834,Hamburg,DE,EU,53.583,10.000,civila,1862,120,0,5
-834,Hamburg,DE,EU,53.583,10.000,civila,1862,120,1,2
+834,Hamburg,DE,EU,53.583,10.000,civila,1862,120,1,7
 834,Hamburg,DE,EU,53.583,10.000,civila,1864,120,1,1
 834,Hamburg,DE,EU,53.583,10.000,civila,1865,120,1,2
-834,Hamburg,DE,EU,53.583,10.000,civila,1866,120,0,4
+834,Hamburg,DE,EU,53.583,10.000,civila,1866,120,1,4
 834,Hamburg,DE,EU,53.583,10.000,civila,1868,120,1,1
-834,Hamburg,DE,EU,53.583,10.000,civila,1870,120,0,3
-834,Hamburg,DE,EU,53.583,10.000,civila,1871,120,0,11
+834,Hamburg,DE,EU,53.583,10.000,civila,1870,120,1,3
+834,Hamburg,DE,EU,53.583,10.000,civila,1871,120,1,11
 929,Fiji,FJ,OC,-18.000,178.000,country,1879,120,1,1
 929,Fiji,FJ,OC,-18.000,178.000,country,1880,120,1,1
 929,Fiji,FJ,OC,-18.000,178.000,country,1881,120,1,1
@@ -444,54 +407,52 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 929,Fiji,FJ,OC,-18.000,178.000,country,1888,120,1,1
 929,Fiji,FJ,OC,-18.000,178.000,country,1889,120,1,1
 929,Fiji,FJ,OC,-18.000,178.000,country,1890,120,1,1
-929,Fiji,FJ,OC,-18.000,178.000,country,1891,120,0,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1891,120,1,1
 929,Fiji,FJ,OC,-18.000,178.000,country,1894,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1862,120,0,1
-959,Portugal,PT,EU,39.695,-8.131,country,1862,120,1,4
+959,Portugal,PT,EU,39.695,-8.131,country,1862,120,1,5
 959,Portugal,PT,EU,39.695,-8.131,country,1864,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1865,120,1,2
-959,Portugal,PT,EU,39.695,-8.131,country,1866,120,0,2
+959,Portugal,PT,EU,39.695,-8.131,country,1866,120,1,2
 959,Portugal,PT,EU,39.695,-8.131,country,1868,120,1,3
 959,Portugal,PT,EU,39.695,-8.131,country,1870,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1871,120,0,1
+959,Portugal,PT,EU,39.695,-8.131,country,1871,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1876,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1877,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1881,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1884,120,0,1
-959,Portugal,PT,EU,39.695,-8.131,country,1894,120,0,1
+959,Portugal,PT,EU,39.695,-8.131,country,1884,120,1,1
+959,Portugal,PT,EU,39.695,-8.131,country,1894,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1908,120,1,1
 963,Queensland,AU,OC,-20.000,145.000,civila,1863,120,1,1
-968,Philippine Islands,PH,AS,13.000,122.000,country,1866,120,0,1
-968,Philippine Islands,PH,AS,13.000,122.000,country,1869,120,0,1
+968,Philippine Islands,PH,AS,13.000,122.000,country,1866,120,1,1
+968,Philippine Islands,PH,AS,13.000,122.000,country,1869,120,1,1
 968,Philippine Islands,PH,AS,13.000,122.000,country,1870,120,1,1
-968,Philippine Islands,PH,AS,13.000,122.000,country,1871,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1869,120,0,2
-982,Belgium,BE,EU,50.750,4.500,country,1870,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1871,120,0,5
+968,Philippine Islands,PH,AS,13.000,122.000,country,1871,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1869,120,1,2
+982,Belgium,BE,EU,50.750,4.500,country,1870,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1871,120,1,5
 982,Belgium,BE,EU,50.750,4.500,country,1876,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1877,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1881,120,1,1
-982,Belgium,BE,EU,50.750,4.500,country,1884,120,0,3
-982,Belgium,BE,EU,50.750,4.500,country,1894,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1884,120,1,3
+982,Belgium,BE,EU,50.750,4.500,country,1894,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1908,120,1,1
-1013,Norway,NO,EU,62.000,10.000,country,1862,120,0,1
-1013,Norway,NO,EU,62.000,10.000,country,1864,120,0,2
-1013,Norway,NO,EU,62.000,10.000,country,1864,120,1,2
+1013,Norway,NO,EU,62.000,10.000,country,1862,120,1,1
+1013,Norway,NO,EU,62.000,10.000,country,1864,120,1,4
 1013,Norway,NO,EU,62.000,10.000,country,1865,120,1,2
-1013,Norway,NO,EU,62.000,10.000,country,1866,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1866,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1868,120,1,1
-1013,Norway,NO,EU,62.000,10.000,country,1871,120,0,4
+1013,Norway,NO,EU,62.000,10.000,country,1871,120,1,4
 1013,Norway,NO,EU,62.000,10.000,country,1881,120,1,1
-1013,Norway,NO,EU,62.000,10.000,country,1894,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1894,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1908,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1916,120,0,1
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1863,120,1,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1865,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1865,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1908,120,1,1
-1091,Porto,PT,EU,41.150,-8.611,ppla,1864,120,0,2
+1091,Porto,PT,EU,41.150,-8.611,ppla,1864,120,1,2
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1862,120,1,1
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1863,120,1,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1865,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1865,120,1,1
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1874,120,1,2
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1876,120,1,2
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1877,120,1,2
@@ -509,29 +470,28 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1897,120,1,1
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1898,120,1,1
 1396,South Australia,AU,OC,-25.000,135.000,country,1863,120,1,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1865,120,0,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1865,120,1,1
 1400,West Australia,AU,OC,-25.000,135.000,country,1863,120,1,1
-1400,West Australia,AU,OC,-25.000,135.000,country,1865,120,0,1
+1400,West Australia,AU,OC,-25.000,135.000,country,1865,120,1,1
 1407,Sweden,SE,EU,62.000,15.000,country,1881,120,1,1
-1407,Sweden,SE,EU,62.000,15.000,country,1884,120,0,1
+1407,Sweden,SE,EU,62.000,15.000,country,1884,120,1,1
 1407,Sweden,SE,EU,62.000,15.000,country,1908,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1862,120,0,2
+1408,Denmark,DK,EU,56.000,10.000,country,1862,120,1,2
 1408,Denmark,DK,EU,56.000,10.000,country,1864,120,1,1
 1408,Denmark,DK,EU,56.000,10.000,country,1865,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1866,120,0,3
+1408,Denmark,DK,EU,56.000,10.000,country,1866,120,1,3
 1408,Denmark,DK,EU,56.000,10.000,country,1868,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1869,120,0,1
-1408,Denmark,DK,EU,56.000,10.000,country,1870,120,0,2
-1408,Denmark,DK,EU,56.000,10.000,country,1871,120,0,2
+1408,Denmark,DK,EU,56.000,10.000,country,1869,120,1,1
+1408,Denmark,DK,EU,56.000,10.000,country,1870,120,1,2
+1408,Denmark,DK,EU,56.000,10.000,country,1871,120,1,2
 1408,Denmark,DK,EU,56.000,10.000,country,1881,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1894,120,0,1
+1408,Denmark,DK,EU,56.000,10.000,country,1894,120,1,1
 1408,Denmark,DK,EU,56.000,10.000,country,1908,120,1,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1862,120,0,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1863,120,0,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1864,120,0,5
-1529,Venezuela,VE,SA,8.000,-66.000,country,1864,120,1,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1865,120,0,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1866,120,0,1
+1529,Venezuela,VE,SA,8.000,-66.000,country,1862,120,1,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1863,120,1,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1864,120,1,6
+1529,Venezuela,VE,SA,8.000,-66.000,country,1865,120,1,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1866,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1874,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1876,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1877,120,1,1
@@ -547,8 +507,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1529,Venezuela,VE,SA,8.000,-66.000,country,1888,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1889,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1890,120,1,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1891,120,0,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1895,120,0,1
+1529,Venezuela,VE,SA,8.000,-66.000,country,1891,120,1,1
+1529,Venezuela,VE,SA,8.000,-66.000,country,1895,120,1,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1898,120,1,1
 1643,Sicily,IT,EU,37.750,14.250,civila,1862,120,1,2
 1643,Sicily,IT,EU,37.750,14.250,civila,1864,120,1,1
@@ -562,10 +522,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1653,Tripoli,LY,AF,32.875,13.187,pplc,1879,120,1,1
 1653,Tripoli,LY,AF,32.875,13.187,pplc,1881,120,1,1
 1653,Tripoli,LY,AF,32.875,13.187,pplc,1887,120,1,1
-1769,Malta,MT,EU,35.917,14.433,country,1865,120,0,1
+1769,Malta,MT,EU,35.917,14.433,country,1865,120,1,1
 1769,Malta,MT,EU,35.917,14.433,country,1868,120,1,1
 1785,Azores,PT,EU,37.741,-25.673,rgn,1865,120,1,1
-1785,Azores,PT,EU,37.741,-25.673,rgn,1866,120,0,1
+1785,Azores,PT,EU,37.741,-25.673,rgn,1866,120,1,1
 1785,Azores,PT,EU,37.741,-25.673,rgn,1868,120,1,1
 1785,Azores,PT,EU,37.741,-25.673,rgn,1870,120,1,1
 1785,Azores,PT,EU,37.741,-25.673,rgn,1876,120,1,1
@@ -573,48 +533,42 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1785,Azores,PT,EU,37.741,-25.673,rgn,1881,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1862,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1863,120,1,1
-1792,West India,IN,AS,22.000,79.000,country,1871,120,0,1
+1792,West India,IN,AS,22.000,79.000,country,1871,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1874,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1876,120,1,3
 1792,West India,IN,AS,22.000,79.000,country,1877,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1881,120,1,4
-1792,West India,IN,AS,22.000,79.000,country,1894,120,0,1
+1792,West India,IN,AS,22.000,79.000,country,1894,120,1,1
 1814,St. Helena,SH,AF,-15.950,-5.700,civil,1864,120,1,1
 1814,St. Helena,SH,AF,-15.950,-5.700,civil,1865,120,1,1
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1866,120,0,1
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1869,120,0,1
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1866,120,1,1
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1869,120,1,1
 1814,St. Helena,SH,AF,-15.950,-5.700,civil,1870,120,1,1
 1860,Sardinia,IT,EU,40.000,9.000,civila,1868,120,1,1
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1862,120,1,2
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1864,120,1,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1865,120,0,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1865,120,1,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1866,120,0,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1865,120,1,2
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1866,120,1,1
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1870,120,1,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1871,120,0,1
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1865,120,0,1
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1865,120,1,1
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1866,120,0,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1871,120,1,1
+2150,Ionian Islands,GR,EU,38.976,20.373,civila,1865,120,1,2
+2150,Ionian Islands,GR,EU,38.976,20.373,civila,1866,120,1,1
 2150,Ionian Islands,GR,EU,38.976,20.373,civila,1868,120,1,1
 2150,Ionian Islands,GR,EU,38.976,20.373,civila,1870,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1862,120,0,2
+2169,North America,US,NA,39.760,-98.500,country,1862,120,1,2
 2169,North America,US,NA,39.760,-98.500,country,1863,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1864,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1864,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1865,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1865,120,1,3
-2169,North America,US,NA,39.760,-98.500,country,1866,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1867,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1868,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1868,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1869,120,0,3
-2169,North America,US,NA,39.760,-98.500,country,1870,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1870,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1871,120,0,6
+2169,North America,US,NA,39.760,-98.500,country,1864,120,1,3
+2169,North America,US,NA,39.760,-98.500,country,1865,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1866,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1867,120,1,1
+2169,North America,US,NA,39.760,-98.500,country,1868,120,1,2
+2169,North America,US,NA,39.760,-98.500,country,1869,120,1,3
+2169,North America,US,NA,39.760,-98.500,country,1870,120,1,2
+2169,North America,US,NA,39.760,-98.500,country,1871,120,1,6
 2169,North America,US,NA,39.760,-98.500,country,1876,120,1,1
 2169,North America,US,NA,39.760,-98.500,country,1881,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1894,120,0,1
-2459,Madras,IN,AS,13.000,80.250,civil,1871,120,0,3
+2169,North America,US,NA,39.760,-98.500,country,1894,120,1,1
+2459,Madras,IN,AS,13.000,80.250,civil,1871,120,1,3
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1877,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1878,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1879,120,1,1
@@ -627,16 +581,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1887,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1888,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1889,120,1,1
-2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1891,120,0,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1891,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1894,120,1,1
-2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1895,120,0,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1895,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1898,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1862,120,1,1
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1863,120,0,2
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1863,120,1,1
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1864,120,0,5
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1865,120,0,2
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1866,120,0,1
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1863,120,1,3
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1864,120,1,5
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1865,120,1,2
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1866,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1867,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1874,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1876,120,1,1
@@ -650,17 +603,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1887,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1889,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1890,120,1,1
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1891,120,0,1
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1891,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1894,120,1,1
-2495,Ecuador,EC,SA,-1.250,-78.250,country,1895,120,0,1
+2495,Ecuador,EC,SA,-1.250,-78.250,country,1895,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1897,120,1,1
 2495,Ecuador,EC,SA,-1.250,-78.250,country,1898,120,1,1
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1862,120,0,3
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1862,120,1,1
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1863,120,0,2
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1863,120,1,1
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1862,120,1,4
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1863,120,1,3
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1867,120,1,1
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1869,120,0,1
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1869,120,1,1
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1872,120,1,1
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1874,120,1,1
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1876,120,1,1
@@ -675,7 +626,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1890,120,1,1
 2497,Madeira,US,NA,39.191,-84.364,ppl,1862,120,1,2
 2497,Madeira,US,NA,39.191,-84.364,ppl,1865,120,1,1
-2497,Madeira,US,NA,39.191,-84.364,ppl,1866,120,0,1
+2497,Madeira,US,NA,39.191,-84.364,ppl,1866,120,1,1
 2497,Madeira,US,NA,39.191,-84.364,ppl,1870,120,1,1
 2497,Madeira,US,NA,39.191,-84.364,ppl,1876,120,1,1
 2497,Madeira,US,NA,39.191,-84.364,ppl,1877,120,1,1
@@ -684,15 +635,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2548,Abyssinia,ET,AF,9.000,39.500,country,1890,120,1,1
 2548,Abyssinia,ET,AF,9.000,39.500,country,1898,120,1,1
 2566,San Salvador,SV,NA,13.689,-89.187,pplc,1894,120,1,1
-2566,San Salvador,SV,NA,13.689,-89.187,pplc,1895,120,0,1
+2566,San Salvador,SV,NA,13.689,-89.187,pplc,1895,120,1,1
 2566,San Salvador,SV,NA,13.689,-89.187,pplc,1897,120,1,1
 2566,San Salvador,SV,NA,13.689,-89.187,pplc,1898,120,1,1
 2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1863,120,1,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1865,120,0,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1865,120,1,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1866,120,0,1
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1865,120,1,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1866,120,1,1
 2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1870,120,1,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1871,120,0,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1871,120,1,2
 2906,Domingo,DO,NA,19.000,-70.667,country,1879,120,1,1
 2906,Domingo,DO,NA,19.000,-70.667,country,1887,120,1,1
 2906,Domingo,DO,NA,19.000,-70.667,country,1888,120,1,1
@@ -713,22 +663,22 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3115,Tuscany,IT,EU,43.417,11.000,civila,1868,120,1,1
 3118,Iceland,IS,EU,65.000,-18.000,country,1864,120,1,1
 3118,Iceland,IS,EU,65.000,-18.000,country,1865,120,1,1
-3118,Iceland,IS,EU,65.000,-18.000,country,1866,120,0,2
+3118,Iceland,IS,EU,65.000,-18.000,country,1866,120,1,2
 3118,Iceland,IS,EU,65.000,-18.000,country,1868,120,1,1
-3118,Iceland,IS,EU,65.000,-18.000,country,1869,120,0,1
+3118,Iceland,IS,EU,65.000,-18.000,country,1869,120,1,1
 3118,Iceland,IS,EU,65.000,-18.000,country,1908,120,1,2
 3118,Iceland,IS,EU,65.000,-18.000,country,1916,120,0,1
 3252,Pegu,MM,AS,17.335,96.481,ppla,1863,120,1,1
-3252,Pegu,MM,AS,17.335,96.481,ppla,1865,120,0,1
-3252,Pegu,MM,AS,17.335,96.481,ppla,1871,120,0,2
+3252,Pegu,MM,AS,17.335,96.481,ppla,1865,120,1,1
+3252,Pegu,MM,AS,17.335,96.481,ppla,1871,120,1,2
 3294,Hong,DK,EU,55.512,11.290,ppl,1888,120,1,1
 3294,Hong,DK,EU,55.512,11.290,ppl,1889,120,1,1
 3294,Hong,DK,EU,55.512,11.290,ppl,1890,120,1,1
 3294,Hong,DK,EU,55.512,11.290,ppl,1894,120,1,1
 3294,Hong,DK,EU,55.512,11.290,ppl,1897,120,1,1
 3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1865,120,1,1
-3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1866,120,0,1
-3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1869,120,0,1
+3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1866,120,1,1
+3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1869,120,1,1
 3323,Cape Verde Islands,CV,AF,16.000,-24.000,country,1870,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1874,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1876,120,1,1
@@ -745,7 +695,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3388,Colombia,CO,SA,4.000,-73.250,country,1888,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1889,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1890,120,1,1
-3388,Colombia,CO,SA,4.000,-73.250,country,1891,120,0,1
+3388,Colombia,CO,SA,4.000,-73.250,country,1891,120,1,1
 4626,Costa Rica,CR,NA,10.000,-84.000,country,1897,120,1,1
 4626,Costa Rica,CR,NA,10.000,-84.000,country,1898,120,1,1
 4628,Haiti,HT,NA,19.000,-72.417,country,1862,120,1,1
@@ -753,15 +703,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 4629,Chile,CL,SA,-30.000,-71.000,country,1888,120,1,1
 4629,Chile,CL,SA,-30.000,-71.000,country,1889,120,1,1
 4629,Chile,CL,SA,-30.000,-71.000,country,1890,120,1,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1891,120,0,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,0,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,1,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1895,120,0,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1891,120,1,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,1,2
+4629,Chile,CL,SA,-30.000,-71.000,country,1895,120,1,1
 4629,Chile,CL,SA,-30.000,-71.000,country,1897,120,1,1
 4629,Chile,CL,SA,-30.000,-71.000,country,1898,120,1,1
 5675,Bremen,DE,EU,53.083,8.833,civila,1865,120,1,1
 7058,Japan,JP,AS,35.685,139.753,country,1916,120,0,1
-7113,Greenland,BB,NA,13.250,-59.567,ppla,1866,120,0,1
+7113,Greenland,BB,NA,13.250,-59.567,ppla,1866,120,1,1
 7113,Greenland,BB,NA,13.250,-59.567,ppla,1916,120,0,1
 7148,Camboja,KH,AS,13.000,105.000,country,1874,120,1,1
 7148,Camboja,KH,AS,13.000,105.000,country,1876,120,1,1
@@ -787,11 +736,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9786,Tripoli,GR,EU,37.509,22.379,ppla,1889,120,1,1
 9786,Tripoli,GR,EU,37.509,22.379,ppla,1890,120,1,1
 11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1894,120,1,1
-11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1895,120,0,1
+11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1895,120,1,1
 11275,Republic Of Colombia,CO,SA,4.000,-73.250,country,1898,120,1,1
 12106,Holstein,US,NA,42.489,-95.545,ppl,1868,120,1,1
-13865,Granada,GD,NA,12.117,-61.667,country,1864,120,0,3
-13865,Granada,GD,NA,12.117,-61.667,country,1865,120,0,1
+13865,Granada,GD,NA,12.117,-61.667,country,1864,120,1,3
+13865,Granada,GD,NA,12.117,-61.667,country,1865,120,1,1
 13865,Granada,GD,NA,12.117,-61.667,country,1881,120,1,1
 16901,Oldenburg,DE,EU,53.141,8.215,ppl,1870,120,1,1
 17553,Dalmatia,US,NA,40.654,-76.902,ppl,1870,120,1,1
@@ -811,7 +760,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 22390,Muscat,OM,AS,23.614,58.592,pplc,1890,120,1,1
 22390,Muscat,OM,AS,23.614,58.592,pplc,1897,120,1,1
 22390,Muscat,OM,AS,23.614,58.592,pplc,1898,120,1,1
-31014,Falkland,GB,EU,56.251,-3.206,ppl,1866,120,0,2
+31014,Falkland,GB,EU,56.251,-3.206,ppl,1866,120,1,2
 114769,Africa,TN,AF,35.505,11.062,ppla,1890,120,1,2
 472684,Schwerin,DE,EU,53.629,11.413,ppla,1870,120,1,1
 993818,Channel,GG,EU,49.347,-2.362,rgn,1848,120,0,1

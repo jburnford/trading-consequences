@@ -1,17 +1,21 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1829,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1829,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1852,120,0,10
-56,England,GB,EU,52.160,-0.703,civila,1853,120,0,6
+56,England,GB,EU,52.160,-0.703,civila,1853,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1853,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1856,120,0,4
 56,England,GB,EU,52.160,-0.703,civila,1875,120,0,2
 56,England,GB,EU,52.160,-0.703,civila,1876,120,0,2
 56,England,GB,EU,52.160,-0.703,civila,1882,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1884,120,0,3
+56,England,GB,EU,52.160,-0.703,civila,1884,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1884,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1885,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1892,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1892,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1892,120,1,3
 56,England,GB,EU,52.160,-0.703,civila,1894,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1907,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1908,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1908,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1908,120,1,3
 56,England,GB,EU,52.160,-0.703,civila,1913,120,0,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1852,120,0,6
 103,Scotland,GB,EU,56.000,-4.000,civila,1853,120,0,2
@@ -22,12 +26,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 103,Scotland,GB,EU,56.000,-4.000,civila,1882,120,0,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1884,120,0,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1885,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1892,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1892,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1913,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1851,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1873,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1829,120,0,2
+109,London,GB,EU,51.509,-0.126,pplc,1851,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1873,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1829,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1852,120,0,6
 112,Ireland,IE,EU,53.000,-8.000,country,1853,120,0,2
 112,Ireland,IE,EU,53.000,-8.000,country,1875,120,0,1
@@ -35,24 +39,24 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 112,Ireland,IE,EU,53.000,-8.000,country,1882,120,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1884,120,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1885,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1892,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1892,120,1,1
 112,Ireland,IE,EU,53.000,-8.000,country,1913,120,0,1
 196,Essex,GB,EU,51.833,0.583,civil,1840,120,1,1
-305,Windsor,AU,OC,-37.855,144.993,ppl,1818,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1829,120,0,4
+305,Windsor,AU,OC,-37.855,144.993,ppl,1818,120,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1829,120,1,4
 344,Great Britain,GB,EU,54.758,-2.695,country,1910,109,0,1
 347,United States,US,NA,39.760,-98.500,country,1910,109,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1829,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1829,120,1,2
 449,Swansea,GB,EU,51.621,-3.943,ppl,1839,120,0,1
 489,Merton,GB,EU,51.411,-0.189,civil,1865,120,0,1
-979,Lancashire,GB,EU,53.833,-2.500,civil,1844,120,0,1
-1293,Pickering,CA,NA,43.900,-79.133,ppl,1844,120,0,1
-1564,Hayes,GB,EU,51.516,-0.423,ppl,1818,120,0,3
+979,Lancashire,GB,EU,53.833,-2.500,civil,1844,120,1,1
+1293,Pickering,CA,NA,43.900,-79.133,ppl,1844,120,1,1
+1564,Hayes,GB,EU,51.516,-0.423,ppl,1818,120,1,3
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1877,120,0,1
-2198,Hyde,GB,EU,53.451,-2.079,ppl,1873,120,0,1
-2263,Yorkshire,GB,EU,54.000,-1.500,civil,1844,120,0,1
-2263,Yorkshire,GB,EU,54.000,-1.500,civil,1848,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1829,120,0,2
+2198,Hyde,GB,EU,53.451,-2.079,ppl,1873,120,1,1
+2263,Yorkshire,GB,EU,54.000,-1.500,civil,1844,120,1,1
+2263,Yorkshire,GB,EU,54.000,-1.500,civil,1848,120,1,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1829,120,1,2
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1852,120,0,6
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1856,120,0,2
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1875,120,0,1
@@ -60,56 +64,56 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1882,120,0,1
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1884,120,0,1
 3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1885,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1892,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1908,120,0,1
-3181,Staffordshire,GB,EU,52.833,-2.000,civil,1839,120,0,2
-3181,Staffordshire,GB,EU,52.833,-2.000,civil,1843,120,0,2
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1892,120,1,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1908,120,1,1
+3181,Staffordshire,GB,EU,52.833,-2.000,civil,1839,120,1,2
+3181,Staffordshire,GB,EU,52.833,-2.000,civil,1843,120,1,2
 3322,Dorsetshire,GB,EU,50.750,-2.333,civil,1875,120,0,3
-6645,Hainault,GB,EU,51.608,0.107,ppl,1853,120,0,10
-6645,Hainault,GB,EU,51.608,0.107,ppl,1858,120,0,32
+6645,Hainault,GB,EU,51.608,0.107,ppl,1853,120,1,10
+6645,Hainault,GB,EU,51.608,0.107,ppl,1858,120,1,32
 6645,Hainault,GB,EU,51.608,0.107,ppl,1860,120,0,2
 6645,Hainault,GB,EU,51.608,0.107,ppl,1863,120,0,2
 11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1840,120,1,1
-11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1846,120,0,1
+11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1846,120,1,1
 11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1850,120,1,4
 11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1851,120,1,2
-11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1854,120,0,2
+11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1854,120,1,2
 11325,Hampshire,GB,EU,51.000,-1.250,civil,1875,120,0,1
 12676,Devonshire,GB,EU,50.750,-3.750,civil,1889,120,0,2
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1850,120,1,2
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1851,120,1,2
 14368,Bampton,GB,EU,51.726,-1.545,ppl,1824,120,0,1
-15158,Bil,US,NA,45.783,-108.501,ppl,1818,120,0,1
+15158,Bil,US,NA,45.783,-108.501,ppl,1818,120,1,1
 15925,Barbuda,AG,NA,17.633,-61.800,civila,1886,109,0,1
-17116,Ver,MX,NA,19.181,-96.134,ppl,1851,120,0,2
+17116,Ver,MX,NA,19.181,-96.134,ppl,1851,120,1,2
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1874,120,0,3
 17677,Wales,GB,EU,52.500,-3.500,civila,1852,120,0,4
 17677,Wales,GB,EU,52.500,-3.500,civila,1884,120,0,1
 17677,Wales,GB,EU,52.500,-3.500,civila,1885,120,0,1
 17677,Wales,GB,EU,52.500,-3.500,civila,1913,120,0,2
 20405,Hemel Hempstead,GB,EU,51.754,-0.475,ppl,1837,120,0,1
-22921,Lancaster,GB,EU,54.046,-2.800,ppl,1839,120,0,2
+22921,Lancaster,GB,EU,54.046,-2.800,ppl,1839,120,1,2
 22921,Lancaster,GB,EU,54.046,-2.800,ppl,1840,120,1,2
 22921,Lancaster,GB,EU,54.046,-2.800,ppl,1850,120,1,4
 22921,Lancaster,GB,EU,54.046,-2.800,ppl,1851,120,1,4
-22921,Lancaster,GB,EU,54.046,-2.800,ppl,1854,120,0,2
-23068,Marple,GB,EU,53.395,-2.063,ppl,1880,120,0,1
+22921,Lancaster,GB,EU,54.046,-2.800,ppl,1854,120,1,2
+23068,Marple,GB,EU,53.395,-2.063,ppl,1880,120,1,1
 24462,County Of Hants,GB,EU,51.000,-1.250,civil,1850,120,1,2
 24462,County Of Hants,GB,EU,51.000,-1.250,civil,1851,120,1,2
-24462,County Of Hants,GB,EU,51.000,-1.250,civil,1854,120,0,2
+24462,County Of Hants,GB,EU,51.000,-1.250,civil,1854,120,1,2
 25865,Beaumont,AU,OC,-34.949,138.662,ppl,1875,120,0,1
 28038,Lyndhurst,US,NA,40.812,-74.124,ppl,1853,120,0,2
 29115,Bewdley,GB,EU,52.375,-2.317,ppl,1892,120,0,1
-33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1839,120,0,1
+33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1839,120,1,1
 33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1840,120,1,1
 33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1850,120,1,4
 33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1851,120,1,2
-33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1854,120,0,2
-33395,County Of Gloucester,GB,EU,51.866,-2.243,ppl,1854,120,0,2
+33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1854,120,1,2
+33395,County Of Gloucester,GB,EU,51.866,-2.243,ppl,1854,120,1,2
 34887,County Of Essex,GB,EU,51.833,0.583,civil,1851,120,1,2
 40506,Magna,US,NA,40.709,-112.102,ppl,1826,120,0,1
 106468,Bois,FR,EU,46.828,5.502,ppl,1877,120,0,1
-116997,County Of Berks,GB,EU,51.500,-1.250,civil,1818,120,0,1
+116997,County Of Berks,GB,EU,51.500,-1.250,civil,1818,120,1,1
 116997,County Of Berks,GB,EU,51.500,-1.250,civil,1824,120,0,1
 116997,County Of Berks,GB,EU,51.500,-1.250,civil,1840,120,1,1
 116997,County Of Berks,GB,EU,51.500,-1.250,civil,1851,120,1,2
@@ -117,55 +121,55 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 119845,County Of Derby,GB,EU,52.923,-1.477,ppl,1840,120,1,1
 119845,County Of Derby,GB,EU,52.923,-1.477,ppl,1850,120,1,4
 119845,County Of Derby,GB,EU,52.923,-1.477,ppl,1851,120,1,4
-134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1846,120,0,1
+134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1846,120,1,1
 134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1850,120,1,2
 134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1851,120,1,2
-134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1854,120,0,2
-135132,County Of Herts,GB,EU,51.833,-0.250,civil,1839,120,0,1
+134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1854,120,1,2
+135132,County Of Herts,GB,EU,51.833,-0.250,civil,1839,120,1,1
 135132,County Of Herts,GB,EU,51.833,-0.250,civil,1840,120,1,1
-135374,Cante,FR,EU,43.255,1.528,ppl,1873,120,0,1
-136711,County Of Wilts,GB,EU,51.250,-1.917,civil,1839,120,0,1
+135374,Cante,FR,EU,43.255,1.528,ppl,1873,120,1,1
+136711,County Of Wilts,GB,EU,51.250,-1.917,civil,1839,120,1,1
 136711,County Of Wilts,GB,EU,51.250,-1.917,civil,1840,120,1,1
 137806,County Of Buckingham,GB,EU,51.750,-0.750,civil,1850,120,1,2
 137806,County Of Buckingham,GB,EU,51.750,-0.750,civil,1851,120,1,2
 142758,Beddington,US,NA,44.848,-68.062,ppl,1891,120,0,1
-167861,Wirksworth,GB,EU,53.082,-1.574,ppl,1844,120,0,1
-170985,Chester,US,NA,42.957,-71.257,ppl,1880,120,0,1
-247541,County Of Chester,GB,EU,53.167,-2.583,civil,1839,120,0,1
+167861,Wirksworth,GB,EU,53.082,-1.574,ppl,1844,120,1,1
+170985,Chester,US,NA,42.957,-71.257,ppl,1880,120,1,1
+247541,County Of Chester,GB,EU,53.167,-2.583,civil,1839,120,1,1
 247541,County Of Chester,GB,EU,53.167,-2.583,civil,1840,120,1,1
 247541,County Of Chester,GB,EU,53.167,-2.583,civil,1850,120,1,4
 247541,County Of Chester,GB,EU,53.167,-2.583,civil,1851,120,1,2
-247541,County Of Chester,GB,EU,53.167,-2.583,civil,1854,120,0,2
-267934,Margerie,FR,EU,45.526,4.066,ppl,1873,120,0,1
+247541,County Of Chester,GB,EU,53.167,-2.583,civil,1854,120,1,2
+267934,Margerie,FR,EU,45.526,4.066,ppl,1873,120,1,1
 344280,Sutto,HU,EU,47.759,18.449,ppl,1877,120,0,1
-380096,Stretham,GB,EU,52.347,0.219,ppl,1873,120,0,1
+380096,Stretham,GB,EU,52.347,0.219,ppl,1873,120,1,1
 439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1884,120,0,1
 439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1885,120,0,1
-439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1908,120,0,1
+439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1908,120,1,1
 439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1913,120,0,1
-503484,Cookham,GB,EU,51.559,-0.708,ppl,1818,120,0,1
+503484,Cookham,GB,EU,51.559,-0.708,ppl,1818,120,1,1
 762205,County Of Ess,GB,EU,51.833,0.583,civil,1851,120,1,2
 763336,Waltham Forest,GB,EU,51.567,-0.033,civil,1850,120,0,2
-769752,Chastel,FR,EU,45.125,2.858,ppl,1873,120,0,1
-823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1839,120,0,1
+769752,Chastel,FR,EU,45.125,2.858,ppl,1873,120,1,1
+823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1839,120,1,1
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1840,120,1,1
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1850,120,1,4
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1851,120,1,2
-823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1854,120,0,2
+823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1854,120,1,2
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1856,120,0,2
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1875,120,0,1
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1876,120,0,1
 823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1882,120,0,1
-823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1892,120,0,1
+823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1892,120,1,1
 827642,Kibworth Harcourt,GB,EU,52.544,-0.995,ppl,1905,120,0,1
-835964,Parish Of Bray,IE,EU,53.203,-6.098,ppl,1818,120,0,1
+835964,Parish Of Bray,IE,EU,53.203,-6.098,ppl,1818,120,1,1
 836749,Parish Of Orpington,GB,EU,51.375,0.098,ppl,1894,120,0,1
 836749,Parish Of Orpington,GB,EU,51.375,0.098,ppl,1901,120,0,2
 836750,Parish Of Farnborough,GB,EU,51.294,-0.756,ppl,1888,120,0,1
 836750,Parish Of Farnborough,GB,EU,51.294,-0.756,ppl,1904,120,0,1
-854796,Maidenhead,GB,EU,51.523,-0.720,ppl,1818,120,0,1
+854796,Maidenhead,GB,EU,51.523,-0.720,ppl,1818,120,1,1
 857518,Theydon Bois,GB,EU,51.674,0.098,ppl,1850,120,0,4
-857518,Theydon Bois,GB,EU,51.674,0.098,ppl,1875,120,0,1
+857518,Theydon Bois,GB,EU,51.674,0.098,ppl,1875,120,1,1
 857518,Theydon Bois,GB,EU,51.674,0.098,ppl,1877,120,0,1
 857518,Theydon Bois,GB,EU,51.674,0.098,ppl,1878,120,0,1
 884378,Parish Of Chislehurst,GB,EU,51.417,0.069,ppl,1886,120,0,2

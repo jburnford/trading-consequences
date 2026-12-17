@@ -5,11 +5,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 56,England,GB,EU,52.160,-0.703,civila,1890,118,0,1
 56,England,GB,EU,52.160,-0.703,civila,1903,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1911,120,0,1
-61,Egypt,EG,AF,27.000,30.000,country,1894,118,0,1
+61,Egypt,EG,AF,27.000,30.000,country,1894,118,1,1
 69,Europe,,,48.691,9.141,continent,1844,110,0,1
 69,Europe,,,48.691,9.141,continent,1871,120,0,1
 69,Europe,,,48.691,9.141,continent,1881,118,0,1
-69,Europe,,,48.691,9.141,continent,1897,114,0,1
+69,Europe,,,48.691,9.141,continent,1897,114,1,1
 69,Europe,,,48.691,9.141,continent,1898,120,0,2
 69,Europe,,,48.691,9.141,continent,1900,118,0,3
 91,Edinburgh,GB,EU,55.952,-3.196,ppla,1863,120,0,1
@@ -22,21 +22,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 103,Scotland,GB,EU,56.000,-4.000,civila,1881,118,0,1
 108,Sutherland,US,NA,41.157,-101.126,ppl,1884,120,0,1
 109,London,GB,EU,51.509,-0.126,pplc,1900,116,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1822,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1822,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1884,120,0,1
 135,Ise,TR,AS,37.764,30.552,ppla,1871,118,0,1
 156,Northumberland,GB,EU,55.250,-2.000,civil,1890,116,1,1
 202,Hereford,GB,EU,52.057,-2.715,ppl,1892,120,0,1
 206,Chester,GB,EU,53.191,-2.892,ppl,1892,120,0,1
 247,Tunis,TN,AF,34.000,9.000,country,1898,120,0,2
-283,Austria,AT,EU,47.333,13.333,country,1889,120,0,1
-305,Windsor,AU,OC,-37.855,144.993,ppl,1894,118,0,1
+283,Austria,AT,EU,47.333,13.333,country,1889,120,1,1
+305,Windsor,AU,OC,-37.855,144.993,ppl,1894,118,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1875,120,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1872,118,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1887,116,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1887,118,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1888,118,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1894,118,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1894,118,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1897,116,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1897,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1900,116,0,2
@@ -45,11 +45,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 380,Germany,DE,EU,51.500,10.500,country,1885,120,0,1
 380,Germany,DE,EU,51.500,10.500,country,1908,120,0,1
 380,Germany,DE,EU,51.500,10.500,country,1913,120,0,1
-406,New York,US,NA,40.714,-74.006,ppl,1891,116,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1891,116,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1894,116,1,1
-406,New York,US,NA,40.714,-74.006,ppl,1894,118,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1894,118,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1897,116,1,1
-406,New York,US,NA,40.714,-74.006,ppl,1898,116,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1898,116,1,1
 434,Mississippi,US,NA,32.750,-89.750,civila,1859,118,1,2
 476,Russia,RU,EU,60.000,100.000,country,1857,120,0,2
 476,Russia,RU,EU,60.000,100.000,country,1858,116,0,1
@@ -58,16 +58,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1881,118,0,1
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1890,116,1,1
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1891,116,1,1
-1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1911,118,0,1
+1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1911,118,1,1
 1596,Quebec,CA,NA,52.000,-71.999,civila,1897,116,1,2
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,116,1,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,118,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,118,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1891,116,1,2
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,116,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,118,0,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1897,116,1,2
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1899,116,1,4
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1911,118,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1911,118,1,1
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1858,114,0,2
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1859,118,1,1
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1873,111,0,1
@@ -75,18 +75,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1890,116,1,1
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1891,116,1,1
 1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1899,116,1,1
-1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1900,116,0,2
+1602,Saskatchewan,CA,NA,54.000,-106.001,civila,1900,116,1,2
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1890,116,1,3
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1891,116,1,4
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1894,116,1,2
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1897,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1881,118,0,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1890,116,1,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,0,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,1,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,1,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1894,118,0,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1898,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1898,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1899,118,0,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1902,118,0,1
@@ -94,14 +93,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2142,Quebec,CA,NA,46.812,-71.215,ppla,1890,116,1,4
 2263,Yorkshire,GB,EU,54.000,-1.500,civil,1883,120,0,1
 2278,Columbia,CO,SA,4.000,-73.250,country,1836,111,0,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1897,114,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1897,114,1,1
 2278,Columbia,CO,SA,4.000,-73.250,country,1899,116,1,1
 2294,Apollo,US,NA,40.581,-79.566,ppl,1839,118,0,1
-2326,Calais,FR,EU,50.952,1.856,ppl,1822,120,0,4
+2326,Calais,FR,EU,50.952,1.856,ppl,1822,120,1,4
 2337,Washington,US,NA,38.895,-77.036,pplc,1897,114,1,3
 2505,Essex,US,NA,39.309,-76.475,ppl,1890,116,1,1
 2505,Essex,US,NA,39.309,-76.475,ppl,1891,116,1,1
-2627,Wilkie,CA,NA,52.417,-108.701,ppl,1910,118,0,1
+2627,Wilkie,CA,NA,52.417,-108.701,ppl,1910,118,1,1
 2739,Bancroft,CA,NA,45.058,-77.857,ppl,1890,116,1,1
 2739,Bancroft,CA,NA,45.058,-77.857,ppl,1891,116,1,1
 3150,Monmouth,GB,EU,51.813,-2.714,ppl,1892,120,0,1
@@ -109,7 +108,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3317,Bavaria,DE,EU,49.000,11.500,civila,1871,120,0,2
 3999,Adams,US,NA,42.624,-73.118,ppl,1891,118,0,1
 4717,Gloucestershire,GB,EU,51.833,-2.167,civil,1849,118,0,1
-6642,Taunton,US,NA,41.900,-71.090,ppl,1912,118,0,1
+6642,Taunton,US,NA,41.900,-71.090,ppl,1912,118,1,1
 6905,Kent,GB,EU,51.167,0.667,civil,1858,118,0,1
 6955,Salisbury,US,NA,40.746,-73.560,ppl,1900,116,1,1
 7211,Niagara,CA,NA,43.217,-79.116,rgn,1897,116,1,1
@@ -124,39 +123,38 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9820,Prescott,GB,EU,53.429,-2.800,ppl,1891,116,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1892,120,0,1
 10508,Maine,US,NA,45.500,-69.250,civila,1888,116,0,1
-10564,Pictou,CA,NA,45.683,-62.715,ppl,1898,116,0,1
+10564,Pictou,CA,NA,45.683,-62.715,ppl,1898,116,1,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1884,116,0,2
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1894,116,0,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1898,116,1,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1899,116,1,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1900,116,1,2
-10706,Edmonton,CA,NA,53.550,-113.469,ppla,1911,118,0,1
-11006,Ont.,CA,NA,49.250,-84.500,civila,1878,118,0,1
-11149,Hamilton,CA,NA,43.250,-79.850,ppl,1911,118,0,1
+10706,Edmonton,CA,NA,53.550,-113.469,ppla,1911,118,1,1
+11006,Ont.,CA,NA,49.250,-84.500,civila,1878,118,1,1
+11149,Hamilton,CA,NA,43.250,-79.850,ppl,1911,118,1,1
 11379,City Of Ottawa,CA,NA,45.411,-75.698,pplc,1899,116,0,1
 11411,Gatineau,CA,NA,45.477,-75.702,ppl,1894,116,1,1
 11411,Gatineau,CA,NA,45.477,-75.702,ppl,1897,116,1,1
 11646,Indian Head,US,NA,38.600,-77.162,ppl,1899,116,1,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1884,116,0,2
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1888,118,0,1
-11647,Calgary,CA,NA,51.050,-114.085,ppl,1889,118,0,1
+11647,Calgary,CA,NA,51.050,-114.085,ppl,1889,118,1,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1893,118,0,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1894,116,0,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1898,116,1,3
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1899,116,1,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1900,116,0,1
-11647,Calgary,CA,NA,51.050,-114.085,ppl,1910,118,0,1
-11647,Calgary,CA,NA,51.050,-114.085,ppl,1911,118,0,1
+11647,Calgary,CA,NA,51.050,-114.085,ppl,1910,118,1,1
+11647,Calgary,CA,NA,51.050,-114.085,ppl,1911,118,1,1
 11666,Long Lake,US,NA,42.371,-88.128,ppl,1890,116,1,1
 11666,Long Lake,US,NA,42.371,-88.128,ppl,1891,116,1,1
 11666,Long Lake,US,NA,42.371,-88.128,ppl,1899,116,1,1
-11666,Long Lake,US,NA,42.371,-88.128,ppl,1900,116,0,1
+11666,Long Lake,US,NA,42.371,-88.128,ppl,1900,116,1,1
 11698,South Saskatchewan,CA,NA,54.000,-106.001,civila,1881,118,0,1
 11698,South Saskatchewan,CA,NA,54.000,-106.001,civila,1884,116,0,1
-11934,Co.,US,NA,39.000,-105.501,civila,1891,116,0,2
+11934,Co.,US,NA,39.000,-105.501,civila,1891,116,1,2
 11934,Co.,US,NA,39.000,-105.501,civila,1897,114,1,2
-11934,Co.,US,NA,39.000,-105.501,civila,1898,116,0,2
-11934,Co.,US,NA,39.000,-105.501,civila,1898,116,1,1
+11934,Co.,US,NA,39.000,-105.501,civila,1898,116,1,3
 12024,Hudson Bay,CA,NA,52.850,-102.384,ppl,1859,118,1,2
 12147,Moncton,CA,NA,46.116,-64.802,ppl,1894,116,1,1
 12181,Holyhead,GB,EU,53.306,-4.632,ppl,1865,120,0,1
@@ -175,7 +173,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 14289,Sorel,CA,NA,46.033,-73.116,ppl,1891,116,1,1
 14379,North Island,NZ,OC,-39.000,176.000,rgn,1911,120,0,1
 14723,Windsor,AU,OC,-27.436,153.029,ppl,1900,116,0,1
-15601,Deer Lake,CA,NA,49.167,-57.432,ppl,1897,114,0,1
+15601,Deer Lake,CA,NA,49.167,-57.432,ppl,1897,114,1,1
 15784,Dundas,US,NA,44.429,-93.202,ppl,1899,116,1,1
 16423,North Britain,GB,EU,54.758,-2.695,country,1896,118,0,1
 16474,Lansdowne,US,NA,39.938,-75.272,ppl,1890,116,1,1
@@ -183,7 +181,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 16562,City Of Toronto,CA,NA,43.700,-79.416,ppla,1889,116,0,2
 16563,Mattawa,CA,NA,46.317,-78.700,ppl,1897,116,1,1
 16567,Ottawa Counties,CA,NA,45.411,-75.698,pplc,1905,118,0,1
-17124,Ene,ID,AS,-8.843,121.662,ppl,1912,118,0,1
+17124,Ene,ID,AS,-8.843,121.662,ppl,1912,118,1,1
 17770,Hiawatha,US,NA,42.036,-91.682,ppl,1894,118,0,1
 18169,Vorarlberg,AT,EU,47.250,9.917,civila,1871,120,0,1
 19946,Capri,IT,EU,40.551,14.243,ppl,1884,120,0,1
@@ -198,7 +196,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 34732,D. C.,US,NA,38.917,-77.000,civila,1897,114,1,1
 34887,County Of Essex,GB,EU,51.833,0.583,civil,1897,116,0,1
 35686,Keewatin,US,NA,47.400,-93.072,ppl,1892,116,0,1
-35895,Saskatoon,CA,NA,52.117,-106.635,ppl,1911,118,0,1
+35895,Saskatoon,CA,NA,52.117,-106.635,ppl,1911,118,1,1
 38984,Le Borgne,HT,NA,19.842,-72.521,ppl,1897,114,0,1
 39287,Dornoch,GB,EU,57.881,-4.029,ppl,1884,120,0,1
 44740,Centreville,US,NA,38.840,-77.429,ppl,1890,116,1,1
@@ -216,19 +214,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 108514,Appelle,FR,EU,43.581,1.952,ppl,1890,116,1,2
 108514,Appelle,FR,EU,43.581,1.952,ppl,1891,116,1,1
 108514,Appelle,FR,EU,43.581,1.952,ppl,1899,116,1,1
-108514,Appelle,FR,EU,43.581,1.952,ppl,1900,116,0,1
+108514,Appelle,FR,EU,43.581,1.952,ppl,1900,116,1,1
 108548,South Norfolk,US,NA,36.847,-76.285,ppl,1890,116,1,1
 108596,West Ontario,CA,NA,49.250,-84.500,civila,1890,116,1,1
 108596,West Ontario,CA,NA,49.250,-84.500,civila,1891,116,1,1
 110034,Cranberry Lake,US,NA,44.223,-74.836,ppl,1859,118,1,1
 111317,Deer Park,US,NA,29.705,-95.124,ppl,1894,120,0,1
 112727,Red Deer,CA,NA,52.267,-113.802,ppl,1896,118,0,1
-112727,Red Deer,CA,NA,52.267,-113.802,ppl,1897,114,0,2
+112727,Red Deer,CA,NA,52.267,-113.802,ppl,1897,114,1,2
 113734,County Of Longford,IE,EU,53.725,-7.798,ppl,1811,120,0,1
 113734,County Of Longford,IE,EU,53.725,-7.798,ppl,1847,120,0,1
-115345,Brandon,US,NA,27.938,-82.286,ppl,1890,118,0,1
+115345,Brandon,US,NA,27.938,-82.286,ppl,1890,118,1,1
 115827,Salzburg,AT,EU,47.799,13.044,ppla,1871,120,0,1
-119413,Nettie,US,NA,38.218,-80.686,ppl,1894,118,0,1
+119413,Nettie,US,NA,38.218,-80.686,ppl,1894,118,1,1
 119797,Turtle Lake,US,NA,45.394,-92.142,ppl,1859,118,1,1
 124833,Linn,US,NA,38.486,-91.850,ppl,1855,118,0,1
 127576,Thessalon,CA,NA,46.250,-83.567,ppl,1905,118,0,1
@@ -236,16 +234,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 131691,Woodstock,US,NA,43.978,-71.685,ppl,1890,116,1,1
 131691,Woodstock,US,NA,43.978,-71.685,ppl,1891,116,1,1
 131952,Souris District,CA,NA,46.350,-62.249,ppl,1883,118,0,1
-139062,Wetaskiwin,CA,NA,52.967,-113.369,ppl,1910,118,0,1
+139062,Wetaskiwin,CA,NA,52.967,-113.369,ppl,1910,118,1,1
 141597,Banff,GB,EU,57.665,-2.530,ppl,1884,120,0,1
 148493,Pilot Mound,US,NA,42.164,-94.017,ppl,1894,118,1,1
 149396,Waltham Abbey,GB,EU,51.687,-0.004,ppl,1881,120,0,1
-154456,Toronto,US,NA,44.573,-96.643,ppl,1911,118,0,1
+154456,Toronto,US,NA,44.573,-96.643,ppl,1911,118,1,1
 178234,Stourbridge,GB,EU,52.456,-2.143,ppl,1892,120,0,1
 228535,City Of Calgary,CA,NA,51.050,-114.085,ppl,1900,116,0,2
-274179,Steelton,US,NA,40.235,-76.841,ppl,1911,118,0,1
+274179,Steelton,US,NA,40.235,-76.841,ppl,1911,118,1,1
 306692,Walsh,US,NA,37.386,-102.278,ppl,1897,114,1,1
-356314,North Battleford,CA,NA,52.733,-108.318,ppl,1911,118,0,1
+356314,North Battleford,CA,NA,52.733,-108.318,ppl,1911,118,1,1
 409532,N. Dak.,US,NA,47.500,-100.001,civila,1897,114,1,1
 518486,Golspie,GB,EU,57.973,-3.978,ppl,1884,120,0,1
 523980,Exmore,US,NA,37.532,-75.823,ppl,1912,118,0,1

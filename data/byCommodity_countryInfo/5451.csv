@@ -1,12 +1,12 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1854,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1854,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1908,120,0,1
 61,Egypt,EG,AF,27.000,30.000,country,1883,118,1,1
 91,Edinburgh,GB,EU,55.952,-3.196,ppla,1894,120,0,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,0,11
 103,Scotland,GB,EU,56.000,-4.000,civila,1909,120,0,3
-109,London,GB,EU,51.509,-0.126,pplc,1854,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1858,106,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1854,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1858,106,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1881,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1900,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1908,120,0,3
@@ -27,8 +27,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 346,Canada,CA,NA,60.109,-113.643,country,1881,118,1,11
 346,Canada,CA,NA,60.109,-113.643,country,1882,118,1,2
 346,Canada,CA,NA,60.109,-113.643,country,1883,118,1,6
-346,Canada,CA,NA,60.109,-113.643,country,1884,118,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1884,118,1,9
+346,Canada,CA,NA,60.109,-113.643,country,1884,118,1,10
 346,Canada,CA,NA,60.109,-113.643,country,1885,118,1,6
 346,Canada,CA,NA,60.109,-113.643,country,1886,118,1,11
 346,Canada,CA,NA,60.109,-113.643,country,1887,118,1,26
@@ -58,12 +57,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,118,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1897,118,1,2
 1187,Co,US,NA,39.000,-105.501,civila,1885,118,1,1
-1187,Co,US,NA,39.000,-105.501,civila,1890,118,0,1
+1187,Co,US,NA,39.000,-105.501,civila,1890,118,1,1
 1187,Co,US,NA,39.000,-105.501,civila,1891,118,1,1
 1187,Co,US,NA,39.000,-105.501,civila,1892,118,1,2
 1187,Co,US,NA,39.000,-105.501,civila,1895,118,1,1
 1187,Co,US,NA,39.000,-105.501,civila,1899,118,1,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,118,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,118,1,1
 1607,Toronto,CA,NA,43.700,-79.416,ppla,1891,118,1,1
 1607,Toronto,CA,NA,43.700,-79.416,ppla,1892,118,1,1
 1607,Toronto,CA,NA,43.700,-79.416,ppla,1893,118,1,1
@@ -97,5 +96,5 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 74147,Ne,US,NA,41.500,-99.751,civila,1891,118,1,1
 105272,Phe,AU,OC,-20.312,118.611,ppl,1888,118,1,1
 128937,Oua,BF,AF,12.366,-1.534,pplc,1891,118,1,1
-182802,Choque,MZ,AF,-24.533,32.983,ppl,1890,118,0,1
+182802,Choque,MZ,AF,-24.533,32.983,ppl,1890,118,1,1
 208064,Boita,RO,EU,45.635,24.260,ppl,1887,118,1,1

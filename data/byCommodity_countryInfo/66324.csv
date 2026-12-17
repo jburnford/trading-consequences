@@ -187,8 +187,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3229,Servia,RS,EU,44.819,20.460,country,1904,120,1,1
 3229,Servia,RS,EU,44.819,20.460,country,1907,120,1,1
 3229,Servia,RS,EU,44.819,20.460,country,1909,120,1,1
-3236,Hanover,DE,EU,52.371,9.733,ppla,1868,120,1,2
-3314,Hesse,DE,EU,50.550,9.000,civila,1868,120,1,2
+3236,Hanover,DE,EU,52.371,9.733,ppla,1868,120,0,2
+3314,Hesse,DE,EU,50.550,9.000,civila,1868,120,0,2
 3347,Cyprus,CY,EU,35.000,33.000,country,1909,120,1,1
 3347,Cyprus,CY,EU,35.000,33.000,country,1910,120,1,1
 3347,Cyprus,CY,EU,35.000,33.000,country,1913,120,1,1
@@ -219,7 +219,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9202,Arkansas,US,NA,34.750,-92.500,civila,1909,120,1,1
 9202,Arkansas,US,NA,34.750,-92.500,civila,1910,120,1,1
 9202,Arkansas,US,NA,34.750,-92.500,civila,1914,120,1,1
-11934,Co.,US,NA,39.000,-105.501,civila,1900,120,0,1
+11934,Co.,US,NA,39.000,-105.501,civila,1900,120,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1902,120,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1903,120,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1904,120,1,2
@@ -243,4 +243,4 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 464303,Chert,ES,EU,40.519,0.158,ppl,1910,120,1,1
 464303,Chert,ES,EU,40.519,0.158,ppl,1913,120,1,1
 464303,Chert,ES,EU,40.519,0.158,ppl,1914,120,1,1
-472667,Nassau,DE,EU,50.314,7.804,ppl,1868,120,1,1
+472667,Nassau,DE,EU,50.314,7.804,ppl,1868,120,0,1

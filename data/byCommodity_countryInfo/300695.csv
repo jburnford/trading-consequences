@@ -13,21 +13,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3054,Ballina,IE,EU,54.117,-9.167,ppl,1863,120,1,1
 3247,Galway,IE,EU,53.272,-9.049,ppla,1844,120,1,2
 3247,Galway,IE,EU,53.272,-9.049,ppla,1854,120,1,2
-6649,Carlow,IE,EU,52.841,-6.926,ppl,1847,120,0,1
+6649,Carlow,IE,EU,52.841,-6.926,ppl,1847,120,1,1
 7706,Sligo,IE,EU,54.270,-8.469,ppl,1844,120,1,2
 10219,Kenmare,IE,EU,51.883,-9.583,ppl,1863,120,1,1
 13129,Baltinglass,IE,EU,52.937,-6.709,ppl,1863,120,1,1
 13132,Clifden,IE,EU,53.483,-10.017,ppl,1863,120,1,1
 13132,Clifden,IE,EU,53.483,-10.017,ppl,1900,120,1,1
-15801,Coleraine,GB,EU,55.133,-6.667,ppl,1847,120,0,1
+15801,Coleraine,GB,EU,55.133,-6.667,ppl,1847,120,1,1
 15892,Donegal,IE,EU,54.917,-8.000,civil,1844,120,1,2
-15892,Donegal,IE,EU,54.917,-8.000,civil,1847,120,0,1
+15892,Donegal,IE,EU,54.917,-8.000,civil,1847,120,1,1
 16321,Limerick,IE,EU,52.665,-8.623,ppl,1844,120,1,2
 16321,Limerick,IE,EU,52.665,-8.623,ppl,1863,120,1,1
 16329,Mullingar,IE,EU,53.533,-7.350,ppl,1844,120,1,2
 16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1844,120,1,2
 16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1863,120,1,1
-16337,Cavan,IE,EU,53.991,-7.361,ppl,1847,120,0,1
+16337,Cavan,IE,EU,53.991,-7.361,ppl,1847,120,1,1
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1844,120,1,1
 16340,Longford,IE,EU,53.725,-7.798,ppl,1863,120,1,1
 16372,Kilrush,IE,EU,52.640,-9.483,ppl,1863,120,1,1
@@ -38,17 +38,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 16391,Ballymena,GB,EU,54.864,-6.276,ppl,1863,120,1,1
 16391,Ballymena,GB,EU,54.864,-6.276,ppl,1900,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1844,120,1,1
-17187,Drogheda,IE,EU,53.719,-6.348,ppl,1847,120,0,1
+17187,Drogheda,IE,EU,53.719,-6.348,ppl,1847,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1863,120,1,1
 17191,Athlone,IE,EU,53.433,-7.950,ppl,1844,120,1,2
 17191,Athlone,IE,EU,53.433,-7.950,ppl,1863,120,1,1
 17191,Athlone,IE,EU,53.433,-7.950,ppl,1900,120,1,1
 17417,Downpatrick,GB,EU,54.328,-5.715,ppl,1844,120,1,1
-17417,Downpatrick,GB,EU,54.328,-5.715,ppl,1847,120,0,1
+17417,Downpatrick,GB,EU,54.328,-5.715,ppl,1847,120,1,1
 17417,Downpatrick,GB,EU,54.328,-5.715,ppl,1863,120,1,1
 17419,Ballyshannon,IE,EU,54.500,-8.183,ppl,1900,120,1,1
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1844,120,1,2
-17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1847,120,0,1
+17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1847,120,1,1
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1854,120,1,2
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1863,120,1,1
 17422,Banbridge,GB,EU,54.350,-6.283,ppl,1844,120,1,2
@@ -57,7 +57,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17424,Strabane,GB,EU,54.824,-7.469,ppl,1844,120,1,2
 17425,Fermoy,IE,EU,52.136,-8.276,ppl,1844,120,1,1
 17426,Skibbereen,IE,EU,51.550,-9.267,ppl,1844,120,1,2
-17427,Clonmel,IE,EU,52.355,-7.704,ppl,1847,120,0,1
+17427,Clonmel,IE,EU,52.355,-7.704,ppl,1847,120,1,1
 17427,Clonmel,IE,EU,52.355,-7.704,ppl,1854,120,1,2
 17427,Clonmel,IE,EU,52.355,-7.704,ppl,1863,120,1,1
 25719,Boyle,IE,EU,53.967,-8.300,ppl,1844,120,1,2
@@ -85,10 +85,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 104734,Lisburn,GB,EU,54.523,-6.035,ppl,1863,120,1,1
 111256,Killarney,IE,EU,52.050,-9.517,ppl,1863,120,1,1
 111966,Bandon,IE,EU,51.747,-8.743,ppl,1863,120,1,1
-113709,Edenderry,IE,EU,53.345,-7.050,ppl,1847,120,0,1
+113709,Edenderry,IE,EU,53.345,-7.050,ppl,1847,120,1,1
 113709,Edenderry,IE,EU,53.345,-7.050,ppl,1863,120,1,1
 118509,Dungannon,GB,EU,54.503,-6.767,ppl,1844,120,1,1
-118509,Dungannon,GB,EU,54.503,-6.767,ppl,1847,120,0,1
+118509,Dungannon,GB,EU,54.503,-6.767,ppl,1847,120,1,1
 118509,Dungannon,GB,EU,54.503,-6.767,ppl,1854,120,1,2
 118509,Dungannon,GB,EU,54.503,-6.767,ppl,1863,120,1,1
 120990,Antrim,GB,EU,54.700,-6.200,ppl,1844,120,1,2
@@ -102,7 +102,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 132184,Listowel,IE,EU,52.446,-9.485,ppl,1863,120,1,1
 135964,Castlecomer,IE,EU,52.806,-7.211,ppl,1900,120,1,1
 137286,Rathdrum,IE,EU,52.926,-6.236,ppl,1844,120,1,1
-146111,Cookstown,GB,EU,54.643,-6.746,ppl,1847,120,0,1
+146111,Cookstown,GB,EU,54.643,-6.746,ppl,1847,120,1,1
 163548,Gort,IE,EU,53.066,-8.817,ppl,1844,120,1,2
 163548,Gort,IE,EU,53.066,-8.817,ppl,1854,120,1,2
 163548,Gort,IE,EU,53.066,-8.817,ppl,1863,120,1,1
@@ -135,7 +135,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 308725,Kilkeel,GB,EU,54.062,-6.003,ppl,1863,120,1,1
 310035,Bailieborough,IE,EU,53.917,-6.967,ppl,1844,120,1,2
 310035,Bailieborough,IE,EU,53.917,-6.967,ppl,1863,120,1,1
-323985,Castlerea,IE,EU,53.767,-8.500,ppl,1847,120,0,1
+323985,Castlerea,IE,EU,53.767,-8.500,ppl,1847,120,1,1
 323985,Castlerea,IE,EU,53.767,-8.500,ppl,1863,120,1,1
 323985,Castlerea,IE,EU,53.767,-8.500,ppl,1900,120,1,1
 355698,Shillelagh,IE,EU,52.754,-6.537,ppl,1844,120,1,1
@@ -143,18 +143,18 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 378062,Ballycastle,GB,EU,55.204,-6.243,ppl,1863,120,1,1
 378062,Ballycastle,GB,EU,55.204,-6.243,ppl,1900,120,1,1
 398167,Borrisokane,IE,EU,52.995,-8.128,ppl,1863,120,1,1
-410447,Dunshaughlin,IE,EU,53.513,-6.540,ppl,1847,120,0,1
+410447,Dunshaughlin,IE,EU,53.513,-6.540,ppl,1847,120,1,1
 410447,Dunshaughlin,IE,EU,53.513,-6.540,ppl,1863,120,1,1
 474636,Roscrea,IE,EU,52.951,-7.802,ppl,1844,120,1,1
 481945,Lisnaskea,GB,EU,54.250,-7.450,ppl,1863,120,1,1
-495852,Castlederg,GB,EU,54.700,-7.600,ppl,1847,120,0,1
+495852,Castlederg,GB,EU,54.700,-7.600,ppl,1847,120,1,1
 495852,Castlederg,GB,EU,54.700,-7.600,ppl,1900,120,1,1
 503482,Dunmanway,IE,EU,51.717,-9.117,ppl,1844,120,1,2
-503482,Dunmanway,IE,EU,51.717,-9.117,ppl,1847,120,0,1
+503482,Dunmanway,IE,EU,51.717,-9.117,ppl,1847,120,1,1
 503482,Dunmanway,IE,EU,51.717,-9.117,ppl,1854,120,1,2
 503482,Dunmanway,IE,EU,51.717,-9.117,ppl,1863,120,1,1
 513847,North Dublin,IE,EU,53.333,-6.249,pplc,1844,120,1,1
-513847,North Dublin,IE,EU,53.333,-6.249,pplc,1847,120,0,1
+513847,North Dublin,IE,EU,53.333,-6.249,pplc,1847,120,1,1
 513847,North Dublin,IE,EU,53.333,-6.249,pplc,1854,120,1,2
 513847,North Dublin,IE,EU,53.333,-6.249,pplc,1863,120,1,1
 539596,Delvin,IE,EU,53.611,-7.093,ppl,1863,120,1,1
@@ -172,7 +172,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 774799,Balrothery,IE,EU,53.588,-6.187,ppl,1863,120,1,1
 805274,Donegal,IE,EU,54.650,-8.117,ppl,1863,120,1,1
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1844,120,1,2
-833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1847,120,0,1
+833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1847,120,1,1
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1854,120,1,2
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1863,120,1,1
 833874,Swineford,IE,EU,53.950,-8.950,ppl,1844,120,1,2

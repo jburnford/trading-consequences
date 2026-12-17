@@ -1,304 +1,322 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1862,120,0,9
-56,England,GB,EU,52.160,-0.703,civila,1866,120,0,5
+56,England,GB,EU,52.160,-0.703,civila,1862,120,1,9
+56,England,GB,EU,52.160,-0.703,civila,1866,120,0,3
+56,England,GB,EU,52.160,-0.703,civila,1866,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1868,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1879,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1879,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1881,120,0,9
 56,England,GB,EU,52.160,-0.703,civila,1882,120,0,9
-56,England,GB,EU,52.160,-0.703,civila,1886,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1887,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1888,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1891,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1892,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1896,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1886,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1887,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1888,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1888,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1891,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1892,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1896,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1900,118,1,1
-56,England,GB,EU,52.160,-0.703,civila,1907,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1916,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1907,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1916,120,1,2
 69,Europe,,,48.691,9.141,continent,1865,118,0,1
 69,Europe,,,48.691,9.141,continent,1868,120,0,3
-69,Europe,,,48.691,9.141,continent,1907,120,0,2
-69,Europe,,,48.691,9.141,continent,1909,120,0,1
-69,Europe,,,48.691,9.141,continent,1911,120,0,2
-69,Europe,,,48.691,9.141,continent,1913,120,0,2
-69,Europe,,,48.691,9.141,continent,1914,120,0,1
-69,Europe,,,48.691,9.141,continent,1916,120,0,1
+69,Europe,,,48.691,9.141,continent,1907,120,1,2
+69,Europe,,,48.691,9.141,continent,1909,120,1,1
+69,Europe,,,48.691,9.141,continent,1911,120,1,2
+69,Europe,,,48.691,9.141,continent,1913,120,1,2
+69,Europe,,,48.691,9.141,continent,1914,120,1,1
+69,Europe,,,48.691,9.141,continent,1916,120,1,1
 72,Britain,GB,EU,54.758,-2.695,country,1874,120,1,1
-82,Dover,GB,EU,51.133,1.300,ppl,1913,120,0,1
+82,Dover,GB,EU,51.133,1.300,ppl,1913,120,1,1
 90,America,US,NA,39.760,-98.500,country,1880,120,0,1
-91,Edinburgh,GB,EU,55.952,-3.196,ppla,1860,120,0,1
+91,Edinburgh,GB,EU,55.952,-3.196,ppla,1860,120,1,1
 91,Edinburgh,GB,EU,55.952,-3.196,ppla,1866,120,0,1
 92,Glasgow,GB,EU,55.865,-4.258,ppl,1875,120,1,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1886,120,0,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1888,120,0,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1891,120,0,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1892,120,0,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1896,120,0,2
-99,York,GB,EU,53.958,-1.083,ppl,1882,120,0,2
-99,York,GB,EU,53.958,-1.083,ppl,1887,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1862,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1903,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1907,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1861,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1862,120,0,2
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1886,120,1,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1888,120,1,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1891,120,1,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1892,120,1,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1896,120,1,2
+99,York,GB,EU,53.958,-1.083,ppl,1882,120,0,1
+99,York,GB,EU,53.958,-1.083,ppl,1882,120,1,1
+99,York,GB,EU,53.958,-1.083,ppl,1887,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1862,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1903,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1907,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1861,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1862,120,1,2
 109,London,GB,EU,51.509,-0.126,pplc,1865,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1866,120,0,4
 109,London,GB,EU,51.509,-0.126,pplc,1868,120,0,6
 109,London,GB,EU,51.509,-0.126,pplc,1869,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1881,118,0,3
-109,London,GB,EU,51.509,-0.126,pplc,1886,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1887,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1888,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1892,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1881,118,1,3
+109,London,GB,EU,51.509,-0.126,pplc,1886,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1887,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1888,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1892,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1900,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1904,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1908,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1859,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1862,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1866,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1874,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1878,120,0,2
+109,London,GB,EU,51.509,-0.126,pplc,1908,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1859,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1862,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1866,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1874,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1878,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1890,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1900,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1903,120,0,7
-114,Stafford,GB,EU,52.805,-2.116,ppl,1891,120,0,1
-138,Leeds,GB,EU,53.796,-1.548,ppl,1856,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1900,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1903,120,1,7
+114,Stafford,GB,EU,52.805,-2.116,ppl,1891,120,1,1
+138,Leeds,GB,EU,53.796,-1.548,ppl,1856,120,1,2
 156,Northumberland,GB,EU,55.250,-2.000,civil,1899,120,0,1
-157,County Of Northumberland,GB,EU,55.250,-2.000,civil,1866,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1862,120,0,1
+157,County Of Northumberland,GB,EU,55.250,-2.000,civil,1866,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1862,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1865,120,1,5
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1886,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1887,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1888,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1891,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1892,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1896,120,0,2
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1897,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1898,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1899,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1900,120,0,2
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1916,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1918,120,0,2
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1919,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1886,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1887,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1888,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1891,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1892,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1896,120,1,2
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1897,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1898,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1899,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1900,120,1,2
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1916,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1918,120,1,2
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1919,120,1,1
 196,Essex,GB,EU,51.833,0.583,civil,1882,120,0,1
-206,Chester,GB,EU,53.191,-2.892,ppl,1866,120,0,2
-235,Bengal,IN,AS,24.000,88.000,civila,1868,120,0,1
+206,Chester,GB,EU,53.191,-2.892,ppl,1866,120,1,2
+235,Bengal,IN,AS,24.000,88.000,civila,1868,120,1,1
 265,Derbyshire,GB,EU,53.167,-1.583,civil,1865,120,1,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1868,120,0,1
-328,Chelsea,GB,EU,51.488,-0.169,ppl,1894,120,0,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1868,120,1,1
+328,Chelsea,GB,EU,51.488,-0.169,ppl,1894,120,1,1
 336,Rotterdam,NL,EU,51.923,4.479,ppl,1868,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1859,120,0,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1859,120,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1866,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1872,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1872,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1873,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1875,120,1,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1878,120,0,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1878,120,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1881,120,0,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1894,120,0,1
 380,Germany,DE,EU,51.500,10.500,country,1874,120,0,1
 391,Copenhagen,DK,EU,55.676,12.566,pplc,1856,120,0,2
-391,Copenhagen,DK,EU,55.676,12.566,pplc,1882,120,0,1
+391,Copenhagen,DK,EU,55.676,12.566,pplc,1882,120,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1900,118,1,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1866,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1873,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1886,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1887,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1888,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1890,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1891,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1892,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1894,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1899,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1906,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,0,7
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,0,6
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,3
-505,Manchester,GB,EU,53.481,-2.237,ppl,1862,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1873,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1886,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1887,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1888,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1890,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1891,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1892,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1894,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1899,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1906,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,1,7
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,1,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,1,10
+448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,1,6
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,1,3
+505,Manchester,GB,EU,53.481,-2.237,ppl,1862,120,1,1
 505,Manchester,GB,EU,53.481,-2.237,ppl,1865,120,1,1
-588,London County,GB,EU,51.509,-0.126,pplc,1903,120,0,6
+588,London County,GB,EU,51.509,-0.126,pplc,1903,120,1,6
 625,Huyton,GB,EU,53.412,-2.839,ppl,1865,120,1,1
 628,Brighton,GB,EU,50.828,-0.139,ppl,1868,120,0,1
-630,Sheffield,GB,EU,53.383,-1.466,ppl,1891,120,0,1
+630,Sheffield,GB,EU,53.383,-1.466,ppl,1891,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1856,120,0,2
 711,Islington,GB,EU,51.536,-0.103,ppl,1865,120,1,1
-711,Islington,GB,EU,51.536,-0.103,ppl,1866,120,0,7
+711,Islington,GB,EU,51.536,-0.103,ppl,1866,120,0,6
+711,Islington,GB,EU,51.536,-0.103,ppl,1866,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1868,120,0,2
-711,Islington,GB,EU,51.536,-0.103,ppl,1869,120,0,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1869,120,0,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1869,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1873,120,0,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1881,120,0,10
-711,Islington,GB,EU,51.536,-0.103,ppl,1882,120,0,11
-711,Islington,GB,EU,51.536,-0.103,ppl,1883,120,0,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1882,120,0,7
+711,Islington,GB,EU,51.536,-0.103,ppl,1882,120,1,4
+711,Islington,GB,EU,51.536,-0.103,ppl,1883,120,0,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1883,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1884,120,0,3
 711,Islington,GB,EU,51.536,-0.103,ppl,1885,120,0,2
-711,Islington,GB,EU,51.536,-0.103,ppl,1886,120,0,3
+711,Islington,GB,EU,51.536,-0.103,ppl,1886,120,0,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1886,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1887,120,0,2
-711,Islington,GB,EU,51.536,-0.103,ppl,1888,120,0,7
-711,Islington,GB,EU,51.536,-0.103,ppl,1889,120,0,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1888,120,0,5
+711,Islington,GB,EU,51.536,-0.103,ppl,1888,120,1,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1889,120,0,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1889,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1891,116,0,1
-711,Islington,GB,EU,51.536,-0.103,ppl,1891,120,0,5
+711,Islington,GB,EU,51.536,-0.103,ppl,1891,120,1,5
 711,Islington,GB,EU,51.536,-0.103,ppl,1892,120,0,2
-711,Islington,GB,EU,51.536,-0.103,ppl,1894,120,0,25
-711,Islington,GB,EU,51.536,-0.103,ppl,1894,120,1,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1894,120,0,21
+711,Islington,GB,EU,51.536,-0.103,ppl,1894,120,1,5
 711,Islington,GB,EU,51.536,-0.103,ppl,1896,120,0,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1899,120,0,1
-711,Islington,GB,EU,51.536,-0.103,ppl,1906,120,0,2
+711,Islington,GB,EU,51.536,-0.103,ppl,1906,120,0,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1906,120,1,1
 711,Islington,GB,EU,51.536,-0.103,ppl,1919,120,0,1
-711,Islington,GB,EU,51.536,-0.103,ppl,1920,120,0,1
+711,Islington,GB,EU,51.536,-0.103,ppl,1920,120,1,1
 728,Cambridge,US,NA,42.375,-71.106,ppl,1882,120,0,1
-777,East India,IN,AS,22.000,79.000,country,1868,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1868,120,1,1
 911,Norfolk,US,NA,36.847,-76.285,ppl,1882,120,0,1
-911,Norfolk,US,NA,36.847,-76.285,ppl,1908,120,0,1
+911,Norfolk,US,NA,36.847,-76.285,ppl,1908,120,1,1
 979,Lancashire,GB,EU,53.833,-2.500,civil,1865,120,1,1
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1860,120,0,1
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1862,120,0,1
-1148,Stirling,GB,EU,56.119,-3.937,ppl,1891,120,0,1
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1860,120,1,1
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1862,120,1,1
+1148,Stirling,GB,EU,56.119,-3.937,ppl,1891,120,1,1
 1263,London Police,GB,EU,51.509,-0.126,pplc,1882,120,0,2
 1263,London Police,GB,EU,51.509,-0.126,pplc,1883,120,0,2
 1263,London Police,GB,EU,51.509,-0.126,pplc,1884,120,0,1
 1402,Antwerp,BE,EU,51.266,4.371,civil,1868,120,0,1
 1408,Denmark,DK,EU,56.000,10.000,country,1894,120,0,3
 1567,Albany,AU,OC,-35.003,117.866,ppl,1865,120,1,1
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1861,120,0,1
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1861,120,1,1
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1866,120,0,3
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1867,120,0,1
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1882,120,0,1
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1894,120,0,3
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1894,120,0,2
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1894,120,1,1
 1961,Suffolk,GB,EU,52.167,1.000,civil,1882,120,0,1
-2505,Essex,US,NA,39.309,-76.475,ppl,1894,120,0,1
+2505,Essex,US,NA,39.309,-76.475,ppl,1894,120,1,1
 2505,Essex,US,NA,39.309,-76.475,ppl,1899,120,0,1
-2581,Bradford,GB,EU,53.794,-1.752,ppl,1856,120,0,2
+2581,Bradford,GB,EU,53.794,-1.752,ppl,1856,120,1,2
 2590,Argentina,AR,SA,-34.000,-64.000,country,1897,120,1,1
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1868,120,0,4
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1868,120,0,3
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1868,120,1,1
 3179,Smithfield,US,NA,41.922,-71.550,ppl,1856,120,0,2
-3179,Smithfield,US,NA,41.922,-71.550,ppl,1860,120,0,1
+3179,Smithfield,US,NA,41.922,-71.550,ppl,1860,120,1,1
 3179,Smithfield,US,NA,41.922,-71.550,ppl,1866,120,0,1
-3179,Smithfield,US,NA,41.922,-71.550,ppl,1888,120,0,4
-3179,Smithfield,US,NA,41.922,-71.550,ppl,1894,120,0,2
+3179,Smithfield,US,NA,41.922,-71.550,ppl,1888,120,0,3
+3179,Smithfield,US,NA,41.922,-71.550,ppl,1888,120,1,1
+3179,Smithfield,US,NA,41.922,-71.550,ppl,1894,120,0,1
+3179,Smithfield,US,NA,41.922,-71.550,ppl,1894,120,1,1
 3181,Staffordshire,GB,EU,52.833,-2.000,civil,1899,120,0,1
 3239,Schleswig,DE,EU,54.522,9.559,ppl,1874,120,0,1
-3380,Cumberland,US,NA,41.967,-71.433,ppl,1860,120,0,1
-4026,Blackburn,GB,EU,53.750,-2.483,ppl,1866,120,0,1
-4525,Clerkenwell,GB,EU,51.524,-0.110,ppl,1861,120,0,2
+3380,Cumberland,US,NA,41.967,-71.433,ppl,1860,120,1,1
+4026,Blackburn,GB,EU,53.750,-2.483,ppl,1866,120,1,1
+4525,Clerkenwell,GB,EU,51.524,-0.110,ppl,1861,120,0,1
+4525,Clerkenwell,GB,EU,51.524,-0.110,ppl,1861,120,1,1
 4528,Camden Town,GB,EU,51.541,-0.143,ppl,1855,120,0,2
-4602,Birkenhead,GB,EU,53.393,-3.015,ppl,1866,120,0,2
-4602,Birkenhead,GB,EU,53.393,-3.015,ppl,1894,120,0,1
-6690,Jerusalem,IL,AS,31.769,35.216,ppla,1908,120,0,1
+4602,Birkenhead,GB,EU,53.393,-3.015,ppl,1866,120,1,2
+4602,Birkenhead,GB,EU,53.393,-3.015,ppl,1894,120,1,1
+6690,Jerusalem,IL,AS,31.769,35.216,ppla,1908,120,1,1
 6905,Kent,GB,EU,51.167,0.667,civil,1882,120,0,1
 6955,Salisbury,US,NA,40.746,-73.560,ppl,1860,120,0,1
 7045,Salford,GB,EU,53.488,-2.290,ppl,1865,120,1,3
 7151,Buckinghamshire,GB,EU,51.750,-0.750,civil,1866,120,0,1
-7185,Hawick,GB,EU,55.423,-2.787,ppl,1903,120,0,6
-9885,Carlisle,AG,NA,17.017,-61.833,ppl,1856,120,0,2
+7185,Hawick,GB,EU,55.423,-2.787,ppl,1903,120,1,6
+9885,Carlisle,AG,NA,17.017,-61.833,ppl,1856,120,1,2
 9885,Carlisle,AG,NA,17.017,-61.833,ppl,1865,120,1,3
 9992,County Of London,GB,EU,51.509,-0.126,pplc,1894,120,0,5
 11325,Hampshire,GB,EU,51.000,-1.250,civil,1899,120,0,1
 11409,Counties Of England,GB,EU,52.160,-0.703,civila,1866,120,0,1
-11516,Gothenburg,SE,EU,57.707,11.967,ppla,1868,120,0,1
-11592,N.B,CA,NA,46.500,-65.999,civila,1903,120,0,6
-11636,East London,GB,EU,51.509,-0.126,pplc,1908,120,0,1
-11659,Pembroke,BM,NA,32.299,-64.793,civila,1896,120,0,1
+11516,Gothenburg,SE,EU,57.707,11.967,ppla,1868,120,1,1
+11592,N.B,CA,NA,46.500,-65.999,civila,1903,120,1,6
+11636,East London,GB,EU,51.509,-0.126,pplc,1908,120,1,1
+11659,Pembroke,BM,NA,32.299,-64.793,civila,1896,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1899,120,0,1
-12243,Rochdale,GB,EU,53.583,-2.167,civil,1887,120,0,1
-12789,County Of Kent,GB,EU,51.167,0.667,civil,1894,120,0,2
+12243,Rochdale,GB,EU,53.583,-2.167,civil,1887,120,1,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1894,120,0,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1894,120,1,1
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1856,120,0,2
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1866,120,0,1
-13126,Newport,GB,EU,50.701,-1.291,ppl,1888,120,0,1
-13581,London City,GB,EU,51.509,-0.126,pplc,1909,120,0,1
-13639,Surrey,CA,NA,49.106,-122.825,ppl,1881,120,0,1
+13126,Newport,GB,EU,50.701,-1.291,ppl,1888,120,1,1
+13581,London City,GB,EU,51.509,-0.126,pplc,1909,120,1,1
+13639,Surrey,CA,NA,49.106,-122.825,ppl,1881,120,1,1
 13639,Surrey,CA,NA,49.106,-122.825,ppl,1882,120,0,1
-13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1887,120,0,1
-14004,Maidstone,GB,EU,51.267,0.517,ppl,1887,120,0,1
-14012,Lambeth,GB,EU,51.417,-0.133,civil,1888,120,0,1
-14012,Lambeth,GB,EU,51.417,-0.133,civil,1894,120,0,1
-14611,County Of Lancaster,GB,EU,53.833,-2.500,civil,1866,120,0,2
+13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1887,120,1,1
+14004,Maidstone,GB,EU,51.267,0.517,ppl,1887,120,1,1
+14012,Lambeth,GB,EU,51.417,-0.133,civil,1888,120,1,1
+14012,Lambeth,GB,EU,51.417,-0.133,civil,1894,120,1,1
+14611,County Of Lancaster,GB,EU,53.833,-2.500,civil,1866,120,1,2
 14624,Paddington,AU,OC,-33.885,151.230,ppl,1855,120,0,2
 16780,Shrewsbury,GB,EU,52.710,-2.752,ppl,1865,120,1,1
 16885,Holstein,CH,EU,47.425,7.771,ppl,1874,120,0,1
-17196,Wolverhampton,GB,EU,52.585,-2.123,ppl,1866,120,0,2
+17196,Wolverhampton,GB,EU,52.585,-2.123,ppl,1866,120,1,2
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1882,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1862,120,0,6
-17677,Wales,GB,EU,52.500,-3.500,civila,1886,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1887,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1892,120,0,1
-17713,Southwark,GB,EU,51.467,-0.061,civil,1894,120,0,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1862,120,1,6
+17677,Wales,GB,EU,52.500,-3.500,civila,1886,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1887,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1892,120,1,1
+17713,Southwark,GB,EU,51.467,-0.061,civil,1894,120,1,1
 17941,Arundel,GB,EU,50.854,-0.554,ppl,1860,120,0,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1868,120,0,3
 18119,Kingdom Of Denmark,DK,EU,56.000,10.000,country,1894,120,0,1
-18917,Warwick,BM,NA,32.266,-64.807,civila,1866,120,0,1
+18917,Warwick,BM,NA,32.266,-64.807,civila,1866,120,1,1
 19562,Chichester,GB,EU,50.837,-0.780,ppl,1860,120,0,1
-19575,Bolton,GB,EU,53.583,-2.433,ppl,1866,120,0,1
+19575,Bolton,GB,EU,53.583,-2.433,ppl,1866,120,1,1
 21043,Suffolk,US,NA,36.728,-76.584,ppl,1899,120,0,1
-21524,Borough Of Liverpool,GB,EU,53.411,-2.978,ppl,1866,120,0,3
-22490,York County,GB,EU,54.000,-1.500,civil,1908,120,0,1
+21524,Borough Of Liverpool,GB,EU,53.411,-2.978,ppl,1866,120,1,3
+22490,York County,GB,EU,54.000,-1.500,civil,1908,120,1,1
 22661,Cities Of London,GB,EU,51.509,-0.126,pplc,1894,120,0,1
-22717,Walsall,GB,EU,52.585,-1.984,ppl,1866,120,0,2
+22717,Walsall,GB,EU,52.585,-1.984,ppl,1866,120,1,2
 22909,Parish Of Manchester,GB,EU,53.481,-2.237,ppl,1865,120,1,1
 22921,Lancaster,GB,EU,54.046,-2.800,ppl,1865,120,1,4
-22975,Royton,GB,EU,53.565,-2.123,ppl,1887,120,0,1
+22975,Royton,GB,EU,53.565,-2.123,ppl,1887,120,1,1
 23070,Eccles,GB,EU,53.483,-2.333,ppl,1865,120,1,2
-23208,Snow Hill,US,NA,38.177,-75.393,ppl,1877,120,0,2
-23273,Stalybridge,GB,EU,53.484,-2.059,ppl,1887,120,0,1
+23208,Snow Hill,US,NA,38.177,-75.393,ppl,1877,120,1,2
+23273,Stalybridge,GB,EU,53.484,-2.059,ppl,1887,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1865,120,1,2
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1866,120,0,1
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1887,120,0,1
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1866,120,1,1
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1887,120,1,1
 23891,Cromford,GB,EU,53.108,-1.560,ppl,1865,120,1,1
 23974,Kendal,GB,EU,54.327,-2.748,ppl,1865,120,1,1
-24200,Skipton,GB,EU,53.961,-2.017,ppl,1887,120,0,1
-27518,Stratford,US,NA,41.185,-73.133,ppl,1891,120,0,1
-30893,Malton,GB,EU,54.135,-0.797,ppl,1856,120,0,2
+24200,Skipton,GB,EU,53.961,-2.017,ppl,1887,120,1,1
+27518,Stratford,US,NA,41.185,-73.133,ppl,1891,120,1,1
+30893,Malton,GB,EU,54.135,-0.797,ppl,1856,120,1,2
 31331,North London,GB,EU,51.509,-0.126,pplc,1865,120,1,1
-33175,Maryport,GB,EU,54.714,-3.495,ppl,1856,120,0,2
+33175,Maryport,GB,EU,54.714,-3.495,ppl,1856,120,1,2
 34351,City Police,GB,EU,51.513,-0.092,ppl,1867,120,0,4
-34351,City Police,GB,EU,51.513,-0.092,ppl,1901,120,0,2
+34351,City Police,GB,EU,51.513,-0.092,ppl,1901,120,1,2
 34887,County Of Essex,GB,EU,51.833,0.583,civil,1894,120,0,1
 35199,Medway,GB,EU,51.417,0.500,civil,1868,120,0,1
-39765,Isle Of Sheppey,GB,EU,51.400,0.833,rgn,1894,120,0,1
+39765,Isle Of Sheppey,GB,EU,51.400,0.833,rgn,1894,120,1,1
 40242,County Of Southampton,GB,EU,50.904,-1.404,ppl,1894,120,0,1
 42537,South Staffordshire,GB,EU,52.833,-2.000,civil,1865,120,1,1
 43439,Fareham,GB,EU,50.852,-1.179,ppl,1860,120,0,1
 43579,Dagenham,GB,EU,51.550,0.167,ppl,1868,120,0,1
-43728,Smithfield,US,NA,36.982,-76.631,ppl,1866,120,0,1
-46158,Borough Of Wolverhampton,GB,EU,52.585,-2.123,ppl,1866,120,0,1
-49317,County Of Durham,GB,EU,54.777,-1.576,civil,1866,120,0,1
+43728,Smithfield,US,NA,36.982,-76.631,ppl,1866,120,1,1
+46158,Borough Of Wolverhampton,GB,EU,52.585,-2.123,ppl,1866,120,1,1
+49317,County Of Durham,GB,EU,54.777,-1.576,civil,1866,120,1,1
 49412,Crewe,GB,EU,53.098,-2.442,ppl,1865,120,1,1
-49992,Ballinasloe,IE,EU,53.328,-8.219,ppl,1903,120,0,7
-134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1866,120,0,1
+49992,Ballinasloe,IE,EU,53.328,-8.219,ppl,1903,120,1,7
+134578,County Of Stafford,GB,EU,52.833,-2.000,civil,1866,120,1,1
 137854,County Of Hertford,GB,EU,51.796,-0.079,ppl,1894,120,0,2
 138657,Motley,US,NA,37.070,-79.341,ppl,1860,120,0,1
-142290,City Of Chester,GB,EU,53.191,-2.892,ppl,1866,120,0,1
-146215,Sheppey,GB,EU,51.400,0.833,rgn,1894,120,0,1
-149818,County Of Surrey,CA,NA,49.106,-122.825,ppl,1894,120,0,2
-151481,Woodside,US,NA,40.222,-74.875,ppl,1866,120,0,1
-160037,Tipton,GB,EU,52.530,-2.068,ppl,1866,120,0,1
+142290,City Of Chester,GB,EU,53.191,-2.892,ppl,1866,120,1,1
+146215,Sheppey,GB,EU,51.400,0.833,rgn,1894,120,1,1
+149818,County Of Surrey,CA,NA,49.106,-122.825,ppl,1894,120,0,1
+149818,County Of Surrey,CA,NA,49.106,-122.825,ppl,1894,120,1,1
+151481,Woodside,US,NA,40.222,-74.875,ppl,1866,120,1,1
+160037,Tipton,GB,EU,52.530,-2.068,ppl,1866,120,1,1
 160903,Aldgate,AU,OC,-35.017,138.733,ppl,1894,120,1,1
 181279,Billinge,GB,EU,53.498,-2.708,ppl,1865,120,1,1
 191283,Counties Of Norfolk,US,NA,36.847,-76.285,ppl,1899,120,0,1
-222182,South Gate,US,NA,33.955,-118.212,ppl,1882,120,0,1
-248621,Borough Of Birmingham,GB,EU,52.481,-1.900,ppl,1866,120,0,1
-250140,Borough Of Gateshead,GB,EU,54.962,-1.602,ppl,1866,120,0,1
+222182,South Gate,US,NA,33.955,-118.212,ppl,1882,120,1,1
+248621,Borough Of Birmingham,GB,EU,52.481,-1.900,ppl,1866,120,1,1
+250140,Borough Of Gateshead,GB,EU,54.962,-1.602,ppl,1866,120,1,1
 258501,Smithfield,US,NA,39.803,-79.808,ppl,1848,120,0,1
-288840,Dublin,US,NA,32.540,-82.904,ppl,1903,120,0,6
+288840,Dublin,US,NA,32.540,-82.904,ppl,1903,120,1,6
 319858,Borough Of Richmond,CA,NA,49.170,-123.137,ppl,1894,120,0,1
-383361,Parish Of Kensington,AU,OC,-33.917,151.217,ppl,1894,120,0,1
+383361,Parish Of Kensington,AU,OC,-33.917,151.217,ppl,1894,120,1,1
 387486,Postal District,IT,EU,46.611,11.193,ppl,1868,120,0,1
-407955,Parish Of Greenwich,GB,EU,51.450,0.050,civil,1855,120,0,2
-480832,Queenborough,GB,EU,51.416,0.748,ppl,1894,120,0,1
-616937,Islington Parish,GB,EU,51.536,-0.103,ppl,1906,120,0,1
-823502,County Of Chester,GB,EU,53.191,-2.892,ppl,1866,120,0,1
-834898,City,GB,EU,51.513,-0.092,ppl,1906,120,0,2
-841886,Parish Of Ash,US,NA,42.765,-71.468,ppl,1894,120,0,1
+407955,Parish Of Greenwich,GB,EU,51.450,0.050,civil,1855,120,1,2
+480832,Queenborough,GB,EU,51.416,0.748,ppl,1894,120,1,1
+616937,Islington Parish,GB,EU,51.536,-0.103,ppl,1906,120,1,1
+823502,County Of Chester,GB,EU,53.191,-2.892,ppl,1866,120,1,1
+834898,City,GB,EU,51.513,-0.092,ppl,1906,120,1,2
+841886,Parish Of Ash,US,NA,42.765,-71.468,ppl,1894,120,1,1
 854465,Parish Of Runcorn,GB,EU,53.342,-2.731,ppl,1865,120,1,1
-860488,Leysdown,GB,EU,51.397,0.922,ppl,1894,120,0,1
+860488,Leysdown,GB,EU,51.397,0.922,ppl,1894,120,1,1
 873270,Tyldesley,GB,EU,53.514,-2.468,ppl,1865,120,1,1
 903062,Parish Of Prescot,GB,EU,53.429,-2.800,ppl,1865,120,1,1
-903980,Wales Police,GB,EU,52.500,-3.500,civila,1862,120,0,1
-933490,Borough Of Newcastle-Upon-Tyne,GB,EU,54.973,-1.614,ppl,1866,120,0,1
-1761982,Parishes Of Blean,GB,EU,51.307,1.043,ppl,1894,120,0,1
+903980,Wales Police,GB,EU,52.500,-3.500,civila,1862,120,1,1
+933490,Borough Of Newcastle-Upon-Tyne,GB,EU,54.973,-1.614,ppl,1866,120,1,1
+1761982,Parishes Of Blean,GB,EU,51.307,1.043,ppl,1894,120,1,1
 1762036,Borough Of Cro,US,NA,36.098,-119.560,ppl,1894,120,0,1

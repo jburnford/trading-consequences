@@ -35,7 +35,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 318,Greece,GR,EU,39.000,22.000,country,1908,120,1,1
 324,Sumatra,ID,AS,0.000,102.000,rgn,1908,120,1,1
 327,Madagascar,MG,AF,-20.000,47.000,country,1913,120,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1899,120,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1899,120,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1901,120,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1904,120,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1905,120,1,1
@@ -59,13 +59,13 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 373,Australia,AU,OC,-25.000,135.000,country,1911,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1913,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1914,120,1,1
-378,Siam,TH,AS,15.500,101.000,country,1899,120,0,1
-378,Siam,TH,AS,15.500,101.000,country,1900,120,0,1
+378,Siam,TH,AS,15.500,101.000,country,1899,120,1,1
+378,Siam,TH,AS,15.500,101.000,country,1900,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1903,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1904,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1906,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1908,120,1,1
-378,Siam,TH,AS,15.500,101.000,country,1909,120,0,1
+378,Siam,TH,AS,15.500,101.000,country,1909,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1910,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1911,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1913,120,1,1
@@ -114,7 +114,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 963,Queensland,AU,OC,-20.000,145.000,civila,1904,120,1,1
 963,Queensland,AU,OC,-20.000,145.000,civila,1906,120,1,1
 963,Queensland,AU,OC,-20.000,145.000,civila,1908,120,1,1
-982,Belgium,BE,EU,50.750,4.500,country,1899,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1899,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1904,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1906,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1908,120,1,1
@@ -183,7 +183,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3229,Servia,RS,EU,44.819,20.460,country,1908,120,1,1
 3309,Formosa,TW,AS,24.000,121.000,country,1910,120,1,1
 3309,Formosa,TW,AS,24.000,121.000,country,1913,120,1,1
-3317,Bavaria,DE,EU,49.000,11.500,civila,1899,120,0,1
+3317,Bavaria,DE,EU,49.000,11.500,civila,1899,120,1,1
 3317,Bavaria,DE,EU,49.000,11.500,civila,1908,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1904,120,1,1
 3388,Colombia,CO,SA,4.000,-73.250,country,1905,120,1,1
@@ -209,7 +209,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 8147,Saxony,DE,EU,51.000,13.250,civila,1906,120,1,1
 8147,Saxony,DE,EU,51.000,13.250,civila,1908,120,1,1
 10127,Victoria,CA,NA,48.433,-123.369,ppla,1904,120,1,1
-12109,Shropshire,GB,EU,52.667,-2.750,civil,1900,120,0,2
+12109,Shropshire,GB,EU,52.667,-2.750,civil,1900,120,1,2
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1903,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1905,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1906,120,1,1

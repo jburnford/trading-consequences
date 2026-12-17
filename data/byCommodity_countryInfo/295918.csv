@@ -1,11 +1,10 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1911,120,0,1
-82,Dover,GB,EU,51.133,1.300,ppl,1842,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1911,120,1,1
+82,Dover,GB,EU,51.133,1.300,ppl,1842,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1868,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1869,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1870,120,1,1
-82,Dover,GB,EU,51.133,1.300,ppl,1872,120,0,1
-82,Dover,GB,EU,51.133,1.300,ppl,1872,120,1,1
+82,Dover,GB,EU,51.133,1.300,ppl,1872,120,1,2
 82,Dover,GB,EU,51.133,1.300,ppl,1874,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1881,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1883,120,1,1
@@ -13,11 +12,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 82,Dover,GB,EU,51.133,1.300,ppl,1886,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1894,120,1,1
 82,Dover,GB,EU,51.133,1.300,ppl,1895,120,1,2
-82,Dover,GB,EU,51.133,1.300,ppl,1911,120,0,1
+82,Dover,GB,EU,51.133,1.300,ppl,1911,120,1,1
 99,York,GB,EU,53.958,-1.083,ppl,1881,120,1,1
 99,York,GB,EU,53.958,-1.083,ppl,1895,120,1,1
 138,Leeds,GB,EU,53.796,-1.548,ppl,1868,120,1,1
-138,Leeds,GB,EU,53.796,-1.548,ppl,1877,120,0,1
+138,Leeds,GB,EU,53.796,-1.548,ppl,1877,120,1,1
 138,Leeds,GB,EU,53.796,-1.548,ppl,1883,120,1,1
 138,Leeds,GB,EU,53.796,-1.548,ppl,1895,120,1,1
 156,Northumberland,GB,EU,55.250,-2.000,civil,1895,120,1,1
@@ -41,7 +40,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 202,Hereford,GB,EU,52.057,-2.715,ppl,1895,120,1,3
 202,Hereford,GB,EU,52.057,-2.715,ppl,1898,120,1,1
 202,Hereford,GB,EU,52.057,-2.715,ppl,1899,120,1,1
-202,Hereford,GB,EU,52.057,-2.715,ppl,1911,120,0,2
+202,Hereford,GB,EU,52.057,-2.715,ppl,1911,120,1,2
 206,Chester,GB,EU,53.191,-2.892,ppl,1881,120,1,3
 206,Chester,GB,EU,53.191,-2.892,ppl,1883,120,1,1
 206,Chester,GB,EU,53.191,-2.892,ppl,1885,120,1,1
@@ -49,9 +48,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 474,Hastings,GB,EU,50.855,0.573,ppl,1868,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1870,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1874,120,1,1
-474,Hastings,GB,EU,50.855,0.573,ppl,1875,120,0,1
+474,Hastings,GB,EU,50.855,0.573,ppl,1875,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1876,120,1,1
-474,Hastings,GB,EU,50.855,0.573,ppl,1877,120,0,1
+474,Hastings,GB,EU,50.855,0.573,ppl,1877,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1879,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1885,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1886,120,1,1
@@ -170,7 +169,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7112,Leicester,GB,EU,52.639,-1.132,ppl,1869,120,1,1
 7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1872,120,1,1
 7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1873,120,1,1
-7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1877,120,0,1
+7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1877,120,1,1
 7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1895,120,1,1
 9313,Blandford,GB,EU,50.861,-2.162,ppl,1881,120,1,1
 9313,Blandford,GB,EU,50.861,-2.162,ppl,1895,120,1,1
@@ -182,7 +181,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1869,120,1,1
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1870,120,1,1
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1873,120,1,1
-9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1875,120,0,1
+9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1875,120,1,1
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1876,120,1,1
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1879,120,1,1
 9892,Huddersfield,GB,EU,53.649,-1.784,ppl,1883,120,1,1
@@ -221,7 +220,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1895,120,1,3
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1898,120,1,1
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1899,120,1,1
-12507,Hertford,GB,EU,51.796,-0.079,ppl,1911,120,0,2
+12507,Hertford,GB,EU,51.796,-0.079,ppl,1911,120,1,2
 12551,Bournemouth,GB,EU,50.720,-1.880,ppl,1895,120,1,1
 12644,Helston,GB,EU,50.103,-5.270,ppl,1868,120,1,1
 12644,Helston,GB,EU,50.103,-5.270,ppl,1870,120,1,1
@@ -258,7 +257,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1868,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1871,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1873,120,1,1
-14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1875,120,0,1
+14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1875,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1876,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1879,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1881,120,1,3
@@ -271,8 +270,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 14374,Stamford,GB,EU,52.650,-0.483,ppl,1899,120,1,1
 14953,Salisbury,ZW,AF,-17.828,31.053,pplc,1873,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1869,120,1,1
-15654,Gloucester,GB,EU,51.866,-2.243,ppl,1872,120,0,1
-15654,Gloucester,GB,EU,51.866,-2.243,ppl,1872,120,1,2
+15654,Gloucester,GB,EU,51.866,-2.243,ppl,1872,120,1,3
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1873,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1885,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1895,120,1,1
@@ -285,20 +283,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 15812,Heywood,GB,EU,53.592,-2.219,ppl,1895,120,1,2
 16065,Folkestone,GB,EU,51.083,1.183,ppl,1870,120,1,1
 16065,Folkestone,GB,EU,51.083,1.183,ppl,1871,120,1,1
-16065,Folkestone,GB,EU,51.083,1.183,ppl,1872,120,0,1
-16065,Folkestone,GB,EU,51.083,1.183,ppl,1872,120,1,2
+16065,Folkestone,GB,EU,51.083,1.183,ppl,1872,120,1,3
 16065,Folkestone,GB,EU,51.083,1.183,ppl,1881,120,1,1
 16065,Folkestone,GB,EU,51.083,1.183,ppl,1885,120,1,1
 16113,Durham,GB,EU,54.777,-1.576,ppl,1868,120,1,1
 16113,Durham,GB,EU,54.777,-1.576,ppl,1870,120,1,1
 16113,Durham,GB,EU,54.777,-1.576,ppl,1871,120,1,1
-16113,Durham,GB,EU,54.777,-1.576,ppl,1872,120,0,1
-16113,Durham,GB,EU,54.777,-1.576,ppl,1872,120,1,1
+16113,Durham,GB,EU,54.777,-1.576,ppl,1872,120,1,2
 16113,Durham,GB,EU,54.777,-1.576,ppl,1879,120,1,1
 16113,Durham,GB,EU,54.777,-1.576,ppl,1883,120,1,1
-16113,Durham,GB,EU,54.777,-1.576,ppl,1895,120,0,1
-16113,Durham,GB,EU,54.777,-1.576,ppl,1895,120,1,1
-16113,Durham,GB,EU,54.777,-1.576,ppl,1911,120,0,1
+16113,Durham,GB,EU,54.777,-1.576,ppl,1895,120,1,2
+16113,Durham,GB,EU,54.777,-1.576,ppl,1911,120,1,1
 16306,Aldeburgh,GB,EU,52.153,1.601,ppl,1895,120,1,1
 17431,Cheltenham,AU,OC,-34.867,138.517,ppl,1881,120,1,1
 17431,Cheltenham,AU,OC,-34.867,138.517,ppl,1883,120,1,1
@@ -311,7 +306,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1883,120,1,1
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1885,120,1,1
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1886,120,1,1
-17445,Denbigh,GB,EU,53.183,-3.417,ppl,1911,120,0,1
+17445,Denbigh,GB,EU,53.183,-3.417,ppl,1911,120,1,1
 17447,Oswestry,GB,EU,52.862,-3.055,ppl,1879,120,1,1
 17447,Oswestry,GB,EU,52.862,-3.055,ppl,1883,120,1,1
 17448,Carnarvon,GB,EU,53.140,-4.261,civil,1881,120,1,1
@@ -336,7 +331,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1870,120,1,1
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1871,120,1,1
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1873,120,1,1
-17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1875,120,0,1
+17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1875,120,1,1
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1879,120,1,1
 17956,Hartlepool,GB,EU,54.686,-1.213,ppl,1895,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1853,120,1,2
@@ -346,20 +341,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17957,Harwich,GB,EU,51.942,1.284,ppl,1873,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1874,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1876,120,1,1
-17957,Harwich,GB,EU,51.942,1.284,ppl,1877,120,0,1
+17957,Harwich,GB,EU,51.942,1.284,ppl,1877,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1879,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1881,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1885,120,1,1
 17957,Harwich,GB,EU,51.942,1.284,ppl,1895,120,1,1
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1853,120,1,2
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1870,120,1,1
-17962,Droitwich,GB,EU,52.267,-2.150,ppl,1872,120,0,1
-17962,Droitwich,GB,EU,52.267,-2.150,ppl,1872,120,1,1
+17962,Droitwich,GB,EU,52.267,-2.150,ppl,1872,120,1,2
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1874,120,1,1
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1883,120,1,1
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1885,120,1,1
 17962,Droitwich,GB,EU,52.267,-2.150,ppl,1886,120,1,1
-17962,Droitwich,GB,EU,52.267,-2.150,ppl,1895,120,0,1
+17962,Droitwich,GB,EU,52.267,-2.150,ppl,1895,120,1,1
 18300,Leominster,US,NA,42.525,-71.760,ppl,1868,120,1,1
 18300,Leominster,US,NA,42.525,-71.760,ppl,1869,120,1,1
 18300,Leominster,US,NA,42.525,-71.760,ppl,1895,120,1,1
@@ -378,17 +372,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 20048,King'S Lynn,GB,EU,52.752,0.395,ppl,1879,120,1,1
 20048,King'S Lynn,GB,EU,52.752,0.395,ppl,1899,120,1,1
 20335,Hythe,GB,EU,50.860,-1.402,ppl,1873,120,1,1
-20335,Hythe,GB,EU,50.860,-1.402,ppl,1875,120,0,1
+20335,Hythe,GB,EU,50.860,-1.402,ppl,1875,120,1,1
 20335,Hythe,GB,EU,50.860,-1.402,ppl,1876,120,1,1
-20335,Hythe,GB,EU,50.860,-1.402,ppl,1877,120,0,1
+20335,Hythe,GB,EU,50.860,-1.402,ppl,1877,120,1,1
 20335,Hythe,GB,EU,50.860,-1.402,ppl,1879,120,1,1
 20335,Hythe,GB,EU,50.860,-1.402,ppl,1895,120,1,1
 21068,Liskeard,GB,EU,50.455,-4.465,ppl,1868,120,1,1
 21497,Gateshead,GB,EU,54.962,-1.602,ppl,1868,120,1,1
 21497,Gateshead,GB,EU,54.962,-1.602,ppl,1870,120,1,1
 21497,Gateshead,GB,EU,54.962,-1.602,ppl,1871,120,1,1
-21497,Gateshead,GB,EU,54.962,-1.602,ppl,1872,120,0,1
-21497,Gateshead,GB,EU,54.962,-1.602,ppl,1872,120,1,2
+21497,Gateshead,GB,EU,54.962,-1.602,ppl,1872,120,1,3
 21505,Accrington,GB,EU,53.754,-2.359,ppl,1881,120,1,1
 21505,Accrington,GB,EU,53.754,-2.359,ppl,1895,120,1,2
 22125,Downton,GB,EU,51.000,-1.733,ppl,1853,120,1,2
@@ -399,8 +392,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 23070,Eccles,GB,EU,53.483,-2.333,ppl,1894,120,1,1
 23287,Glossop,GB,EU,53.443,-1.949,ppl,1868,120,1,1
 23287,Glossop,GB,EU,53.443,-1.949,ppl,1869,120,1,1
-23287,Glossop,GB,EU,53.443,-1.949,ppl,1872,120,0,1
-23287,Glossop,GB,EU,53.443,-1.949,ppl,1872,120,1,1
+23287,Glossop,GB,EU,53.443,-1.949,ppl,1872,120,1,2
 23287,Glossop,GB,EU,53.443,-1.949,ppl,1873,120,1,1
 23287,Glossop,GB,EU,53.443,-1.949,ppl,1881,120,1,1
 23293,Haslingden,GB,EU,53.703,-2.324,ppl,1895,120,1,1
@@ -441,13 +433,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 25142,Dunstable,GB,EU,51.886,-0.521,ppl,1868,120,1,1
 25142,Dunstable,GB,EU,51.886,-0.521,ppl,1870,120,1,1
 25142,Dunstable,GB,EU,51.886,-0.521,ppl,1871,120,1,1
-25142,Dunstable,GB,EU,51.886,-0.521,ppl,1895,120,0,1
+25142,Dunstable,GB,EU,51.886,-0.521,ppl,1895,120,1,1
 25255,Lyme,US,NA,43.810,-72.156,ppl,1873,120,1,1
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1868,120,1,1
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1870,120,1,1
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1871,120,1,1
-25314,Grantham,GB,EU,52.911,-0.642,ppl,1872,120,0,1
-25314,Grantham,GB,EU,52.911,-0.642,ppl,1872,120,1,1
+25314,Grantham,GB,EU,52.911,-0.642,ppl,1872,120,1,2
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1874,120,1,1
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1881,120,1,1
 25314,Grantham,GB,EU,52.911,-0.642,ppl,1885,120,1,1
@@ -457,8 +448,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1868,120,1,1
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1870,120,1,1
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1871,120,1,1
-25320,Glastonbury,US,NA,41.712,-72.608,ppl,1872,120,0,1
-25320,Glastonbury,US,NA,41.712,-72.608,ppl,1872,120,1,2
+25320,Glastonbury,US,NA,41.712,-72.608,ppl,1872,120,1,3
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1873,120,1,1
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1881,120,1,1
 25320,Glastonbury,US,NA,41.712,-72.608,ppl,1883,120,1,1
@@ -468,8 +458,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 25922,Bridport,GB,EU,50.734,-2.758,ppl,1883,120,1,1
 25924,Godalming,GB,EU,51.185,-0.617,ppl,1869,120,1,1
 25924,Godalming,GB,EU,51.185,-0.617,ppl,1871,120,1,1
-25924,Godalming,GB,EU,51.185,-0.617,ppl,1872,120,0,1
-25924,Godalming,GB,EU,51.185,-0.617,ppl,1872,120,1,1
+25924,Godalming,GB,EU,51.185,-0.617,ppl,1872,120,1,2
 25924,Godalming,GB,EU,51.185,-0.617,ppl,1895,120,1,2
 25924,Godalming,GB,EU,51.185,-0.617,ppl,1898,120,1,1
 25993,Leamington,GB,EU,52.300,-1.533,ppl,1895,120,1,1
@@ -488,8 +477,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 27806,Andover,GB,EU,51.208,-1.482,ppl,1895,120,1,2
 28119,Dorchester,GB,EU,50.717,-2.433,ppl,1853,120,1,2
 28119,Dorchester,GB,EU,50.717,-2.433,ppl,1870,120,1,1
-28119,Dorchester,GB,EU,50.717,-2.433,ppl,1872,120,0,1
-28119,Dorchester,GB,EU,50.717,-2.433,ppl,1872,120,1,1
+28119,Dorchester,GB,EU,50.717,-2.433,ppl,1872,120,1,2
 28119,Dorchester,GB,EU,50.717,-2.433,ppl,1885,120,1,1
 28119,Dorchester,GB,EU,50.717,-2.433,ppl,1894,120,1,1
 28725,Chorley,GB,EU,53.650,-2.617,ppl,1883,120,1,1
@@ -505,8 +493,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 32477,Darlington,GB,EU,54.524,-1.550,ppl,1872,120,1,1
 32477,Darlington,GB,EU,54.524,-1.550,ppl,1885,120,1,1
 32477,Darlington,GB,EU,54.524,-1.550,ppl,1886,120,1,1
-32477,Darlington,GB,EU,54.524,-1.550,ppl,1895,120,0,1
-32477,Darlington,GB,EU,54.524,-1.550,ppl,1895,120,1,1
+32477,Darlington,GB,EU,54.524,-1.550,ppl,1895,120,1,2
 33074,Truro,GB,EU,50.265,-5.054,ppl,1899,120,1,1
 34570,County Of Dorset,GB,EU,50.750,-2.333,civil,1853,120,1,2
 41061,Maldon,GB,EU,51.731,0.675,ppl,1873,120,1,1
@@ -556,8 +543,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1869,120,1,1
 105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1870,120,1,1
 105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1871,120,1,1
-105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1872,120,0,1
-105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1872,120,1,1
+105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1872,120,1,2
 105037,Godmanchester,GB,EU,52.319,-0.175,ppl,1885,120,1,1
 107087,Lyme Regis,GB,EU,50.727,-2.935,ppl,1879,120,1,1
 107087,Lyme Regis,GB,EU,50.727,-2.935,ppl,1881,120,1,1
@@ -578,7 +564,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 122583,Chipping Norton,AU,OC,-33.900,150.950,ppl,1885,120,1,1
 122583,Chipping Norton,AU,OC,-33.900,150.950,ppl,1886,120,1,1
 122732,Lich,DE,EU,50.521,8.816,ppl,1869,120,1,1
-128691,Jarrow,GB,EU,54.980,-1.484,ppl,1877,120,0,1
+128691,Jarrow,GB,EU,54.980,-1.484,ppl,1877,120,1,1
 128691,Jarrow,GB,EU,54.980,-1.484,ppl,1879,120,1,1
 135542,Higham Ferrers,GB,EU,52.306,-0.593,ppl,1853,120,1,2
 143985,Shelton,US,NA,47.215,-123.101,ppl,1868,120,1,1
@@ -591,12 +577,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 163109,Bodmin,GB,EU,50.472,-4.724,ppl,1879,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1853,120,1,2
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1870,120,1,1
-168384,Dudley,GB,EU,52.500,-2.083,ppl,1872,120,0,1
-168384,Dudley,GB,EU,52.500,-2.083,ppl,1872,120,1,1
+168384,Dudley,GB,EU,52.500,-2.083,ppl,1872,120,1,2
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1883,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1885,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1886,120,1,1
-168384,Dudley,GB,EU,52.500,-2.083,ppl,1895,120,0,1
+168384,Dudley,GB,EU,52.500,-2.083,ppl,1895,120,1,1
 170061,Longton,GB,EU,52.983,-2.133,ppl,1868,120,1,1
 235969,Llandovery,GB,EU,51.994,-3.796,ppl,1868,120,1,1
 235969,Llandovery,GB,EU,51.994,-3.796,ppl,1881,120,1,1

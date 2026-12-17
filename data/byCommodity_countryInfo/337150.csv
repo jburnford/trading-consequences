@@ -1,85 +1,71 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-48,Mexico,MX,NA,23.000,-102.000,country,1866,120,0,1
-48,Mexico,MX,NA,23.000,-102.000,country,1866,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1860,120,0,4
-61,Egypt,EG,AF,27.000,30.000,country,1861,120,0,4
-61,Egypt,EG,AF,27.000,30.000,country,1865,120,0,4
-61,Egypt,EG,AF,27.000,30.000,country,1866,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1866,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1871,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1860,120,0,3
-75,Ceylon,LK,AS,7.750,80.750,country,1861,120,0,4
-75,Ceylon,LK,AS,7.750,80.750,country,1865,120,0,5
-75,Ceylon,LK,AS,7.750,80.750,country,1866,120,0,1
-90,America,US,NA,39.760,-98.500,country,1860,120,0,3
-90,America,US,NA,39.760,-98.500,country,1861,120,0,5
-90,America,US,NA,39.760,-98.500,country,1865,120,0,6
-90,America,US,NA,39.760,-98.500,country,1866,120,0,3
-90,America,US,NA,39.760,-98.500,country,1905,120,0,3
+48,Mexico,MX,NA,23.000,-102.000,country,1866,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1860,120,1,4
+61,Egypt,EG,AF,27.000,30.000,country,1861,120,1,4
+61,Egypt,EG,AF,27.000,30.000,country,1865,120,1,4
+61,Egypt,EG,AF,27.000,30.000,country,1866,120,1,3
+61,Egypt,EG,AF,27.000,30.000,country,1871,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1860,120,1,3
+75,Ceylon,LK,AS,7.750,80.750,country,1861,120,1,4
+75,Ceylon,LK,AS,7.750,80.750,country,1865,120,1,5
+75,Ceylon,LK,AS,7.750,80.750,country,1866,120,1,1
+90,America,US,NA,39.760,-98.500,country,1860,120,1,3
+90,America,US,NA,39.760,-98.500,country,1861,120,1,5
+90,America,US,NA,39.760,-98.500,country,1865,120,1,6
+90,America,US,NA,39.760,-98.500,country,1866,120,1,3
+90,America,US,NA,39.760,-98.500,country,1905,120,1,3
 97,France,FR,EU,46.000,2.000,country,1866,120,1,1
-97,France,FR,EU,46.000,2.000,country,1871,120,0,1
-110,China,CN,AS,35.000,105.000,country,1866,120,0,1
-110,China,CN,AS,35.000,105.000,country,1866,120,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1905,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1860,120,0,7
-347,United States,US,NA,39.760,-98.500,country,1861,120,0,11
-347,United States,US,NA,39.760,-98.500,country,1865,120,0,11
-347,United States,US,NA,39.760,-98.500,country,1866,120,0,4
-347,United States,US,NA,39.760,-98.500,country,1866,120,1,4
-347,United States,US,NA,39.760,-98.500,country,1871,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1905,120,0,2
-373,Australia,AU,OC,-25.000,135.000,country,1905,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1871,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1905,120,0,2
-388,Turkey,TR,AS,39.000,35.000,country,1861,120,0,1
-388,Turkey,TR,AS,39.000,35.000,country,1865,120,0,4
-388,Turkey,TR,AS,39.000,35.000,country,1866,120,0,1
-388,Turkey,TR,AS,39.000,35.000,country,1866,120,1,1
-388,Turkey,TR,AS,39.000,35.000,country,1905,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1860,120,0,5
-401,Brazil,BR,SA,-10.000,-55.000,country,1861,120,0,9
-401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,0,6
-401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,0,3
-401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,1,1
-402,Chili,CL,SA,-30.000,-71.000,country,1871,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1860,120,0,4
-476,Russia,RU,EU,60.000,100.000,country,1861,120,0,6
-476,Russia,RU,EU,60.000,100.000,country,1865,120,0,6
-476,Russia,RU,EU,60.000,100.000,country,1866,120,0,2
-476,Russia,RU,EU,60.000,100.000,country,1866,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1871,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1905,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1860,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1861,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1905,120,0,1
-1408,Denmark,DK,EU,56.000,10.000,country,1860,120,0,2
-1408,Denmark,DK,EU,56.000,10.000,country,1861,120,0,5
-1408,Denmark,DK,EU,56.000,10.000,country,1865,120,0,7
-1408,Denmark,DK,EU,56.000,10.000,country,1866,120,0,2
-1408,Denmark,DK,EU,56.000,10.000,country,1866,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1871,120,0,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1865,120,0,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1866,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1865,120,0,10
-2169,North America,US,NA,39.760,-98.500,country,1866,120,0,2
-2169,North America,US,NA,39.760,-98.500,country,1866,120,1,3
-2169,North America,US,NA,39.760,-98.500,country,1871,120,0,1
-2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1905,120,0,1
-2911,Bermudas,BM,NA,32.333,-64.750,civil,1865,120,0,1
-3239,Schleswig,DE,EU,54.522,9.559,ppl,1865,120,0,1
-3239,Schleswig,DE,EU,54.522,9.559,ppl,1866,120,0,2
-3239,Schleswig,DE,EU,54.522,9.559,ppl,1866,120,1,1
-7153,Moldavia,MD,EU,47.250,28.583,country,1860,120,0,2
-7153,Moldavia,MD,EU,47.250,28.583,country,1861,120,0,5
-7153,Moldavia,MD,EU,47.250,28.583,country,1865,120,0,7
-7153,Moldavia,MD,EU,47.250,28.583,country,1866,120,0,2
-7153,Moldavia,MD,EU,47.250,28.583,country,1866,120,1,2
-8721,Mecklenburg,DE,EU,53.843,11.463,ppl,1865,120,0,6
-8721,Mecklenburg,DE,EU,53.843,11.463,ppl,1866,120,0,2
-8721,Mecklenburg,DE,EU,53.843,11.463,ppl,1866,120,1,1
-12106,Holstein,US,NA,42.489,-95.545,ppl,1865,120,0,3
-12106,Holstein,US,NA,42.489,-95.545,ppl,1866,120,0,2
-12106,Holstein,US,NA,42.489,-95.545,ppl,1866,120,1,1
-16452,Lauenburg,DE,EU,53.372,10.557,ppl,1865,120,0,2
-16452,Lauenburg,DE,EU,53.372,10.557,ppl,1866,120,0,2
-16452,Lauenburg,DE,EU,53.372,10.557,ppl,1866,120,1,1
+97,France,FR,EU,46.000,2.000,country,1871,120,1,1
+110,China,CN,AS,35.000,105.000,country,1866,120,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1905,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1860,120,1,7
+347,United States,US,NA,39.760,-98.500,country,1861,120,1,11
+347,United States,US,NA,39.760,-98.500,country,1865,120,1,11
+347,United States,US,NA,39.760,-98.500,country,1866,120,1,8
+347,United States,US,NA,39.760,-98.500,country,1871,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1905,120,1,2
+373,Australia,AU,OC,-25.000,135.000,country,1905,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1871,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1905,120,1,2
+388,Turkey,TR,AS,39.000,35.000,country,1861,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1865,120,1,4
+388,Turkey,TR,AS,39.000,35.000,country,1866,120,1,2
+388,Turkey,TR,AS,39.000,35.000,country,1905,120,1,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1860,120,1,5
+401,Brazil,BR,SA,-10.000,-55.000,country,1861,120,1,9
+401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,1,6
+401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,1,4
+402,Chili,CL,SA,-30.000,-71.000,country,1871,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1860,120,1,4
+476,Russia,RU,EU,60.000,100.000,country,1861,120,1,6
+476,Russia,RU,EU,60.000,100.000,country,1865,120,1,6
+476,Russia,RU,EU,60.000,100.000,country,1866,120,1,3
+476,Russia,RU,EU,60.000,100.000,country,1871,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1905,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1860,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1861,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1905,120,1,1
+1408,Denmark,DK,EU,56.000,10.000,country,1860,120,1,2
+1408,Denmark,DK,EU,56.000,10.000,country,1861,120,1,5
+1408,Denmark,DK,EU,56.000,10.000,country,1865,120,1,7
+1408,Denmark,DK,EU,56.000,10.000,country,1866,120,1,3
+1408,Denmark,DK,EU,56.000,10.000,country,1871,120,1,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1865,120,1,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1866,120,1,1
+2169,North America,US,NA,39.760,-98.500,country,1865,120,1,10
+2169,North America,US,NA,39.760,-98.500,country,1866,120,1,5
+2169,North America,US,NA,39.760,-98.500,country,1871,120,1,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1905,120,1,1
+2911,Bermudas,BM,NA,32.333,-64.750,civil,1865,120,1,1
+3239,Schleswig,DE,EU,54.522,9.559,ppl,1865,120,1,1
+3239,Schleswig,DE,EU,54.522,9.559,ppl,1866,120,1,3
+7153,Moldavia,MD,EU,47.250,28.583,country,1860,120,1,2
+7153,Moldavia,MD,EU,47.250,28.583,country,1861,120,1,5
+7153,Moldavia,MD,EU,47.250,28.583,country,1865,120,1,7
+7153,Moldavia,MD,EU,47.250,28.583,country,1866,120,1,4
+8721,Mecklenburg,DE,EU,53.843,11.463,ppl,1865,120,1,6
+8721,Mecklenburg,DE,EU,53.843,11.463,ppl,1866,120,1,3
+12106,Holstein,US,NA,42.489,-95.545,ppl,1865,120,1,3
+12106,Holstein,US,NA,42.489,-95.545,ppl,1866,120,1,3
+16452,Lauenburg,DE,EU,53.372,10.557,ppl,1865,120,1,2
+16452,Lauenburg,DE,EU,53.372,10.557,ppl,1866,120,1,3

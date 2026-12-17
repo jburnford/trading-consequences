@@ -40,7 +40,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 235,Bengal,IN,AS,24.000,88.000,civila,1910,120,1,2
 235,Bengal,IN,AS,24.000,88.000,civila,1913,120,1,1
 235,Bengal,IN,AS,24.000,88.000,civila,1914,120,1,1
-315,Switzerland,CH,EU,47.000,8.014,country,1905,120,0,1
+315,Switzerland,CH,EU,47.000,8.014,country,1905,120,1,1
 315,Switzerland,CH,EU,47.000,8.014,country,1916,120,1,1
 315,Switzerland,CH,EU,47.000,8.014,country,1918,120,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1907,120,1,1
@@ -58,22 +58,22 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 373,Australia,AU,OC,-25.000,135.000,country,1913,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1914,120,1,2
 373,Australia,AU,OC,-25.000,135.000,country,1918,120,1,1
-380,Germany,DE,EU,51.500,10.500,country,1906,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1906,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1913,120,1,2
 380,Germany,DE,EU,51.500,10.500,country,1914,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1916,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1918,120,1,2
-383,Peru,PE,SA,-10.000,-75.250,country,1905,120,0,1
+383,Peru,PE,SA,-10.000,-75.250,country,1905,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1910,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1910,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1918,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1905,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1905,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1907,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1918,120,1,2
-408,Uruguay,UY,SA,-33.000,-56.000,country,1905,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1906,120,0,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1905,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1906,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1907,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1908,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1908,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1910,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1918,120,1,2
 521,South Africa,ZA,AF,-29.000,24.000,country,1913,120,1,2
@@ -81,11 +81,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 562,West Africa,TN,AF,35.505,11.062,ppla,1918,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1910,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1914,120,1,1
-780,Netherlands,NL,EU,52.250,5.750,country,1906,120,0,1
+780,Netherlands,NL,EU,52.250,5.750,country,1906,120,1,1
 780,Netherlands,NL,EU,52.250,5.750,country,1907,120,1,1
 780,Netherlands,NL,EU,52.250,5.750,country,1916,120,1,1
 780,Netherlands,NL,EU,52.250,5.750,country,1918,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1906,120,0,1
+959,Portugal,PT,EU,39.695,-8.131,country,1906,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1907,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1910,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1913,120,1,1
@@ -95,14 +95,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,1,1
 965,East Africa,TN,AF,35.505,11.062,ppla,1918,120,1,1
 968,Philippine Islands,PH,AS,13.000,122.000,country,1918,120,1,1
-982,Belgium,BE,EU,50.750,4.500,country,1905,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1905,120,1,2
 982,Belgium,BE,EU,50.750,4.500,country,1907,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1913,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1916,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1918,120,1,1
-1013,Norway,NO,EU,62.000,10.000,country,1906,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1906,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1907,120,1,1
-1013,Norway,NO,EU,62.000,10.000,country,1908,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1908,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1910,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1913,120,1,2
 1013,Norway,NO,EU,62.000,10.000,country,1914,120,1,1
@@ -122,7 +122,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1914,120,1,1
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1918,120,1,1
 1407,Sweden,SE,EU,62.000,15.000,country,1918,120,1,1
-1408,Denmark,DK,EU,56.000,10.000,country,1906,120,0,1
+1408,Denmark,DK,EU,56.000,10.000,country,1906,120,1,1
 1408,Denmark,DK,EU,56.000,10.000,country,1907,120,1,1
 1408,Denmark,DK,EU,56.000,10.000,country,1910,120,1,1
 1408,Denmark,DK,EU,56.000,10.000,country,1913,120,1,2
@@ -147,17 +147,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1913,120,1,1
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1914,120,1,1
 2147,Tasmania,AU,OC,-42.000,147.000,civila,1914,120,1,1
-2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1905,120,0,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1905,120,1,1
 2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1918,120,1,1
-2506,Holland,NL,EU,52.250,5.750,country,1905,120,0,2
-2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1906,120,0,1
+2506,Holland,NL,EU,52.250,5.750,country,1905,120,1,2
+2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1906,120,1,1
 2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1907,120,1,1
 2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1913,120,1,1
 2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1916,120,1,1
 2911,Bermudas,BM,NA,32.333,-64.750,civil,1910,120,1,1
 2911,Bermudas,BM,NA,32.333,-64.750,civil,1916,120,1,1
 2911,Bermudas,BM,NA,32.333,-64.750,civil,1918,120,1,1
-2935,Canary Islands,ES,EU,28.000,-15.500,civila,1906,120,0,1
+2935,Canary Islands,ES,EU,28.000,-15.500,civila,1906,120,1,1
 2935,Canary Islands,ES,EU,28.000,-15.500,civila,1907,120,1,1
 2935,Canary Islands,ES,EU,28.000,-15.500,civila,1910,120,1,1
 2935,Canary Islands,ES,EU,28.000,-15.500,civila,1913,120,1,1

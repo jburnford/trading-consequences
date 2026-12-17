@@ -2,74 +2,65 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 51,India,IN,AS,22.000,79.000,country,1905,120,1,2
 61,Egypt,EG,AF,27.000,30.000,country,1870,120,1,1
 110,China,CN,AS,35.000,105.000,country,1916,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1869,120,0,7
-129,Italy,IT,EU,42.833,12.833,country,1869,120,1,7
-129,Italy,IT,EU,42.833,12.833,country,1870,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1870,120,1,4
-129,Italy,IT,EU,42.833,12.833,country,1885,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1908,120,0,1
-283,Austria,AT,EU,47.333,13.333,country,1882,120,0,1
-283,Austria,AT,EU,47.333,13.333,country,1885,120,0,1
-283,Austria,AT,EU,47.333,13.333,country,1908,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1869,120,1,14
+129,Italy,IT,EU,42.833,12.833,country,1870,120,1,5
+129,Italy,IT,EU,42.833,12.833,country,1885,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1908,120,1,1
+283,Austria,AT,EU,47.333,13.333,country,1882,120,1,1
+283,Austria,AT,EU,47.333,13.333,country,1885,120,1,1
+283,Austria,AT,EU,47.333,13.333,country,1908,120,1,1
 315,Switzerland,CH,EU,47.000,8.014,country,1862,120,1,2
-315,Switzerland,CH,EU,47.000,8.014,country,1869,120,0,1
-315,Switzerland,CH,EU,47.000,8.014,country,1869,120,1,1
-315,Switzerland,CH,EU,47.000,8.014,country,1882,120,0,1
-315,Switzerland,CH,EU,47.000,8.014,country,1885,120,0,1
-315,Switzerland,CH,EU,47.000,8.014,country,1890,120,0,1
+315,Switzerland,CH,EU,47.000,8.014,country,1869,120,1,2
+315,Switzerland,CH,EU,47.000,8.014,country,1882,120,1,1
+315,Switzerland,CH,EU,47.000,8.014,country,1885,120,1,1
+315,Switzerland,CH,EU,47.000,8.014,country,1890,120,1,1
 315,Switzerland,CH,EU,47.000,8.014,country,1905,120,1,4
-315,Switzerland,CH,EU,47.000,8.014,country,1908,120,0,1
-318,Greece,GR,EU,39.000,22.000,country,1882,120,0,1
-318,Greece,GR,EU,39.000,22.000,country,1885,120,0,1
-318,Greece,GR,EU,39.000,22.000,country,1890,120,0,1
+315,Switzerland,CH,EU,47.000,8.014,country,1908,120,1,1
+318,Greece,GR,EU,39.000,22.000,country,1882,120,1,1
+318,Greece,GR,EU,39.000,22.000,country,1885,120,1,1
+318,Greece,GR,EU,39.000,22.000,country,1890,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1862,120,1,7
-347,United States,US,NA,39.760,-98.500,country,1864,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1869,120,0,4
-347,United States,US,NA,39.760,-98.500,country,1869,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1870,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1870,120,1,11
-347,United States,US,NA,39.760,-98.500,country,1885,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1864,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1869,120,1,6
+347,United States,US,NA,39.760,-98.500,country,1870,120,1,14
+347,United States,US,NA,39.760,-98.500,country,1885,120,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1862,120,1,3
 371,Spain,ES,EU,40.000,-4.000,country,1870,120,1,3
-371,Spain,ES,EU,40.000,-4.000,country,1882,120,0,1
-371,Spain,ES,EU,40.000,-4.000,country,1885,120,0,1
-371,Spain,ES,EU,40.000,-4.000,country,1908,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1882,120,1,1
+371,Spain,ES,EU,40.000,-4.000,country,1885,120,1,1
+371,Spain,ES,EU,40.000,-4.000,country,1908,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1862,120,1,2
-380,Germany,DE,EU,51.500,10.500,country,1864,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1864,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1870,120,1,6
 380,Germany,DE,EU,51.500,10.500,country,1905,120,1,2
 388,Turkey,TR,AS,39.000,35.000,country,1862,120,1,1
-388,Turkey,TR,AS,39.000,35.000,country,1890,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1890,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1905,120,1,4
 401,Brazil,BR,SA,-10.000,-55.000,country,1862,120,1,1
 402,Chili,CL,SA,-30.000,-71.000,country,1862,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,1,8
-448,United Kingdom,GB,EU,54.758,-2.695,country,1869,120,0,12
-448,United Kingdom,GB,EU,54.758,-2.695,country,1869,120,1,12
-448,United Kingdom,GB,EU,54.758,-2.695,country,1870,120,0,12
-448,United Kingdom,GB,EU,54.758,-2.695,country,1870,120,1,28
+448,United Kingdom,GB,EU,54.758,-2.695,country,1869,120,1,24
+448,United Kingdom,GB,EU,54.758,-2.695,country,1870,120,1,40
 448,United Kingdom,GB,EU,54.758,-2.695,country,1900,120,0,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,1,10
-476,Russia,RU,EU,60.000,100.000,country,1876,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1876,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1882,120,0,1
 694,Berlin,US,NA,39.791,-74.929,ppl,1900,118,0,1
-959,Portugal,PT,EU,39.695,-8.131,country,1908,120,0,1
+959,Portugal,PT,EU,39.695,-8.131,country,1908,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1862,120,1,4
-982,Belgium,BE,EU,50.750,4.500,country,1864,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1869,120,0,9
-982,Belgium,BE,EU,50.750,4.500,country,1869,120,1,5
-982,Belgium,BE,EU,50.750,4.500,country,1870,120,0,3
-982,Belgium,BE,EU,50.750,4.500,country,1870,120,1,8
-1013,Norway,NO,EU,62.000,10.000,country,1869,120,0,1
-1028,Roumania,RO,EU,46.000,25.000,country,1882,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1864,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1869,120,1,14
+982,Belgium,BE,EU,50.750,4.500,country,1870,120,1,11
+1013,Norway,NO,EU,62.000,10.000,country,1869,120,1,1
+1028,Roumania,RO,EU,46.000,25.000,country,1882,120,1,1
 1187,Co,US,NA,39.000,-105.501,civila,1905,120,1,1
-1407,Sweden,SE,EU,62.000,15.000,country,1869,120,0,1
-1407,Sweden,SE,EU,62.000,15.000,country,1876,120,0,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1894,118,0,1
+1407,Sweden,SE,EU,62.000,15.000,country,1869,120,1,1
+1407,Sweden,SE,EU,62.000,15.000,country,1876,120,1,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1894,118,1,1
 1641,Tanjore,IN,AS,10.785,79.139,ppl,1883,120,0,1
 1860,Sardinia,IT,EU,40.000,9.000,civila,1862,120,1,1
 4574,Turin,IT,EU,45.070,7.687,ppla,1907,120,0,1
-4597,Hungary,HU,EU,47.000,20.000,country,1908,120,0,1
+4597,Hungary,HU,EU,47.000,20.000,country,1908,120,1,1
 4670,Lahore,PK,AS,31.550,74.344,ppla,1880,120,0,1
 4670,Lahore,PK,AS,31.550,74.344,ppla,1883,120,0,1
 4793,Agra,IN,AS,27.183,78.017,ppl,1880,120,0,1
@@ -79,4 +70,4 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7058,Japan,JP,AS,35.685,139.753,country,1916,120,0,1
 16788,Algeria,DZ,AF,36.753,3.042,pplc,1862,120,1,1
 19576,Macclesfield,GB,EU,53.260,-2.126,ppl,1878,120,0,1
-122051,Ore,US,NA,44.000,-120.501,civila,1902,120,0,1
+122051,Ore,US,NA,44.000,-120.501,civila,1902,120,1,1

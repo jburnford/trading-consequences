@@ -4,34 +4,31 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 52,Africa,,,7.188,21.094,continent,1911,120,1,1
 61,Egypt,EG,AF,27.000,30.000,country,1913,120,0,8
 61,Egypt,EG,AF,27.000,30.000,country,1913,120,1,4
-61,Egypt,EG,AF,27.000,30.000,country,1914,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1914,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1914,120,1,3
 69,Europe,,,48.691,9.141,continent,1876,119,0,1
 72,Britain,GB,EU,54.758,-2.695,country,1897,116,0,4
 75,Ceylon,LK,AS,7.750,80.750,country,1911,120,1,5
-75,Ceylon,LK,AS,7.750,80.750,country,1916,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1916,120,1,1
 75,Ceylon,LK,AS,7.750,80.750,country,1918,120,1,1
-90,America,US,NA,39.760,-98.500,country,1910,120,0,2
+90,America,US,NA,39.760,-98.500,country,1910,120,1,2
 90,America,US,NA,39.760,-98.500,country,1911,120,0,4
 92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,116,1,1
-97,France,FR,EU,46.000,2.000,country,1887,116,0,1
+97,France,FR,EU,46.000,2.000,country,1887,116,1,1
 97,France,FR,EU,46.000,2.000,country,1895,116,1,2
 97,France,FR,EU,46.000,2.000,country,1905,120,0,1
 97,France,FR,EU,46.000,2.000,country,1911,120,0,2
 97,France,FR,EU,46.000,2.000,country,1911,120,1,7
 97,France,FR,EU,46.000,2.000,country,1913,120,1,8
-97,France,FR,EU,46.000,2.000,country,1914,120,0,6
-97,France,FR,EU,46.000,2.000,country,1914,120,1,1
+97,France,FR,EU,46.000,2.000,country,1914,120,1,7
 97,France,FR,EU,46.000,2.000,country,1916,120,0,2
 97,France,FR,EU,46.000,2.000,country,1916,120,1,9
-110,China,CN,AS,35.000,105.000,country,1804,120,0,1
+110,China,CN,AS,35.000,105.000,country,1804,120,1,1
 110,China,CN,AS,35.000,105.000,country,1889,116,1,1
 129,Italy,IT,EU,42.833,12.833,country,1911,120,1,2
 129,Italy,IT,EU,42.833,12.833,country,1913,120,0,1
 129,Italy,IT,EU,42.833,12.833,country,1913,120,1,3
-129,Italy,IT,EU,42.833,12.833,country,1916,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1916,120,1,2
-130,Ili,KZ,AS,43.867,77.063,ppl,1893,118,0,1
+129,Italy,IT,EU,42.833,12.833,country,1916,120,1,3
+130,Ili,KZ,AS,43.867,77.063,ppl,1893,118,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1911,120,0,1
 218,Sal,SV,NA,13.689,-89.187,pplc,1877,119,1,1
 218,Sal,SV,NA,13.689,-89.187,pplc,1879,119,1,1
@@ -45,51 +42,49 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 344,Great Britain,GB,EU,54.758,-2.695,country,1888,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1889,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1890,116,1,3
-344,Great Britain,GB,EU,54.758,-2.695,country,1891,116,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1892,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1891,116,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1892,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1894,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1895,116,1,3
-344,Great Britain,GB,EU,54.758,-2.695,country,1896,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1896,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1899,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1900,116,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1883,116,0,2
-346,Canada,CA,NA,60.109,-113.643,country,1884,116,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1883,116,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1884,116,1,2
 346,Canada,CA,NA,60.109,-113.643,country,1897,119,1,1
 347,United States,US,NA,39.760,-98.500,country,1886,116,1,2
-347,United States,US,NA,39.760,-98.500,country,1887,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1887,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1887,116,1,2
 347,United States,US,NA,39.760,-98.500,country,1888,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1889,116,1,2
 347,United States,US,NA,39.760,-98.500,country,1890,116,1,3
-347,United States,US,NA,39.760,-98.500,country,1891,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1892,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1891,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1892,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1894,116,1,3
 347,United States,US,NA,39.760,-98.500,country,1895,116,1,2
-347,United States,US,NA,39.760,-98.500,country,1896,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1896,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1899,116,1,2
 347,United States,US,NA,39.760,-98.500,country,1900,116,1,3
-347,United States,US,NA,39.760,-98.500,country,1910,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1910,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1911,120,0,4
 347,United States,US,NA,39.760,-98.500,country,1911,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1913,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1914,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1914,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1916,120,1,2
 355,Sa,ZA,AF,-29.000,24.000,country,1896,119,1,1
 371,Spain,ES,EU,40.000,-4.000,country,1905,120,0,2
 371,Spain,ES,EU,40.000,-4.000,country,1913,120,1,1
-371,Spain,ES,EU,40.000,-4.000,country,1914,120,0,6
+371,Spain,ES,EU,40.000,-4.000,country,1914,120,1,6
 371,Spain,ES,EU,40.000,-4.000,country,1916,120,0,4
 371,Spain,ES,EU,40.000,-4.000,country,1916,120,1,2
 373,Australia,AU,OC,-25.000,135.000,country,1876,119,0,1
 380,Germany,DE,EU,51.500,10.500,country,1884,116,1,1
 380,Germany,DE,EU,51.500,10.500,country,1895,116,1,2
 380,Germany,DE,EU,51.500,10.500,country,1907,120,0,2
-380,Germany,DE,EU,51.500,10.500,country,1909,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1909,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1910,120,0,2
 380,Germany,DE,EU,51.500,10.500,country,1911,120,1,20
 380,Germany,DE,EU,51.500,10.500,country,1913,120,1,26
-380,Germany,DE,EU,51.500,10.500,country,1914,120,0,14
-380,Germany,DE,EU,51.500,10.500,country,1914,120,1,2
+380,Germany,DE,EU,51.500,10.500,country,1914,120,1,16
 380,Germany,DE,EU,51.500,10.500,country,1916,120,0,4
 380,Germany,DE,EU,51.500,10.500,country,1916,120,1,18
 386,Montpellier,FR,EU,43.611,3.877,ppla,1876,119,0,1
@@ -101,22 +96,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 388,Turkey,TR,AS,39.000,35.000,country,1903,120,0,1
 441,Algeria,DZ,AF,28.000,3.000,country,1911,120,0,2
 441,Algeria,DZ,AF,28.000,3.000,country,1913,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1883,116,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1884,116,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1883,116,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1884,116,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1887,116,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1888,116,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1889,116,1,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1897,118,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1897,118,1,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1901,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,0,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,0,4
 448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,1,15
 448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,1,28
-448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,0,12
-448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,9
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,1,18
+448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,14
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,6
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,1,21
 463,Marseilles,FR,EU,43.297,5.381,ppla,1911,120,0,1
 463,Marseilles,FR,EU,43.297,5.381,ppla,1913,120,0,4
 476,Russia,RU,EU,60.000,100.000,country,1895,116,1,1
@@ -124,7 +118,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 525,Venice,IT,EU,45.439,12.327,ppla,1898,119,1,1
 615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1911,120,1,1
 653,Honduras,HN,NA,15.000,-86.500,country,1898,119,1,1
-777,East India,IN,AS,22.000,79.000,country,1804,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1804,120,1,1
 838,Pemba,MZ,AF,-12.974,40.518,ppla,1911,120,1,1
 965,East Africa,TN,AF,35.505,11.062,ppla,1911,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1913,120,0,2
@@ -134,7 +128,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1889,116,1,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1890,116,1,1
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1895,116,1,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1896,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1896,116,1,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1884,116,1,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1887,116,1,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1888,116,1,1
@@ -142,7 +136,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1890,116,1,1
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1910,120,0,2
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1911,120,0,2
-1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1913,120,0,4
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1913,120,0,2
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1913,120,1,2
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1916,120,0,2
 1596,Quebec,CA,NA,52.000,-71.999,civila,1886,116,1,1
 1596,Quebec,CA,NA,52.000,-71.999,civila,1887,116,1,3
@@ -153,27 +148,26 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1887,116,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1889,116,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,116,1,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1892,116,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1892,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1887,116,1,4
 1606,Ontario,CA,NA,49.250,-84.500,civila,1888,116,1,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1890,116,1,5
-1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,1,4
 1606,Ontario,CA,NA,49.250,-84.500,civila,1895,116,1,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1896,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1896,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1898,119,1,3
 1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,1,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1899,119,1,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1901,119,0,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1901,119,1,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1901,119,1,3
 2278,Columbia,CO,SA,4.000,-73.250,country,1890,116,1,2
-2278,Columbia,CO,SA,4.000,-73.250,country,1892,116,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1892,116,1,1
 2428,Gambier,US,NA,40.376,-82.397,ppl,1891,120,0,1
 2525,Vera Cruz,BR,SA,-6.033,-35.444,civil,1874,119,1,1
 2567,Tolu,CO,SA,9.524,-75.581,ppl,1897,119,1,1
-3113,Smyrna,TR,AS,38.413,27.138,ppla,1804,120,0,1
+3113,Smyrna,TR,AS,38.413,27.138,ppla,1804,120,1,1
 7033,Vera Cruz,BR,SA,-2.918,-40.172,ppl,1876,119,1,1
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1896,116,0,1
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1896,116,1,1
 9139,Epsom,GB,EU,51.331,-0.270,ppl,1877,119,1,1
 9521,Vera Cruz,US,NA,40.701,-85.079,ppl,1871,119,1,1
 9521,Vera Cruz,US,NA,40.701,-85.079,ppl,1872,119,1,1
@@ -194,20 +188,20 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 23337,Salop,GB,EU,52.667,-2.750,civil,1847,120,1,2
 24839,Mogador,MA,AF,31.513,-9.770,ppl,1911,120,1,6
 24840,Tetuan,MA,AF,35.578,-5.368,ppl,1911,120,1,2
-24850,Rabat,MT,EU,35.874,14.394,ppl,1910,120,0,2
-24856,Rabat,MA,AF,34.013,-6.833,pplc,1910,120,0,2
-24877,Mazagan,MA,AF,33.255,-8.506,ppl,1904,120,0,2
-24877,Mazagan,MA,AF,33.255,-8.506,ppl,1910,120,0,6
+24850,Rabat,MT,EU,35.874,14.394,ppl,1910,120,1,2
+24856,Rabat,MA,AF,34.013,-6.833,pplc,1910,120,1,2
+24877,Mazagan,MA,AF,33.255,-8.506,ppl,1904,120,1,2
+24877,Mazagan,MA,AF,33.255,-8.506,ppl,1910,120,1,6
 24877,Mazagan,MA,AF,33.255,-8.506,ppl,1911,120,1,8
 24877,Mazagan,MA,AF,33.255,-8.506,ppl,1914,120,1,2
 26390,Casablanca,MA,AF,33.588,-7.611,ppla,1913,120,0,2
 27662,Tangier,MA,AF,35.767,-5.800,ppla,1911,120,1,2
-34632,Saint John'S,CA,NA,47.565,-52.709,ppla,1891,120,0,1
-34632,Saint John'S,CA,NA,47.565,-52.709,ppla,1894,120,0,1
-41691,Pil,PY,SA,-26.869,-58.293,ppla,1899,120,0,1
+34632,Saint John'S,CA,NA,47.565,-52.709,ppla,1891,120,1,1
+34632,Saint John'S,CA,NA,47.565,-52.709,ppla,1894,120,1,1
+41691,Pil,PY,SA,-26.869,-58.293,ppla,1899,120,1,1
 41727,U.K,GB,EU,54.758,-2.695,country,1891,120,0,1
 47257,Il,US,NA,40.000,-89.250,civila,1892,119,1,2
-47257,Il,US,NA,40.000,-89.250,civila,1893,118,0,2
+47257,Il,US,NA,40.000,-89.250,civila,1893,118,1,2
 47257,Il,US,NA,40.000,-89.250,civila,1893,119,1,4
 47257,Il,US,NA,40.000,-89.250,civila,1895,119,1,1
 47257,Il,US,NA,40.000,-89.250,civila,1896,119,1,4
@@ -215,14 +209,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 47257,Il,US,NA,40.000,-89.250,civila,1898,119,1,3
 47257,Il,US,NA,40.000,-89.250,civila,1899,119,1,1
 47257,Il,US,NA,40.000,-89.250,civila,1900,119,1,3
-51861,Casablanca,MA,AF,33.533,-7.583,civila,1910,120,0,6
+51861,Casablanca,MA,AF,33.533,-7.583,civila,1910,120,1,6
 51861,Casablanca,MA,AF,33.533,-7.583,civila,1911,120,1,6
 51861,Casablanca,MA,AF,33.533,-7.583,civila,1913,120,0,2
 51861,Casablanca,MA,AF,33.533,-7.583,civila,1916,120,1,2
 56166,Vers,FR,EU,46.088,6.031,ppl,1876,119,1,1
 74559,Tunis,TN,AF,36.767,10.133,civila,1913,120,0,1
 92832,Dil,TL,OC,-8.559,125.574,pplc,1910,120,1,1
-135008,Farina,US,NA,38.834,-88.772,ppl,1891,120,0,1
+135008,Farina,US,NA,38.834,-88.772,ppl,1891,120,1,1
 188021,Itape,PY,SA,-25.850,-56.617,ppl,1900,119,1,1
 664414,Alnes,NO,EU,62.485,5.976,ppl,1871,119,1,1
 799876,Columbia,US,NA,44.658,-67.774,ppl,1888,116,1,1

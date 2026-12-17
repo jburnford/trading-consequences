@@ -1,11 +1,11 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 56,England,GB,EU,52.160,-0.703,civila,1897,120,0,1
-82,Dover,GB,EU,51.133,1.300,ppl,1879,120,0,1
+82,Dover,GB,EU,51.133,1.300,ppl,1879,120,1,1
 92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,116,1,1
-97,France,FR,EU,46.000,2.000,country,1913,120,0,2
-110,China,CN,AS,35.000,105.000,country,1879,118,0,1
-110,China,CN,AS,35.000,105.000,country,1903,120,0,1
-110,China,CN,AS,35.000,105.000,country,1908,120,0,1
+97,France,FR,EU,46.000,2.000,country,1913,120,1,2
+110,China,CN,AS,35.000,105.000,country,1879,118,1,1
+110,China,CN,AS,35.000,105.000,country,1903,120,1,1
+110,China,CN,AS,35.000,105.000,country,1908,120,1,1
 112,Ireland,IE,EU,53.000,-8.000,country,1848,120,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1882,118,0,3
 112,Ireland,IE,EU,53.000,-8.000,country,1890,118,0,2
@@ -16,84 +16,84 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 344,Great Britain,GB,EU,54.758,-2.695,country,1895,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1894,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1895,116,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1904,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1910,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1913,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1902,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1903,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1909,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1910,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1913,120,0,4
-380,Germany,DE,EU,51.500,10.500,country,1902,120,0,9
-380,Germany,DE,EU,51.500,10.500,country,1904,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1913,120,0,2
-380,Germany,DE,EU,51.500,10.500,country,1916,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1902,120,0,33
-448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1904,120,0,9
-448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,0,6
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,0,11
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,5
+346,Canada,CA,NA,60.109,-113.643,country,1904,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1910,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1913,120,1,3
+347,United States,US,NA,39.760,-98.500,country,1902,120,1,5
+347,United States,US,NA,39.760,-98.500,country,1903,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1909,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1910,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1913,120,1,4
+380,Germany,DE,EU,51.500,10.500,country,1902,120,1,9
+380,Germany,DE,EU,51.500,10.500,country,1904,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1913,120,1,2
+380,Germany,DE,EU,51.500,10.500,country,1916,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1902,120,1,33
+448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,1,10
+448,United Kingdom,GB,EU,54.758,-2.695,country,1904,120,1,9
+448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,1,10
+448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,1,6
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,1,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,1,11
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,1,5
 457,Iho,MG,AF,-22.403,46.126,ppla,1881,109,0,1
 586,Ins,CH,EU,47.006,7.106,ppl,1826,120,0,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1903,120,0,3
-607,New South Wales,AU,OC,-33.000,146.000,civila,1907,120,0,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1908,120,0,1
-717,Brussels,BE,EU,50.850,4.349,pplc,1873,120,0,3
+607,New South Wales,AU,OC,-33.000,146.000,civila,1903,120,1,3
+607,New South Wales,AU,OC,-33.000,146.000,civila,1907,120,1,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1908,120,1,1
+717,Brussels,BE,EU,50.850,4.349,pplc,1873,120,1,3
 717,Brussels,BE,EU,50.850,4.349,pplc,1877,118,0,1
-777,East India,IN,AS,22.000,79.000,country,1860,120,0,1
-963,Queensland,AU,OC,-20.000,145.000,civila,1902,120,0,1
-963,Queensland,AU,OC,-20.000,145.000,civila,1904,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1902,120,0,4
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1902,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1903,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1904,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1860,120,1,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1902,120,1,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1904,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1902,120,1,4
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1902,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1903,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1904,120,1,1
 1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1895,116,1,1
 1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1897,116,1,1
 1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1899,116,1,1
 1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1900,116,1,1
-1109,Dominica,DM,NA,15.500,-61.333,country,1819,120,0,2
-1109,Dominica,DM,NA,15.500,-61.333,country,1824,120,0,2
-1187,Co,US,NA,39.000,-105.501,civila,1887,120,0,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1902,120,0,7
-1396,South Australia,AU,OC,-25.000,135.000,country,1904,120,0,4
+1109,Dominica,DM,NA,15.500,-61.333,country,1819,120,1,2
+1109,Dominica,DM,NA,15.500,-61.333,country,1824,120,1,2
+1187,Co,US,NA,39.000,-105.501,civila,1887,120,1,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1902,120,1,7
+1396,South Australia,AU,OC,-25.000,135.000,country,1904,120,1,4
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1888,116,1,1
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1893,116,1,1
 1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1897,116,1,3
-1610,Greenock,GB,EU,55.948,-4.761,ppl,1860,116,0,2
-2076,Zealand,DK,EU,55.417,11.833,civila,1902,120,0,1
-2263,Yorkshire,GB,EU,54.000,-1.500,civil,1828,120,0,1
+1610,Greenock,GB,EU,55.948,-4.761,ppl,1860,116,1,2
+2076,Zealand,DK,EU,55.417,11.833,civila,1902,120,1,1
+2263,Yorkshire,GB,EU,54.000,-1.500,civil,1828,120,1,1
 2584,Dundee,GB,EU,56.469,-2.975,ppl,1851,120,0,2
-3313,Aus,US,NA,30.267,-97.743,ppla,1910,120,0,1
-3313,Aus,US,NA,30.267,-97.743,ppla,1913,120,0,7
-3313,Aus,US,NA,30.267,-97.743,ppla,1916,120,0,1
+3313,Aus,US,NA,30.267,-97.743,ppla,1910,120,1,1
+3313,Aus,US,NA,30.267,-97.743,ppla,1913,120,1,7
+3313,Aus,US,NA,30.267,-97.743,ppla,1916,120,1,1
 7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1894,116,1,1
 7098,Clyde,US,NA,41.304,-82.975,ppl,1894,116,1,1
 7098,Clyde,US,NA,41.304,-82.975,ppl,1895,116,1,1
-8147,Saxony,DE,EU,51.000,13.250,civila,1873,120,0,1
+8147,Saxony,DE,EU,51.000,13.250,civila,1873,120,1,1
 15328,Bristol,US,NA,41.672,-72.949,ppl,1882,118,0,1
-17171,Tournay,BE,EU,50.607,3.389,ppl,1873,120,0,1
+17171,Tournay,BE,EU,50.607,3.389,ppl,1873,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1880,120,0,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1882,118,0,3
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1890,118,0,2
-17418,Newry,GB,EU,54.178,-6.337,ppl,1823,120,0,1
+17418,Newry,GB,EU,54.178,-6.337,ppl,1823,120,1,1
 20140,England,US,NA,34.544,-91.969,ppl,1897,120,0,1
 20557,Inverness,GB,EU,57.479,-4.224,ppl,1914,120,0,1
 21547,Colbert,US,NA,33.853,-96.502,ppl,1898,118,0,1
 21690,Marly,FR,EU,50.346,3.550,ppl,1869,120,0,1
 21828,Pesaro,IT,EU,43.904,12.890,ppl,1913,120,0,1
-23644,Jac,US,NA,43.480,-110.762,ppl,1873,120,0,2
-45788,Dewsbury,GB,EU,53.691,-1.629,ppl,1828,120,0,1
+23644,Jac,US,NA,43.480,-110.762,ppl,1873,120,1,2
+45788,Dewsbury,GB,EU,53.691,-1.629,ppl,1828,120,1,1
 45788,Dewsbury,GB,EU,53.691,-1.629,ppl,1851,120,0,4
 108514,Appelle,FR,EU,43.581,1.952,ppl,1889,116,1,2
 108553,High River,CA,NA,50.583,-113.869,ppl,1888,116,1,1
-130703,County Of Sligo,IE,EU,54.270,-8.469,ppl,1823,120,0,1
-141452,Edinburg,GB,EU,55.952,-3.196,ppla,1860,116,0,1
+130703,County Of Sligo,IE,EU,54.270,-8.469,ppl,1823,120,1,1
+141452,Edinburg,GB,EU,55.952,-3.196,ppla,1860,116,1,1
 177466,Penistone,GB,EU,53.526,-1.630,ppl,1826,120,0,2
-553528,Fintona,GB,EU,54.500,-7.317,ppl,1823,120,0,1
-758916,County Of For,BR,SA,-3.717,-38.543,ppla,1830,120,0,1
-847833,City Of Chichester,GB,EU,50.837,-0.780,ppl,1837,120,0,1
+553528,Fintona,GB,EU,54.500,-7.317,ppl,1823,120,1,1
+758916,County Of For,BR,SA,-3.717,-38.543,ppla,1830,120,1,1
+847833,City Of Chichester,GB,EU,50.837,-0.780,ppl,1837,120,1,1

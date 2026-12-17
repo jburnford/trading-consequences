@@ -1,91 +1,92 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1880,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1884,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1894,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1895,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1880,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1884,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1894,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1895,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1896,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1920,120,1,1
-99,York,GB,EU,53.958,-1.083,ppl,1913,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1880,120,0,19
-103,Scotland,GB,EU,56.000,-4.000,civila,1883,120,0,10
-103,Scotland,GB,EU,56.000,-4.000,civila,1884,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1885,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1886,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1892,120,0,11
-103,Scotland,GB,EU,56.000,-4.000,civila,1894,120,0,20
-103,Scotland,GB,EU,56.000,-4.000,civila,1895,120,0,13
-103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1897,120,0,1
+99,York,GB,EU,53.958,-1.083,ppl,1913,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1880,120,1,19
+103,Scotland,GB,EU,56.000,-4.000,civila,1883,120,1,10
+103,Scotland,GB,EU,56.000,-4.000,civila,1884,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1885,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1886,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1892,120,1,11
+103,Scotland,GB,EU,56.000,-4.000,civila,1894,120,1,20
+103,Scotland,GB,EU,56.000,-4.000,civila,1895,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1895,120,1,12
+103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1897,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1899,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1900,120,1,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1902,120,1,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1905,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1906,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1906,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1906,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1906,120,1,3
 103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,1,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1909,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1910,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1911,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1913,120,0,17
-103,Scotland,GB,EU,56.000,-4.000,civila,1913,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1913,120,0,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1913,120,1,14
 103,Scotland,GB,EU,56.000,-4.000,civila,1914,120,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1916,120,0,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1916,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1918,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1918,120,1,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1920,120,1,2
-109,London,GB,EU,51.509,-0.126,pplc,1883,120,0,3
-109,London,GB,EU,51.509,-0.126,pplc,1913,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1880,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1883,120,0,12
-112,Ireland,IE,EU,53.000,-8.000,country,1883,120,1,1
-112,Ireland,IE,EU,53.000,-8.000,country,1886,120,0,7
-112,Ireland,IE,EU,53.000,-8.000,country,1892,120,0,14
-112,Ireland,IE,EU,53.000,-8.000,country,1894,120,0,9
-112,Ireland,IE,EU,53.000,-8.000,country,1895,120,0,13
-112,Ireland,IE,EU,53.000,-8.000,country,1897,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1913,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1883,120,1,3
+109,London,GB,EU,51.509,-0.126,pplc,1913,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1880,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1883,120,1,13
+112,Ireland,IE,EU,53.000,-8.000,country,1886,120,1,7
+112,Ireland,IE,EU,53.000,-8.000,country,1892,120,1,14
+112,Ireland,IE,EU,53.000,-8.000,country,1894,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1894,120,1,8
+112,Ireland,IE,EU,53.000,-8.000,country,1895,120,1,13
+112,Ireland,IE,EU,53.000,-8.000,country,1897,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1913,120,1,1
 125,Cairo,EG,AF,30.063,31.250,pplc,1883,120,1,1
-156,Northumberland,GB,EU,55.250,-2.000,civil,1894,120,0,1
+156,Northumberland,GB,EU,55.250,-2.000,civil,1894,120,1,1
 185,Tavistock,GB,EU,50.549,-4.144,ppl,1883,120,1,1
-191,Surrey,GB,EU,51.250,-0.333,civil,1894,120,0,2
-196,Essex,GB,EU,51.833,0.583,civil,1894,120,0,1
-210,Us,US,NA,39.760,-98.500,country,1906,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1885,120,0,2
+191,Surrey,GB,EU,51.250,-0.333,civil,1894,120,1,2
+196,Essex,GB,EU,51.833,0.583,civil,1894,120,1,1
+210,Us,US,NA,39.760,-98.500,country,1906,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1885,120,1,2
 523,Gardner,US,NA,42.575,-71.998,ppl,1920,120,1,1
 911,Norfolk,US,NA,36.847,-76.285,ppl,1920,120,1,1
 979,Lancashire,GB,EU,53.833,-2.500,civil,1894,120,0,1
-1187,Co,US,NA,39.000,-105.501,civila,1894,120,0,2
-1206,Somerset,BM,NA,32.293,-64.868,civila,1896,120,0,1
-1555,Newcastle,GB,EU,54.973,-1.614,ppl,1895,120,0,1
-1961,Suffolk,GB,EU,52.167,1.000,civil,1881,120,0,1
+1187,Co,US,NA,39.000,-105.501,civila,1894,120,1,2
+1206,Somerset,BM,NA,32.293,-64.868,civila,1896,120,1,1
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1895,120,1,1
+1961,Suffolk,GB,EU,52.167,1.000,civil,1881,120,1,1
 1961,Suffolk,GB,EU,52.167,1.000,civil,1895,120,0,1
 1961,Suffolk,GB,EU,52.167,1.000,civil,1896,120,0,1
 1961,Suffolk,GB,EU,52.167,1.000,civil,1897,120,0,1
-2037,Dis,CG,AF,-4.198,12.667,ppla,1885,120,0,2
-2198,Hyde,GB,EU,53.451,-2.079,ppl,1886,120,0,1
-2200,Somersetshire,GB,EU,51.083,-3.000,civil,1894,120,0,1
+2037,Dis,CG,AF,-4.198,12.667,ppla,1885,120,1,2
+2198,Hyde,GB,EU,53.451,-2.079,ppl,1886,120,1,1
+2200,Somersetshire,GB,EU,51.083,-3.000,civil,1894,120,1,1
 2559,Cardiff,GB,EU,51.480,-3.180,ppla,1895,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1880,120,0,2
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1883,120,0,2
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1892,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1895,120,0,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1880,120,1,2
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1883,120,1,2
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1892,120,1,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1895,120,1,1
 3129,Inverness,US,NA,42.118,-88.096,ppl,1883,120,1,1
 4026,Blackburn,GB,EU,53.750,-2.483,ppl,1896,120,0,1
 4142,Lew,GB,EU,51.454,-0.018,civil,1883,120,1,1
 4241,Selkirk,GB,EU,55.547,-2.839,ppl,1896,120,1,2
 6905,Kent,GB,EU,51.167,0.667,civil,1896,120,1,1
-8144,Agi,SR,SA,5.767,-56.683,ppl,1894,120,0,1
-8650,Hoo,GB,EU,51.418,0.565,ppl,1916,120,0,1
-9860,Kingstown,VC,NA,13.159,-61.225,pplc,1880,120,0,2
+8144,Agi,SR,SA,5.767,-56.683,ppl,1894,120,1,1
+8650,Hoo,GB,EU,51.418,0.565,ppl,1916,120,1,1
+9860,Kingstown,VC,NA,13.159,-61.225,pplc,1880,120,1,2
 12675,Cornwall,GB,EU,50.417,-4.750,civil,1896,120,0,1
 13004,Westmoreland,JM,NA,18.233,-78.150,civila,1897,120,0,1
 17444,Bishop'S Castle,GB,EU,52.492,-3.002,ppl,1896,120,0,2
-17677,Wales,GB,EU,52.500,-3.500,civila,1885,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1894,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1895,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1918,120,0,2
-20409,County Cork,IE,EU,51.967,-8.583,civil,1895,120,0,1
-20557,Inverness,GB,EU,57.479,-4.224,ppl,1892,120,0,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1885,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1894,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1895,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1918,120,1,2
+20409,County Cork,IE,EU,51.967,-8.583,civil,1895,120,1,1
+20557,Inverness,GB,EU,57.479,-4.224,ppl,1892,120,1,1
 33074,Truro,GB,EU,50.265,-5.054,ppl,1883,120,1,1
 33177,Leven,GB,EU,56.200,-3.000,ppl,1883,120,1,1
 33395,County Of Gloucester,GB,EU,51.866,-2.243,ppl,1883,120,1,1
@@ -94,24 +95,24 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 44538,Houghton,US,NA,42.423,-78.157,ppl,1883,120,1,1
 76170,Vay,FR,EU,47.555,-1.701,ppl,1894,120,0,1
 108984,Walford,US,NA,41.878,-91.835,ppl,1883,120,1,1
-113213,Carnarvonshire,GB,EU,53.140,-4.261,civil,1894,120,0,1
+113213,Carnarvonshire,GB,EU,53.140,-4.261,civil,1894,120,1,1
 113213,Carnarvonshire,GB,EU,53.140,-4.261,civil,1896,120,0,1
 131978,Morton,US,NA,39.910,-75.324,ppl,1883,120,1,1
-152206,Dunfermline District,GB,EU,56.072,-3.459,ppl,1913,120,0,1
-153147,Carmarthenshire,GB,EU,51.833,-4.167,civil,1896,120,0,5
+152206,Dunfermline District,GB,EU,56.072,-3.459,ppl,1913,120,1,1
+153147,Carmarthenshire,GB,EU,51.833,-4.167,civil,1896,120,1,5
 193971,Andover District,GB,EU,51.208,-1.482,ppl,1896,120,0,1
 239360,Bridgend,GB,EU,51.506,-3.577,ppl,1896,120,0,1
 244106,Gooding,US,NA,42.939,-114.713,ppl,1920,120,1,1
 323513,Lamlash,GB,EU,55.534,-5.130,ppl,1883,120,1,1
 332986,East Suffolk,US,NA,36.728,-76.584,ppl,1895,120,0,1
 443686,Act District,AU,OC,-35.500,149.000,civila,1883,120,1,1
-485884,Llandilo,GB,EU,51.885,-3.992,ppl,1896,120,0,5
+485884,Llandilo,GB,EU,51.885,-3.992,ppl,1896,120,1,5
 598907,Porthleven,GB,EU,50.086,-5.315,ppl,1883,120,1,1
 694943,Pilsley,GB,EU,53.150,-1.367,ppl,1883,120,1,1
-787930,Dublin Metropolitan,IE,EU,53.333,-6.249,pplc,1913,120,0,1
+787930,Dublin Metropolitan,IE,EU,53.333,-6.249,pplc,1913,120,1,1
 823512,County Of Radnor,US,NA,40.046,-75.360,ppl,1895,120,0,1
-870452,Carmarthenshire County,GB,EU,51.833,-4.167,civil,1896,120,0,5
-894810,Parish Of Llandilo,GB,EU,51.885,-3.992,ppl,1896,120,0,5
+870452,Carmarthenshire County,GB,EU,51.833,-4.167,civil,1896,120,1,5
+894810,Parish Of Llandilo,GB,EU,51.885,-3.992,ppl,1896,120,1,5
 1107682,Ipswich District,GB,EU,52.059,1.155,ppl,1895,120,0,1
-1479176,Polling (Boroughs,DE,EU,48.217,12.567,ppl,1880,120,0,2
-1482076,Polling (Boroughs,DE,EU,47.811,11.132,ppl,1880,120,0,1
+1479176,Polling (Boroughs,DE,EU,48.217,12.567,ppl,1880,120,1,2
+1482076,Polling (Boroughs,DE,EU,47.811,11.132,ppl,1880,120,1,1

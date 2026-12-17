@@ -1,91 +1,61 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-52,Africa,,,7.188,21.094,continent,1888,120,0,3
-52,Africa,,,7.188,21.094,continent,1888,120,1,1
-52,Africa,,,7.188,21.094,continent,1889,120,0,2
-52,Africa,,,7.188,21.094,continent,1889,120,1,2
-52,Africa,,,7.188,21.094,continent,1890,120,0,3
-52,Africa,,,7.188,21.094,continent,1890,120,1,2
-52,Africa,,,7.188,21.094,continent,1894,120,0,1
-52,Africa,,,7.188,21.094,continent,1896,120,0,4
-52,Africa,,,7.188,21.094,continent,1901,120,0,1
-61,Egypt,EG,AF,27.000,30.000,country,1888,120,0,3
-61,Egypt,EG,AF,27.000,30.000,country,1888,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1889,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1889,120,1,3
-61,Egypt,EG,AF,27.000,30.000,country,1890,120,0,3
-61,Egypt,EG,AF,27.000,30.000,country,1890,120,1,2
-61,Egypt,EG,AF,27.000,30.000,country,1894,120,0,1
+52,Africa,,,7.188,21.094,continent,1888,120,1,4
+52,Africa,,,7.188,21.094,continent,1889,120,1,4
+52,Africa,,,7.188,21.094,continent,1890,120,1,5
+52,Africa,,,7.188,21.094,continent,1894,120,1,1
+52,Africa,,,7.188,21.094,continent,1896,120,1,4
+52,Africa,,,7.188,21.094,continent,1901,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1888,120,1,4
+61,Egypt,EG,AF,27.000,30.000,country,1889,120,1,5
+61,Egypt,EG,AF,27.000,30.000,country,1890,120,1,5
+61,Egypt,EG,AF,27.000,30.000,country,1894,120,1,1
 90,America,US,NA,39.760,-98.500,country,1889,120,1,1
-90,America,US,NA,39.760,-98.500,country,1890,120,0,2
+90,America,US,NA,39.760,-98.500,country,1890,120,1,2
 90,America,US,NA,39.760,-98.500,country,1894,120,1,1
-90,America,US,NA,39.760,-98.500,country,1896,120,0,1
-90,America,US,NA,39.760,-98.500,country,1901,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1888,120,0,8
-347,United States,US,NA,39.760,-98.500,country,1888,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1889,120,0,4
-347,United States,US,NA,39.760,-98.500,country,1889,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1890,120,0,7
-347,United States,US,NA,39.760,-98.500,country,1890,120,1,4
-347,United States,US,NA,39.760,-98.500,country,1894,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1894,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1896,120,0,4
-347,United States,US,NA,39.760,-98.500,country,1901,120,0,2
-373,Australia,AU,OC,-25.000,135.000,country,1901,120,0,3
-380,Germany,DE,EU,51.500,10.500,country,1884,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1886,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1888,120,0,8
-380,Germany,DE,EU,51.500,10.500,country,1888,120,1,2
-380,Germany,DE,EU,51.500,10.500,country,1889,120,0,5
-380,Germany,DE,EU,51.500,10.500,country,1889,120,1,4
-380,Germany,DE,EU,51.500,10.500,country,1890,120,0,9
-380,Germany,DE,EU,51.500,10.500,country,1890,120,1,5
-380,Germany,DE,EU,51.500,10.500,country,1894,120,0,5
-380,Germany,DE,EU,51.500,10.500,country,1894,120,1,2
-380,Germany,DE,EU,51.500,10.500,country,1896,120,0,4
-380,Germany,DE,EU,51.500,10.500,country,1901,120,0,6
-476,Russia,RU,EU,60.000,100.000,country,1888,120,0,8
-476,Russia,RU,EU,60.000,100.000,country,1888,120,1,2
-476,Russia,RU,EU,60.000,100.000,country,1889,120,0,6
-476,Russia,RU,EU,60.000,100.000,country,1889,120,1,5
-476,Russia,RU,EU,60.000,100.000,country,1890,120,0,9
-476,Russia,RU,EU,60.000,100.000,country,1890,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1894,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1894,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1896,120,0,4
-476,Russia,RU,EU,60.000,100.000,country,1901,120,0,3
+90,America,US,NA,39.760,-98.500,country,1896,120,1,1
+90,America,US,NA,39.760,-98.500,country,1901,120,1,5
+347,United States,US,NA,39.760,-98.500,country,1888,120,1,9
+347,United States,US,NA,39.760,-98.500,country,1889,120,1,9
+347,United States,US,NA,39.760,-98.500,country,1890,120,1,11
+347,United States,US,NA,39.760,-98.500,country,1894,120,1,4
+347,United States,US,NA,39.760,-98.500,country,1896,120,1,4
+347,United States,US,NA,39.760,-98.500,country,1901,120,1,2
+373,Australia,AU,OC,-25.000,135.000,country,1901,120,1,3
+380,Germany,DE,EU,51.500,10.500,country,1884,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1886,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1888,120,1,10
+380,Germany,DE,EU,51.500,10.500,country,1889,120,1,9
+380,Germany,DE,EU,51.500,10.500,country,1890,120,1,14
+380,Germany,DE,EU,51.500,10.500,country,1894,120,1,7
+380,Germany,DE,EU,51.500,10.500,country,1896,120,1,4
+380,Germany,DE,EU,51.500,10.500,country,1901,120,1,6
+476,Russia,RU,EU,60.000,100.000,country,1888,120,1,10
+476,Russia,RU,EU,60.000,100.000,country,1889,120,1,11
+476,Russia,RU,EU,60.000,100.000,country,1890,120,1,10
+476,Russia,RU,EU,60.000,100.000,country,1894,120,1,2
+476,Russia,RU,EU,60.000,100.000,country,1896,120,1,4
+476,Russia,RU,EU,60.000,100.000,country,1901,120,1,3
 521,South Africa,ZA,AF,-29.000,24.000,country,1889,120,1,1
-521,South Africa,ZA,AF,-29.000,24.000,country,1896,120,0,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1901,120,0,1
-562,West Africa,TN,AF,35.505,11.062,ppla,1901,120,0,4
-687,Guiana,GY,SA,5.000,-59.000,country,1888,120,0,3
-687,Guiana,GY,SA,5.000,-59.000,country,1888,120,1,1
-687,Guiana,GY,SA,5.000,-59.000,country,1889,120,0,2
-687,Guiana,GY,SA,5.000,-59.000,country,1889,120,1,3
-687,Guiana,GY,SA,5.000,-59.000,country,1890,120,0,4
-687,Guiana,GY,SA,5.000,-59.000,country,1890,120,1,1
-687,Guiana,GY,SA,5.000,-59.000,country,1894,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1888,120,0,6
-982,Belgium,BE,EU,50.750,4.500,country,1888,120,1,1
-982,Belgium,BE,EU,50.750,4.500,country,1889,120,0,3
-982,Belgium,BE,EU,50.750,4.500,country,1889,120,1,2
-982,Belgium,BE,EU,50.750,4.500,country,1890,120,0,4
-982,Belgium,BE,EU,50.750,4.500,country,1890,120,1,2
-982,Belgium,BE,EU,50.750,4.500,country,1896,120,0,2
-982,Belgium,BE,EU,50.750,4.500,country,1901,120,0,3
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1901,120,0,3
-1792,West India,IN,AS,22.000,79.000,country,1888,120,0,3
-1792,West India,IN,AS,22.000,79.000,country,1888,120,1,1
-1792,West India,IN,AS,22.000,79.000,country,1889,120,0,3
-1792,West India,IN,AS,22.000,79.000,country,1889,120,1,2
-1792,West India,IN,AS,22.000,79.000,country,1890,120,0,4
-1792,West India,IN,AS,22.000,79.000,country,1890,120,1,2
-1792,West India,IN,AS,22.000,79.000,country,1894,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1888,120,0,6
-2169,North America,US,NA,39.760,-98.500,country,1888,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1889,120,0,3
-2169,North America,US,NA,39.760,-98.500,country,1889,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1890,120,0,2
-2169,North America,US,NA,39.760,-98.500,country,1890,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1894,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1896,120,0,3
-37527,White Rock,CA,NA,49.016,-122.803,ppl,1890,120,0,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1896,120,1,2
+521,South Africa,ZA,AF,-29.000,24.000,country,1901,120,1,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1901,120,1,4
+687,Guiana,GY,SA,5.000,-59.000,country,1888,120,1,4
+687,Guiana,GY,SA,5.000,-59.000,country,1889,120,1,5
+687,Guiana,GY,SA,5.000,-59.000,country,1890,120,1,5
+687,Guiana,GY,SA,5.000,-59.000,country,1894,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1888,120,1,7
+982,Belgium,BE,EU,50.750,4.500,country,1889,120,1,5
+982,Belgium,BE,EU,50.750,4.500,country,1890,120,1,6
+982,Belgium,BE,EU,50.750,4.500,country,1896,120,1,2
+982,Belgium,BE,EU,50.750,4.500,country,1901,120,1,3
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1901,120,1,3
+1792,West India,IN,AS,22.000,79.000,country,1888,120,1,4
+1792,West India,IN,AS,22.000,79.000,country,1889,120,1,5
+1792,West India,IN,AS,22.000,79.000,country,1890,120,1,6
+1792,West India,IN,AS,22.000,79.000,country,1894,120,1,1
+2169,North America,US,NA,39.760,-98.500,country,1888,120,1,7
+2169,North America,US,NA,39.760,-98.500,country,1889,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1890,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1894,120,1,1
+2169,North America,US,NA,39.760,-98.500,country,1896,120,1,3
+37527,White Rock,CA,NA,49.016,-122.803,ppl,1890,120,1,1

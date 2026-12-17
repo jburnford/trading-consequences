@@ -3,7 +3,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 50,Jamaica,JM,NA,18.167,-77.250,country,1913,120,0,1
 51,India,IN,AS,22.000,79.000,country,1831,120,0,2
 51,India,IN,AS,22.000,79.000,country,1848,120,0,1
-51,India,IN,AS,22.000,79.000,country,1908,120,0,2
+51,India,IN,AS,22.000,79.000,country,1908,120,1,2
 56,England,GB,EU,52.160,-0.703,civila,1831,120,0,2
 56,England,GB,EU,52.160,-0.703,civila,1857,120,0,2
 56,England,GB,EU,52.160,-0.703,civila,1861,120,0,1
@@ -16,7 +16,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 90,America,US,NA,39.760,-98.500,country,1814,120,0,2
 90,America,US,NA,39.760,-98.500,country,1830,120,0,2
 90,America,US,NA,39.760,-98.500,country,1831,120,0,1
-90,America,US,NA,39.760,-98.500,country,1832,120,0,3
+90,America,US,NA,39.760,-98.500,country,1832,120,0,2
+90,America,US,NA,39.760,-98.500,country,1832,120,1,1
 90,America,US,NA,39.760,-98.500,country,1868,120,0,1
 90,America,US,NA,39.760,-98.500,country,1871,120,0,2
 90,America,US,NA,39.760,-98.500,country,1874,120,0,1
@@ -27,18 +28,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 90,America,US,NA,39.760,-98.500,country,1908,120,0,2
 90,America,US,NA,39.760,-98.500,country,1914,120,0,1
 109,London,GB,EU,51.509,-0.126,pplc,1861,109,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1862,120,0,2
-110,China,CN,AS,35.000,105.000,country,1832,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1908,120,0,1
-141,Malabar,IN,AS,9.940,76.260,ppl,1832,120,0,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1832,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1862,120,1,2
+110,China,CN,AS,35.000,105.000,country,1832,120,0,1
+110,China,CN,AS,35.000,105.000,country,1832,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1908,120,1,1
+141,Malabar,IN,AS,9.940,76.260,ppl,1832,120,1,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1832,120,1,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1847,120,0,2
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1818,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1894,120,0,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1832,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1894,120,1,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1832,120,1,1
 311,Calcutta,IN,AS,22.563,88.363,ppla,1871,120,0,2
 341,Mauritius,MU,AF,-20.300,57.583,country,1874,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1911,120,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1911,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1828,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1830,120,0,2
 347,United States,US,NA,39.760,-98.500,country,1831,120,0,4
@@ -60,7 +62,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 373,Australia,AU,OC,-25.000,135.000,country,1860,120,0,1
 377,South America,US,NA,39.760,-98.500,country,1840,120,0,1
 377,South America,US,NA,39.760,-98.500,country,1847,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1913,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1913,120,1,1
 388,Turkey,TR,AS,39.000,35.000,country,1858,120,0,4
 401,Brazil,BR,SA,-10.000,-55.000,country,1846,120,0,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1913,108,0,1
@@ -90,10 +92,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 657,Florida,US,NA,28.751,-82.500,civila,1895,120,0,1
 657,Florida,US,NA,28.751,-82.500,civila,1899,120,0,2
 657,Florida,US,NA,28.751,-82.500,civila,1910,120,0,2
-657,Florida,US,NA,28.751,-82.500,civila,1914,120,0,1
+657,Florida,US,NA,28.751,-82.500,civila,1914,120,1,1
 657,Florida,US,NA,28.751,-82.500,civila,1920,120,0,4
 658,Singapore,SG,AS,1.367,103.800,country,1863,120,0,1
-777,East India,IN,AS,22.000,79.000,country,1832,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1832,120,1,1
 840,Trinidad,TT,NA,11.000,-61.000,country,1911,120,0,1
 840,Trinidad,TT,NA,11.000,-61.000,country,1914,120,0,2
 929,Fiji,FJ,OC,-18.000,178.000,country,1877,120,0,1
@@ -110,7 +112,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1116,Bermuda,BM,NA,32.333,-64.750,civil,1907,120,0,1
 1529,Venezuela,VE,SA,8.000,-66.000,country,1871,120,0,1
 1848,Long Island,US,NA,40.817,-73.066,rgn,1857,120,0,2
-2141,Kingston,JM,NA,17.997,-76.794,pplc,1877,120,0,4
+2141,Kingston,JM,NA,17.997,-76.794,pplc,1877,120,1,4
 2152,Bahamas,BS,NA,25.041,-77.371,country,1857,120,0,2
 2152,Bahamas,BS,NA,25.041,-77.371,country,1902,118,0,1
 2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1907,120,0,1
@@ -118,7 +120,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1911,120,0,1
 2169,North America,US,NA,39.760,-98.500,country,1846,120,0,1
 2296,South Carolina,US,NA,34.000,-81.000,civila,1831,120,0,2
-2296,South Carolina,US,NA,34.000,-81.000,civila,1862,120,0,8
+2296,South Carolina,US,NA,34.000,-81.000,civila,1862,120,1,8
 2296,South Carolina,US,NA,34.000,-81.000,civila,1870,120,0,1
 2296,South Carolina,US,NA,34.000,-81.000,civila,1872,120,1,1
 2296,South Carolina,US,NA,34.000,-81.000,civila,1891,120,0,2
@@ -128,8 +130,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2296,South Carolina,US,NA,34.000,-81.000,civila,1903,108,0,1
 2296,South Carolina,US,NA,34.000,-81.000,civila,1904,120,0,2
 2296,South Carolina,US,NA,34.000,-81.000,civila,1910,120,0,3
-2296,South Carolina,US,NA,34.000,-81.000,civila,1914,120,0,2
-2296,South Carolina,US,NA,34.000,-81.000,civila,1920,120,0,3
+2296,South Carolina,US,NA,34.000,-81.000,civila,1914,120,1,2
+2296,South Carolina,US,NA,34.000,-81.000,civila,1920,120,0,2
+2296,South Carolina,US,NA,34.000,-81.000,civila,1920,120,1,1
 2434,Montserrat,MS,NA,16.750,-62.200,civil,1904,118,0,1
 2538,Antigua,AG,NA,17.050,-61.800,rgn,1907,120,0,1
 2538,Antigua,AG,NA,17.050,-61.800,rgn,1920,120,0,1
@@ -139,9 +142,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2943,Port Elizabeth,ZA,AF,-33.918,25.570,ppl,1908,120,0,1
 3329,Saint Philip,BB,NA,13.117,-59.467,civila,1916,109,0,1
 3396,Louisiana,US,NA,31.000,-92.000,civila,1846,120,0,1
-3486,Martaban,MM,AS,16.528,97.616,ppl,1832,120,0,2
+3486,Martaban,MM,AS,16.528,97.616,ppl,1832,120,0,1
+3486,Martaban,MM,AS,16.528,97.616,ppl,1832,120,1,1
 3869,Cambodia,KH,AS,13.000,105.000,country,1914,120,0,1
-4026,Blackburn,GB,EU,53.750,-2.483,ppl,1894,120,0,3
+4026,Blackburn,GB,EU,53.750,-2.483,ppl,1894,120,1,3
 4605,Alabama,US,NA,32.750,-86.750,civila,1847,120,0,1
 4763,Surat,IN,AS,20.949,72.898,ppl,1869,120,0,1
 4934,Dacca,BD,AS,23.710,90.407,pplc,1831,120,0,6
@@ -154,7 +158,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9203,Georgia,US,NA,32.750,-83.500,civila,1891,120,0,2
 9203,Georgia,US,NA,32.750,-83.500,civila,1894,120,0,3
 9203,Georgia,US,NA,32.750,-83.500,civila,1895,120,0,2
-9203,Georgia,US,NA,32.750,-83.500,civila,1899,120,0,5
+9203,Georgia,US,NA,32.750,-83.500,civila,1899,120,0,3
+9203,Georgia,US,NA,32.750,-83.500,civila,1899,120,1,2
 10201,Northern Territory,AU,OC,-20.000,134.000,civila,1914,120,0,2
 10451,Bahama Islands,BS,NA,25.041,-77.371,country,1830,120,0,1
 10451,Bahama Islands,BS,NA,25.041,-77.371,country,1831,120,0,1
@@ -162,7 +167,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 10451,Bahama Islands,BS,NA,25.041,-77.371,country,1859,120,0,4
 10666,Monte,PT,EU,32.667,-16.900,ppl,1913,120,0,1
 11261,Caracas,VE,SA,10.488,-66.879,pplc,1871,120,0,1
-12218,Livingstone,ZM,AF,-17.842,25.854,ppla,1872,118,0,1
+12218,Livingstone,ZM,AF,-17.842,25.854,ppla,1872,118,1,1
 12798,Anguilla,US,NA,32.974,-90.825,ppl,1859,120,0,2
 13323,Georgia,GE,AS,42.000,43.500,country,1831,120,0,2
 13323,Georgia,GE,AS,42.000,43.500,country,1894,120,0,1
@@ -171,35 +176,36 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 16490,Charleston,US,NA,32.777,-79.931,ppl,1883,120,0,1
 16490,Charleston,US,NA,32.777,-79.931,ppl,1891,120,0,2
 16490,Charleston,US,NA,32.777,-79.931,ppl,1894,120,0,10
-16490,Charleston,US,NA,32.777,-79.931,ppl,1895,120,0,2
+16490,Charleston,US,NA,32.777,-79.931,ppl,1895,120,1,2
 16490,Charleston,US,NA,32.777,-79.931,ppl,1910,120,0,1
-16490,Charleston,US,NA,32.777,-79.931,ppl,1911,120,0,3
+16490,Charleston,US,NA,32.777,-79.931,ppl,1911,120,0,2
+16490,Charleston,US,NA,32.777,-79.931,ppl,1911,120,1,1
 20376,Red Hill,US,NA,40.373,-75.481,ppl,1904,120,0,2
 21996,Columbia,US,NA,34.001,-81.035,ppla,1900,116,0,1
-22043,Wilmington,US,NA,39.746,-75.547,ppl,1913,120,0,1
+22043,Wilmington,US,NA,39.746,-75.547,ppl,1913,120,1,1
 22465,New York,US,NA,43.000,-75.500,civila,1883,120,0,1
 22465,New York,US,NA,43.000,-75.500,civila,1905,120,0,2
-22717,Walsall,GB,EU,52.585,-1.984,ppl,1894,120,0,1
+22717,Walsall,GB,EU,52.585,-1.984,ppl,1894,120,1,1
 25197,Zomba,MW,AF,-15.386,35.319,ppl,1906,120,0,1
 28314,Savannah,US,NA,32.084,-81.100,ppl,1854,120,0,2
 28314,Savannah,US,NA,32.084,-81.100,ppl,1883,120,0,2
-28314,Savannah,US,NA,32.084,-81.100,ppl,1908,120,0,1
-28314,Savannah,US,NA,32.084,-81.100,ppl,1911,120,0,2
-28314,Savannah,US,NA,32.084,-81.100,ppl,1914,120,0,1
+28314,Savannah,US,NA,32.084,-81.100,ppl,1908,120,1,1
+28314,Savannah,US,NA,32.084,-81.100,ppl,1911,120,1,2
+28314,Savannah,US,NA,32.084,-81.100,ppl,1914,120,1,1
 29943,Rutnagherry,IN,AS,16.993,73.294,ppl,1847,120,0,1
 30263,Lille,FR,EU,50.633,3.059,ppla,1920,120,0,1
 35817,Papeete,PF,OC,-17.537,-149.567,pplc,1908,120,0,2
-44809,Georgetown,US,NA,31.983,-81.227,ppl,1862,120,0,3
+44809,Georgetown,US,NA,31.983,-81.227,ppl,1862,120,1,3
 44951,S.C.,US,NA,34.000,-81.000,civila,1900,116,0,1
-45047,Santee,US,NA,32.838,-116.974,ppl,1862,120,0,2
-45089,Brunswick,US,NA,31.150,-81.491,ppl,1913,120,0,2
+45047,Santee,US,NA,32.838,-116.974,ppl,1862,120,1,2
+45089,Brunswick,US,NA,31.150,-81.491,ppl,1913,120,1,2
 51345,Carolina,US,NA,31.241,-86.528,ppl,1894,120,0,1
 52109,Aragua,VE,SA,10.000,-67.167,civila,1871,120,0,1
 135913,Orleans,US,NA,40.129,-99.455,ppl,1857,120,0,2
 147561,Mako,HU,EU,46.217,20.483,ppl,1862,120,0,1
-163875,Brunswick,US,NA,39.314,-77.628,ppl,1908,120,0,1
+163875,Brunswick,US,NA,39.314,-77.628,ppl,1908,120,1,1
 197823,Charleston,US,NA,38.350,-81.633,ppla,1910,120,0,1
-1087813,Savannah,US,NA,43.067,-76.760,ppl,1913,120,0,1
+1087813,Savannah,US,NA,43.067,-76.760,ppl,1913,120,1,1
 1531861,Barahona,DO,NA,18.167,-71.250,civila,1913,120,0,2
 1674195,Lautoka,FJ,OC,-17.617,177.467,ppla,1908,120,0,1
 2130478,Monte Cristy,DO,NA,19.848,-71.646,ppla,1913,120,0,2

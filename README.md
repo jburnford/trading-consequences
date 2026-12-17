@@ -50,12 +50,16 @@ The rebuild differs from the original in five ways:
 4. **United Kingdom.** Places the gazetteer puts in the United Kingdom are left out unless the box is
    ticked. Ireland is coded separately and stays.
 
-5. **Tables and lists.** Mentions in table-like sentences (trade tables, indexes, price lists,
-   directories) are left out unless the box is ticked. A sentence counts as table-like when at least a
-   quarter of its characters are not letters or spaces, or when it names 20 or more distinct places.
-   The rule flags 3,700,015 of the 13,969,659 relations (26%). It was chosen from 45 sample sentences:
-   all 27 it caught were tables, indexes, lists or adverts, but it misses word-only lists such as
-   tariff schedules.
+5. **Prose only.** Mentions in sentences that are not running prose (trade tables, indexes, price
+   lists, directories, advertisement columns) are left out unless the box is ticked. A logistic
+   regression on 15 simple measurements of a sentence (share of function words, capitals, digits, dot
+   leaders, length and so on) scores each of the 56.4 million distinct sentences; a sentence is
+   prose-like when it scores 0.5 or more and is at most 1,500 characters long. The model was trained on
+   6,133 sentences labelled prose or not by the Qwen 4 language model (`qwen/qwen4-35b-a3b`). In
+   cross-validation against those labels it keeps 96% of prose and removes 89% of non-prose. It leaves
+   4,333,667 of the 13,969,659 relations (31%); 1.31 million of those removed scored as prose but sit in
+   "sentences" over 1,500 characters, where the sentence splitter failed. The scorer and its weights are
+   in `build/prose_filter/`.
 
 The continent selector and the minimum-mentions slider are new designs, not copies of the originals.
 The original's example sentences and document lists are not included.

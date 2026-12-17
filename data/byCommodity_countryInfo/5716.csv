@@ -3,72 +3,63 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 49,Cuba,CU,NA,22.000,-79.500,country,1914,120,1,4
 50,Jamaica,JM,NA,18.167,-77.250,country,1914,120,1,2
 52,Africa,,,7.188,21.094,continent,1914,120,1,4
-52,Africa,,,7.188,21.094,continent,1916,120,0,2
+52,Africa,,,7.188,21.094,continent,1916,120,1,2
 75,Ceylon,LK,AS,7.750,80.750,country,1904,120,0,1
 75,Ceylon,LK,AS,7.750,80.750,country,1906,120,0,1
 75,Ceylon,LK,AS,7.750,80.750,country,1910,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1916,120,0,3
+75,Ceylon,LK,AS,7.750,80.750,country,1916,120,1,3
 90,America,US,NA,39.760,-98.500,country,1913,120,1,1
-90,America,US,NA,39.760,-98.500,country,1914,120,0,1
-90,America,US,NA,39.760,-98.500,country,1914,120,1,1
-90,America,US,NA,39.760,-98.500,country,1916,120,0,2
-90,America,US,NA,39.760,-98.500,country,1916,120,1,4
-97,France,FR,EU,46.000,2.000,country,1914,120,0,1
-97,France,FR,EU,46.000,2.000,country,1914,120,1,2
+90,America,US,NA,39.760,-98.500,country,1914,120,1,2
+90,America,US,NA,39.760,-98.500,country,1916,120,1,6
+97,France,FR,EU,46.000,2.000,country,1914,120,1,3
 97,France,FR,EU,46.000,2.000,country,1916,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1914,120,1,1
 323,Malay,FR,EU,48.176,3.342,ppl,1900,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1913,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1914,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1914,120,1,1
-347,United States,US,NA,39.760,-98.500,country,1916,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1916,120,1,3
+347,United States,US,NA,39.760,-98.500,country,1914,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1916,120,1,5
 380,Germany,DE,EU,51.500,10.500,country,1913,120,1,1
-380,Germany,DE,EU,51.500,10.500,country,1914,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1914,120,1,29
+380,Germany,DE,EU,51.500,10.500,country,1914,120,1,30
 383,Peru,PE,SA,-10.000,-75.250,country,1914,120,1,2
-383,Peru,PE,SA,-10.000,-75.250,country,1916,120,0,2
+383,Peru,PE,SA,-10.000,-75.250,country,1916,120,1,2
 401,Brazil,BR,SA,-10.000,-55.000,country,1913,108,0,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1914,120,1,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1916,120,0,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1916,120,1,2
 408,Uruguay,UY,SA,-33.000,-56.000,country,1914,120,1,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,28
 476,Russia,RU,EU,60.000,100.000,country,1913,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1914,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1914,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1916,120,0,3
-476,Russia,RU,EU,60.000,100.000,country,1916,120,1,4
-553,Gold Coast,GH,AF,8.100,-1.200,country,1916,120,0,2
+476,Russia,RU,EU,60.000,100.000,country,1914,120,1,2
+476,Russia,RU,EU,60.000,100.000,country,1916,120,1,7
+553,Gold Coast,GH,AF,8.100,-1.200,country,1916,120,1,2
 554,Labuan,MY,AS,5.277,115.242,ppla,1900,120,0,1
-562,West Africa,TN,AF,35.505,11.062,ppla,1916,120,0,2
-608,Gambia,GM,AF,13.500,-15.500,country,1913,120,0,1
+562,West Africa,TN,AF,35.505,11.062,ppla,1916,120,1,2
+608,Gambia,GM,AF,13.500,-15.500,country,1913,120,1,1
 618,British Honduras,BZ,NA,17.250,-88.750,country,1913,108,0,1
 655,British Guiana,GY,SA,5.000,-59.000,country,1914,120,1,2
 780,Netherlands,NL,EU,52.250,5.750,country,1914,120,1,22
-823,Benin City,NG,AF,6.335,5.627,ppla,1913,120,0,2
+823,Benin City,NG,AF,6.335,5.627,ppla,1913,120,1,2
 840,Trinidad,TT,NA,11.000,-61.000,country,1914,120,1,4
 965,East Africa,TN,AF,35.505,11.062,ppla,1913,108,0,1
 982,Belgium,BE,EU,50.750,4.500,country,1914,120,1,2
-982,Belgium,BE,EU,50.750,4.500,country,1916,120,0,3
-982,Belgium,BE,EU,50.750,4.500,country,1916,120,1,4
-1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1916,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1916,120,1,7
+1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1916,120,1,2
 1116,Bermuda,BM,NA,32.333,-64.750,civil,1914,120,1,2
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1914,120,1,4
 1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1914,120,1,2
 1529,Venezuela,VE,SA,8.000,-66.000,country,1914,120,1,1
-2428,Gambier,US,NA,40.376,-82.397,ppl,1916,120,0,1
+2428,Gambier,US,NA,40.376,-82.397,ppl,1916,120,1,1
 2473,Liberia,LR,AF,6.500,-9.500,country,1907,108,0,1
 2545,Bahia,BR,SA,-12.971,-38.511,ppla,1913,108,0,1
 2590,Argentina,AR,SA,-34.000,-64.000,country,1914,120,1,2
 2719,Dutch Guiana,SR,SA,4.000,-56.000,country,1914,120,1,2
 2935,Canary Islands,ES,EU,28.000,-15.500,civila,1914,120,1,2
 4124,Coomassie,GH,AF,6.688,-1.624,ppla,1911,120,0,3
-4471,Limo,PE,SA,-12.043,-77.028,pplc,1914,120,0,1
+4471,Limo,PE,SA,-12.043,-77.028,pplc,1914,120,1,1
 4471,Limo,PE,SA,-12.043,-77.028,pplc,1918,120,1,1
 4629,Chile,CL,SA,-30.000,-71.000,country,1914,120,1,4
 12759,Johor,MY,AS,1.466,103.758,ppla,1900,120,0,1
 17080,Vera Cruz,BR,SA,-12.633,-41.033,ppl,1898,108,0,2
 27276,Gutta,SK,EU,47.923,17.985,ppl,1916,120,1,1
-28459,Trengganu,MY,AS,5.330,103.141,ppla,1913,120,0,1
-28459,Trengganu,MY,AS,5.330,103.141,ppla,1916,120,0,1
+28459,Trengganu,MY,AS,5.330,103.141,ppla,1913,120,1,1
+28459,Trengganu,MY,AS,5.330,103.141,ppla,1916,120,1,1
 28463,Kuala Kangsar,MY,AS,4.767,100.933,ppl,1899,120,0,1

@@ -1,10 +1,10 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 49,Cuba,CU,NA,22.000,-79.500,country,1892,108,0,1
 50,Jamaica,JM,NA,18.167,-77.250,country,1891,108,0,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1898,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1898,120,1,1
 51,India,IN,AS,22.000,79.000,country,1884,106,0,1
-51,India,IN,AS,22.000,79.000,country,1898,120,0,1
-51,India,IN,AS,22.000,79.000,country,1909,120,0,2
+51,India,IN,AS,22.000,79.000,country,1898,120,1,1
+51,India,IN,AS,22.000,79.000,country,1909,120,1,2
 51,India,IN,AS,22.000,79.000,country,1919,120,0,1
 52,Africa,,,7.188,21.094,continent,1884,106,0,2
 52,Africa,,,7.188,21.094,continent,1894,120,0,2
@@ -13,53 +13,57 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 69,Europe,,,48.691,9.141,continent,1884,106,0,1
 75,Ceylon,LK,AS,7.750,80.750,country,1884,106,0,3
 75,Ceylon,LK,AS,7.750,80.750,country,1890,108,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1898,120,0,2
-75,Ceylon,LK,AS,7.750,80.750,country,1909,120,0,8
+75,Ceylon,LK,AS,7.750,80.750,country,1898,120,1,2
+75,Ceylon,LK,AS,7.750,80.750,country,1909,120,1,8
 235,Bengal,IN,AS,24.000,88.000,civila,1910,120,0,1
-319,Seychelles,SC,AF,-4.583,55.667,country,1909,120,0,8
+319,Seychelles,SC,AF,-4.583,55.667,country,1909,120,1,8
 341,Mauritius,MU,AF,-20.300,57.583,country,1859,108,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1898,120,0,1
-388,Turkey,TR,AS,39.000,35.000,country,1909,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1909,120,0,8
+341,Mauritius,MU,AF,-20.300,57.583,country,1898,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1909,120,1,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1909,120,1,8
 481,Burma,MM,AS,21.000,96.000,country,1911,108,0,1
-553,Gold Coast,GH,AF,8.100,-1.200,country,1909,120,0,26
-558,Lagos,NG,AF,6.453,3.396,ppl,1898,120,0,1
+553,Gold Coast,GH,AF,8.100,-1.200,country,1909,120,1,26
+558,Lagos,NG,AF,6.453,3.396,ppl,1898,120,1,1
 560,Sierra Leone,SL,AF,8.500,-11.500,country,1906,120,0,1
 560,Sierra Leone,SL,AF,8.500,-11.500,country,1908,120,0,2
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1909,120,0,50
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1910,120,0,2
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1909,120,0,18
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1909,120,1,32
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1910,120,0,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1910,120,1,1
 578,Accra,GH,AF,5.556,-0.197,pplc,1891,120,0,1
 615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1894,120,0,2
-655,British Guiana,GY,SA,5.000,-59.000,country,1898,120,0,1
-804,Nigeria,NG,AF,10.000,8.000,country,1909,120,0,10
+655,British Guiana,GY,SA,5.000,-59.000,country,1898,120,1,1
+804,Nigeria,NG,AF,10.000,8.000,country,1909,120,1,10
 804,Nigeria,NG,AF,10.000,8.000,country,1910,120,0,1
 804,Nigeria,NG,AF,10.000,8.000,country,1913,120,0,1
 840,Trinidad,TT,NA,11.000,-61.000,country,1890,108,0,1
-840,Trinidad,TT,NA,11.000,-61.000,country,1898,120,0,1
-921,Sudan,SD,AF,16.000,30.000,country,1909,120,0,6
-921,Sudan,SD,AF,16.000,30.000,country,1909,120,1,6
+840,Trinidad,TT,NA,11.000,-61.000,country,1898,120,1,1
+921,Sudan,SD,AF,16.000,30.000,country,1909,120,0,2
+921,Sudan,SD,AF,16.000,30.000,country,1909,120,1,10
 921,Sudan,SD,AF,16.000,30.000,country,1910,120,0,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1906,120,0,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1906,120,1,1
 965,East Africa,TN,AF,35.505,11.062,ppla,1911,108,0,1
 1109,Dominica,DM,NA,15.500,-61.333,country,1891,108,0,1
 1109,Dominica,DM,NA,15.500,-61.333,country,1892,108,0,1
 1109,Dominica,DM,NA,15.500,-61.333,country,1903,108,0,1
-1114,Barbadoes,BB,NA,13.167,-59.533,country,1898,120,0,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1909,120,0,6
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1909,120,0,8
+1114,Barbadoes,BB,NA,13.167,-59.533,country,1898,120,1,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1909,120,1,6
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1909,120,1,8
 1949,Assam,IN,AS,26.000,93.000,civila,1905,120,0,1
 1949,Assam,IN,AS,26.000,93.000,civila,1909,120,0,2
 2357,Johore,MY,AS,1.466,103.758,ppla,1909,120,0,1
 2434,Montserrat,MS,NA,16.750,-62.200,civil,1892,108,0,1
-2473,Liberia,LR,AF,6.500,-9.500,country,1909,120,0,2
-2548,Abyssinia,ET,AF,9.000,39.500,country,1909,120,0,2
+2473,Liberia,LR,AF,6.500,-9.500,country,1909,120,1,2
+2548,Abyssinia,ET,AF,9.000,39.500,country,1909,120,1,2
 6713,Uganda,UG,AF,1.250,32.500,country,1908,120,0,1
-6713,Uganda,UG,AF,1.250,32.500,country,1909,120,0,4
+6713,Uganda,UG,AF,1.250,32.500,country,1909,120,1,4
 6955,Salisbury,US,NA,40.746,-73.560,ppl,1909,120,0,2
 7057,Rhodesia,ZW,AF,-19.000,29.750,country,1908,120,0,1
-7057,Rhodesia,ZW,AF,-19.000,29.750,country,1909,120,0,22
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1909,120,0,8
+7057,Rhodesia,ZW,AF,-19.000,29.750,country,1909,120,1,14
 7970,Derry,GB,EU,54.998,-7.309,ppl,1905,108,0,1
-12040,Nyasaland,MW,AF,-13.500,34.000,country,1909,120,0,12
+12040,Nyasaland,MW,AF,-13.500,34.000,country,1909,120,0,2
+12040,Nyasaland,MW,AF,-13.500,34.000,country,1909,120,1,10
 12659,Nairobi,KE,AF,-1.283,36.817,pplc,1909,120,0,2
 13364,Anguilla,AI,NA,18.217,-63.050,rgn,1891,108,0,1
 13364,Anguilla,AI,NA,18.217,-63.050,rgn,1892,108,0,1

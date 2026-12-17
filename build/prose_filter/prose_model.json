@@ -1,0 +1,40 @@
+{
+ "features": [
+  "func_share",
+  "verb_any",
+  "digit_share",
+  "nonletter_share",
+  "cap_share",
+  "allcaps_share",
+  "dash_dot_runs",
+  "entity_codes",
+  "num_tokens_share",
+  "short_tok_share",
+  "avg_word_len",
+  "longest_lower_run",
+  "ends_stop",
+  "n_tokens",
+  "length"
+ ],
+ "coef": [
+  4.812093824604424,
+  1.5396349696202756,
+  -2.352065027021148,
+  -7.515880366081458,
+  -6.531906290132412,
+  -11.98416185925879,
+  -3.269856754618928,
+  -1.3024449638374267,
+  -3.98505703802735,
+  -3.294512461208371,
+  -0.2741331843796035,
+  0.6622714470496182,
+  0.6417361204824581,
+  -1.3697986803425846,
+  1.1831685252715998
+ ],
+ "intercept": 3.1272760084576605,
+ "note": "length = min(characters, 3000)/3000; whitespace runs (non-breaking spaces included) collapsed to one space and text cut at 2,500 characters before scoring",
+ "trained_on": "6,133 sentences labelled prose / not prose by qwen/qwen4-35b-a3b on 2026-12-17: 3,368 naming Ceylon, 1,313 random with a commodity and a place, 1,452 random over 900 characters",
+ "cross_validated": "5-fold: prose kept 0.964, non-prose removed 0.893, accuracy 0.935"
+}

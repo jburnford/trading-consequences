@@ -1,10 +1,11 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 52,Africa,,,7.188,21.094,continent,1878,116,1,1
-56,England,GB,EU,52.160,-0.703,civila,1818,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1836,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1909,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1818,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1836,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1836,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1909,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1913,120,0,1
-72,Britain,GB,EU,54.758,-2.695,country,1875,116,0,1
+72,Britain,GB,EU,54.758,-2.695,country,1875,116,1,1
 90,America,US,NA,39.760,-98.500,country,1882,116,1,1
 90,America,US,NA,39.760,-98.500,country,1906,120,1,3
 97,France,FR,EU,46.000,2.000,country,1891,120,0,1
@@ -18,70 +19,64 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 110,China,CN,AS,35.000,105.000,country,1897,116,1,1
 110,China,CN,AS,35.000,105.000,country,1901,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1864,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1866,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1866,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1891,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1916,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1920,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1916,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1920,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1906,120,1,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1891,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1891,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1892,120,1,1
 196,Essex,GB,EU,51.833,0.583,civil,1914,120,0,1
 201,Bristol,GB,EU,51.455,-2.597,ppl,1892,120,1,1
 254,North Sea,US,NA,40.933,-72.414,ppl,1875,120,1,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1818,120,0,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1818,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1818,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1819,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1836,120,0,6
-344,Great Britain,GB,EU,54.758,-2.695,country,1875,116,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1875,116,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1836,120,1,6
+344,Great Britain,GB,EU,54.758,-2.695,country,1875,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1877,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1880,116,1,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1887,116,0,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1887,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1888,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1889,116,1,3
 344,Great Britain,GB,EU,54.758,-2.695,country,1890,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1891,116,1,3
-344,Great Britain,GB,EU,54.758,-2.695,country,1894,116,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1894,116,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1894,116,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1897,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1899,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1891,120,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1899,116,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1900,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1900,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1906,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1875,116,0,3
+347,United States,US,NA,39.760,-98.500,country,1875,116,1,3
 347,United States,US,NA,39.760,-98.500,country,1877,116,1,2
 347,United States,US,NA,39.760,-98.500,country,1878,116,1,6
 347,United States,US,NA,39.760,-98.500,country,1879,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1880,116,1,9
 347,United States,US,NA,39.760,-98.500,country,1881,116,1,3
 347,United States,US,NA,39.760,-98.500,country,1882,116,1,2
-347,United States,US,NA,39.760,-98.500,country,1883,116,0,6
-347,United States,US,NA,39.760,-98.500,country,1884,116,0,3
-347,United States,US,NA,39.760,-98.500,country,1884,116,1,1
-347,United States,US,NA,39.760,-98.500,country,1886,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1886,116,1,1
-347,United States,US,NA,39.760,-98.500,country,1887,116,0,4
-347,United States,US,NA,39.760,-98.500,country,1888,116,0,5
-347,United States,US,NA,39.760,-98.500,country,1888,116,1,2
+347,United States,US,NA,39.760,-98.500,country,1883,116,1,6
+347,United States,US,NA,39.760,-98.500,country,1884,116,1,4
+347,United States,US,NA,39.760,-98.500,country,1886,116,1,2
+347,United States,US,NA,39.760,-98.500,country,1887,116,1,4
+347,United States,US,NA,39.760,-98.500,country,1888,116,1,7
 347,United States,US,NA,39.760,-98.500,country,1889,116,1,4
-347,United States,US,NA,39.760,-98.500,country,1890,116,0,8
-347,United States,US,NA,39.760,-98.500,country,1890,116,1,2
+347,United States,US,NA,39.760,-98.500,country,1890,116,1,10
 347,United States,US,NA,39.760,-98.500,country,1891,116,1,15
 347,United States,US,NA,39.760,-98.500,country,1891,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1892,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1892,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1892,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1892,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1894,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1895,116,1,3
 347,United States,US,NA,39.760,-98.500,country,1897,116,1,2
-347,United States,US,NA,39.760,-98.500,country,1899,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1899,116,1,4
+347,United States,US,NA,39.760,-98.500,country,1899,116,1,5
 347,United States,US,NA,39.760,-98.500,country,1906,120,1,2
-371,Spain,ES,EU,40.000,-4.000,country,1882,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1882,120,1,1
 377,South America,US,NA,39.760,-98.500,country,1878,116,1,1
 380,Germany,DE,EU,51.500,10.500,country,1906,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1909,120,0,2
-388,Turkey,TR,AS,39.000,35.000,country,1916,120,0,1
-394,Lowestoft,GB,EU,52.475,1.752,ppl,1884,120,0,4
+388,Turkey,TR,AS,39.000,35.000,country,1916,120,1,1
+394,Lowestoft,GB,EU,52.475,1.752,ppl,1884,120,1,4
 401,Brazil,BR,SA,-10.000,-55.000,country,1883,116,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1894,120,0,1
 505,Manchester,GB,EU,53.481,-2.237,ppl,1875,120,1,1
@@ -99,10 +94,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 718,Hamburg,DE,EU,53.575,10.015,ppla,1906,120,0,1
 780,Netherlands,NL,EU,52.250,5.750,country,1906,120,1,3
 911,Norfolk,US,NA,36.847,-76.285,ppl,1875,120,1,2
-911,Norfolk,US,NA,36.847,-76.285,ppl,1884,120,0,2
-979,Lancashire,GB,EU,53.833,-2.500,civil,1900,120,0,2
-979,Lancashire,GB,EU,53.833,-2.500,civil,1901,120,0,1
-979,Lancashire,GB,EU,53.833,-2.500,civil,1905,120,0,1
+911,Norfolk,US,NA,36.847,-76.285,ppl,1884,120,1,2
+979,Lancashire,GB,EU,53.833,-2.500,civil,1900,120,1,2
+979,Lancashire,GB,EU,53.833,-2.500,civil,1901,120,1,1
+979,Lancashire,GB,EU,53.833,-2.500,civil,1905,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1891,120,0,1
 982,Belgium,BE,EU,50.750,4.500,country,1906,120,1,1
 1013,Norway,NO,EU,62.000,10.000,country,1891,120,0,1
@@ -113,23 +108,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1904,120,0,2
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1906,120,0,2
 1046,Sen,GB,EU,51.538,0.714,ppl,1907,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1875,116,0,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1875,116,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1877,116,1,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1881,116,1,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1888,116,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1889,116,0,7
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1888,116,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1889,116,1,7
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1890,116,1,6
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1891,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,116,0,2
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,0,5
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,116,1,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1892,120,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1893,116,1,6
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1897,116,1,6
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1899,116,1,10
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1881,116,1,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1882,116,1,8
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1883,116,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1883,116,1,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1883,116,1,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1884,116,1,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1884,118,1,1
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1888,116,1,2
@@ -137,16 +130,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1890,116,1,5
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1891,116,1,6
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1892,116,1,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1893,116,0,4
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,1,4
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1893,116,1,4
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,1,5
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1895,116,1,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1896,116,1,1
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1897,116,1,4
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1899,116,1,9
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1882,116,1,3
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1883,116,0,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1887,116,0,2
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1883,116,1,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1887,116,1,2
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1888,116,1,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1889,116,1,2
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1890,116,1,1
@@ -158,7 +150,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1529,Venezuela,VE,SA,8.000,-66.000,country,1906,120,1,1
 1556,Williamstown,US,NA,39.686,-74.995,ppl,1910,120,0,1
 1596,Quebec,CA,NA,52.000,-71.999,civila,1881,116,1,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1887,116,0,2
+1596,Quebec,CA,NA,52.000,-71.999,civila,1887,116,1,2
 1596,Quebec,CA,NA,52.000,-71.999,civila,1889,116,1,5
 1596,Quebec,CA,NA,52.000,-71.999,civila,1890,116,1,2
 1596,Quebec,CA,NA,52.000,-71.999,civila,1891,116,1,15
@@ -168,20 +160,18 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1893,116,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1897,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1881,116,1,3
-1606,Ontario,CA,NA,49.250,-84.500,civila,1887,116,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1887,116,1,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1888,116,1,3
 1606,Ontario,CA,NA,49.250,-84.500,civila,1890,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,1,15
-1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,0,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,1,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,1,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1895,116,1,3
 1606,Ontario,CA,NA,49.250,-84.500,civila,1897,116,1,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,0,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,1,3
+1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,1,4
 1792,West India,IN,AS,22.000,79.000,country,1906,120,1,5
 1961,Suffolk,GB,EU,52.167,1.000,civil,1875,120,1,1
-1961,Suffolk,GB,EU,52.167,1.000,civil,1884,120,0,3
+1961,Suffolk,GB,EU,52.167,1.000,civil,1884,120,1,3
 1961,Suffolk,GB,EU,52.167,1.000,civil,1914,120,0,1
 2152,Bahamas,BS,NA,25.041,-77.371,country,1906,120,1,3
 2267,Bri,IT,EU,41.118,16.851,ppla,1880,116,1,1
@@ -202,12 +192,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7177,Bremen,DE,EU,53.075,8.808,ppla,1906,120,0,1
 8159,Inde,IN,AS,22.000,79.000,country,1878,116,1,1
 8609,Brunswick,AU,OC,-37.767,144.967,ppl,1882,116,1,1
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1894,116,0,1
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1894,116,1,2
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1894,116,1,3
 8609,Brunswick,AU,OC,-37.767,144.967,ppl,1895,116,1,1
 9025,Damar,YE,AS,14.543,44.405,ppla,1877,116,1,1
 10618,Yarmouth,GB,EU,52.608,1.731,ppl,1875,120,1,5
-10618,Yarmouth,GB,EU,52.608,1.731,ppl,1884,120,0,1
+10618,Yarmouth,GB,EU,52.608,1.731,ppl,1884,120,1,1
 11020,County Of Norfolk,US,NA,36.847,-76.285,ppl,1913,120,0,1
 11934,Co.,US,NA,39.000,-105.501,civila,1869,120,0,1
 12675,Cornwall,GB,EU,50.417,-4.750,civil,1879,120,0,1
@@ -225,15 +214,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 15892,Donegal,IE,EU,54.917,-8.000,civil,1903,120,0,1
 15892,Donegal,IE,EU,54.917,-8.000,civil,1904,120,0,2
 15892,Donegal,IE,EU,54.917,-8.000,civil,1906,120,0,2
-16325,Kerry,IE,EU,52.167,-9.750,civil,1916,120,0,1
-16339,Dundalk,US,NA,39.251,-76.521,ppl,1891,120,0,1
+16325,Kerry,IE,EU,52.167,-9.750,civil,1916,120,1,1
+16339,Dundalk,US,NA,39.251,-76.521,ppl,1891,120,1,1
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1901,120,0,1
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1906,120,0,2
 16381,Mayo,IE,EU,53.900,-9.250,civil,1920,120,1,1
 17179,County Of Devon,GB,EU,50.750,-3.750,civil,1818,120,0,1
 17672,Soa,CM,AF,3.983,11.600,ppl,1901,120,0,1
-17957,Harwich,GB,EU,51.942,1.284,ppl,1884,120,0,1
-21076,Wexford,IE,EU,52.334,-6.458,ppl,1866,120,0,1
+17957,Harwich,GB,EU,51.942,1.284,ppl,1884,120,1,1
+21076,Wexford,IE,EU,52.334,-6.458,ppl,1866,120,1,1
 21076,Wexford,IE,EU,52.334,-6.458,ppl,1888,120,0,1
 26362,County Dublin,IE,EU,53.380,-6.271,civil,1910,120,0,1
 29395,County Donegal,IE,EU,54.917,-8.000,civil,1896,120,0,3
@@ -254,7 +243,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 41068,Ono,US,NA,44.027,-116.963,ppl,1889,120,0,1
 47492,County Of Dublin,IE,EU,53.333,-6.249,pplc,1910,120,0,2
 51790,New Brunswick,US,NA,40.486,-74.452,ppl,1881,116,1,1
-57357,Commer,FR,EU,48.233,-0.617,ppl,1882,120,0,1
+57357,Commer,FR,EU,48.233,-0.617,ppl,1882,120,1,1
 76172,Sea Co,US,NA,47.606,-122.332,ppl,1907,120,0,1
 95755,Dundrum,GB,EU,54.258,-5.845,ppl,1911,120,0,1
 105080,St. Pierre,PM,NA,46.779,-56.177,pplc,1877,116,1,1
@@ -267,7 +256,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 113733,County Of Louth,IE,EU,53.833,-6.500,civil,1904,120,0,1
 113733,County Of Louth,IE,EU,53.833,-6.500,civil,1906,120,0,2
 113733,County Of Louth,IE,EU,53.833,-6.500,civil,1908,120,0,1
-115118,City Of Cork,IE,EU,51.898,-8.471,ppl,1866,120,0,1
+115118,City Of Cork,IE,EU,51.898,-8.471,ppl,1866,120,1,1
 115118,City Of Cork,IE,EU,51.898,-8.471,ppl,1869,120,0,1
 122040,Bridgewater,GB,EU,51.128,-3.004,ppl,1875,120,1,1
 144399,Columbia,US,NA,39.240,-76.839,ppl,1891,116,1,18
@@ -353,7 +342,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 175422,County Meath,IE,EU,53.667,-6.667,civil,1900,120,0,1
 175422,County Meath,IE,EU,53.667,-6.667,civil,1907,120,0,1
 257137,Dublin,US,NA,40.099,-83.114,ppl,1908,120,0,1
-315164,Dee,AU,OC,-42.283,146.617,ppl,1892,120,0,1
+315164,Dee,AU,OC,-42.283,146.617,ppl,1892,120,1,1
 394635,And Provinces,US,NA,34.503,-82.650,ppl,1897,116,1,1
 408051,Ballycotton,IE,EU,51.833,-8.016,ppl,1894,120,0,1
 450512,County Londonderry,GB,EU,54.998,-7.309,ppl,1896,120,0,2
@@ -377,7 +366,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1075838,Ballycottin,IE,EU,51.833,-8.016,ppl,1906,120,0,1
 1075838,Ballycottin,IE,EU,51.833,-8.016,ppl,1907,120,0,1
 1089824,Wells,GB,EU,52.952,0.851,ppl,1875,120,1,2
-1150054,Kangar,MY,AS,6.441,100.199,ppla,1913,120,0,6
-1150054,Kangar,MY,AS,6.441,100.199,ppla,1916,120,0,3
+1150054,Kangar,MY,AS,6.441,100.199,ppla,1913,120,1,6
+1150054,Kangar,MY,AS,6.441,100.199,ppla,1916,120,1,3
 1217490,Comity Of Kerry,IE,EU,52.167,-9.750,civil,1866,120,0,1
 1761081,Dunaj,AT,EU,48.208,16.372,pplc,1894,120,0,1

@@ -30,10 +30,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 191,Surrey,GB,EU,51.250,-0.333,civil,1894,120,1,2
 191,Surrey,GB,EU,51.250,-0.333,civil,1896,120,1,1
 191,Surrey,GB,EU,51.250,-0.333,civil,1897,120,1,1
-196,Essex,GB,EU,51.833,0.583,civil,1895,120,0,1
+196,Essex,GB,EU,51.833,0.583,civil,1895,120,1,1
 196,Essex,GB,EU,51.833,0.583,civil,1900,120,1,1
 201,Bristol,GB,EU,51.455,-2.597,ppl,1836,120,1,1
-202,Hereford,GB,EU,52.057,-2.715,ppl,1895,120,0,1
+202,Hereford,GB,EU,52.057,-2.715,ppl,1895,120,1,1
 202,Hereford,GB,EU,52.057,-2.715,ppl,1897,120,1,1
 202,Hereford,GB,EU,52.057,-2.715,ppl,1900,120,1,1
 206,Chester,GB,EU,53.191,-2.892,ppl,1868,120,1,1
@@ -59,12 +59,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 979,Lancashire,GB,EU,53.833,-2.500,civil,1889,120,1,2
 979,Lancashire,GB,EU,53.833,-2.500,civil,1894,120,1,2
 979,Lancashire,GB,EU,53.833,-2.500,civil,1895,120,1,1
-1206,Somerset,BM,NA,32.293,-64.868,civila,1881,120,0,1
-1206,Somerset,BM,NA,32.293,-64.868,civila,1881,120,1,1
+1206,Somerset,BM,NA,32.293,-64.868,civila,1881,120,1,2
 1206,Somerset,BM,NA,32.293,-64.868,civila,1883,120,1,1
 1206,Somerset,BM,NA,32.293,-64.868,civila,1884,120,1,1
 1206,Somerset,BM,NA,32.293,-64.868,civila,1888,120,1,1
-1206,Somerset,BM,NA,32.293,-64.868,civila,1895,120,0,2
+1206,Somerset,BM,NA,32.293,-64.868,civila,1895,120,1,2
 1206,Somerset,BM,NA,32.293,-64.868,civila,1897,120,1,1
 1328,Worcester,GB,EU,52.189,-2.220,ppl,1889,120,1,1
 1555,Newcastle,GB,EU,54.973,-1.614,ppl,1878,120,1,1
@@ -86,8 +85,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2220,Orkney,GB,EU,58.985,-2.960,ppl,1880,120,1,1
 2220,Orkney,GB,EU,58.985,-2.960,ppl,1883,120,1,1
 2220,Orkney,GB,EU,58.985,-2.960,ppl,1884,120,1,1
-2264,Cheshire,GB,EU,53.167,-2.583,civil,1881,120,0,2
-2490,Bedfordshire,GB,EU,52.000,-0.500,civil,1901,120,0,1
+2264,Cheshire,GB,EU,53.167,-2.583,civil,1881,120,1,2
+2490,Bedfordshire,GB,EU,52.000,-0.500,civil,1901,120,1,1
 2648,Midlothian,US,NA,41.625,-87.718,ppl,1880,120,1,1
 2648,Midlothian,US,NA,41.625,-87.718,ppl,1883,120,1,1
 2648,Midlothian,US,NA,41.625,-87.718,ppl,1884,120,1,1
@@ -95,7 +94,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2951,Devon,GB,EU,50.750,-3.750,civil,1836,120,1,1
 2951,Devon,GB,EU,50.750,-3.750,civil,1868,120,1,1
 2951,Devon,GB,EU,50.750,-3.750,civil,1897,120,1,1
-2951,Devon,GB,EU,50.750,-3.750,civil,1913,120,0,1
+2951,Devon,GB,EU,50.750,-3.750,civil,1913,120,1,1
 3150,Monmouth,GB,EU,51.813,-2.714,ppl,1868,120,1,1
 3150,Monmouth,GB,EU,51.813,-2.714,ppl,1900,120,1,1
 3181,Staffordshire,GB,EU,52.833,-2.000,civil,1880,120,1,1
@@ -104,14 +103,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3181,Staffordshire,GB,EU,52.833,-2.000,civil,1888,120,1,1
 3181,Staffordshire,GB,EU,52.833,-2.000,civil,1889,120,1,1
 3380,Cumberland,US,NA,41.967,-71.433,ppl,1836,120,1,1
-3380,Cumberland,US,NA,41.967,-71.433,ppl,1881,120,0,1
+3380,Cumberland,US,NA,41.967,-71.433,ppl,1881,120,1,1
 3380,Cumberland,US,NA,41.967,-71.433,ppl,1897,120,1,1
-4717,Gloucestershire,GB,EU,51.833,-2.167,civil,1901,120,0,1
+4717,Gloucestershire,GB,EU,51.833,-2.167,civil,1901,120,1,1
 6647,Montgomery,US,NA,32.367,-86.300,ppla,1836,120,1,1
-6647,Montgomery,US,NA,32.367,-86.300,ppla,1895,120,0,1
+6647,Montgomery,US,NA,32.367,-86.300,ppla,1895,120,1,1
 6647,Montgomery,US,NA,32.367,-86.300,ppla,1900,120,1,1
 6905,Kent,GB,EU,51.167,0.667,civil,1868,120,1,1
-7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1895,120,0,1
+7782,Kidderminster,GB,EU,52.388,-2.250,ppl,1895,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1883,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1888,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1894,120,1,1
@@ -125,8 +124,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11325,Hampshire,GB,EU,51.000,-1.250,civil,1881,120,1,1
 11325,Hampshire,GB,EU,51.000,-1.250,civil,1882,120,1,1
 11325,Hampshire,GB,EU,51.000,-1.250,civil,1894,120,1,1
-11325,Hampshire,GB,EU,51.000,-1.250,civil,1901,120,0,1
-11325,Hampshire,GB,EU,51.000,-1.250,civil,1902,120,0,1
+11325,Hampshire,GB,EU,51.000,-1.250,civil,1901,120,1,1
+11325,Hampshire,GB,EU,51.000,-1.250,civil,1902,120,1,1
 11585,Middlesex,US,NA,40.573,-74.493,ppl,1836,120,1,1
 11585,Middlesex,US,NA,40.573,-74.493,ppl,1878,120,1,1
 11585,Middlesex,US,NA,40.573,-74.493,ppl,1879,120,1,1
@@ -143,16 +142,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11659,Pembroke,BM,NA,32.299,-64.793,civila,1884,120,1,1
 11659,Pembroke,BM,NA,32.299,-64.793,civila,1900,120,1,1
 11807,Chester,US,NA,39.850,-75.356,ppl,1836,120,1,1
-11846,Hants,GB,EU,51.000,-1.250,civil,1895,120,0,2
+11846,Hants,GB,EU,51.000,-1.250,civil,1895,120,1,2
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1868,120,1,1
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1888,120,1,1
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1889,120,1,1
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1894,120,1,1
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1895,120,1,1
 12032,Bedford,GB,EU,52.135,-0.466,ppl,1897,120,1,1
-12032,Bedford,GB,EU,52.135,-0.466,ppl,1901,120,0,1
-12032,Bedford,GB,EU,52.135,-0.466,ppl,1902,120,0,1
-12032,Bedford,GB,EU,52.135,-0.466,ppl,1904,120,0,1
+12032,Bedford,GB,EU,52.135,-0.466,ppl,1901,120,1,1
+12032,Bedford,GB,EU,52.135,-0.466,ppl,1902,120,1,1
+12032,Bedford,GB,EU,52.135,-0.466,ppl,1904,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1880,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1883,120,1,1
 12109,Shropshire,GB,EU,52.667,-2.750,civil,1884,120,1,1
@@ -160,9 +159,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1897,120,1,1
 12675,Cornwall,GB,EU,50.417,-4.750,civil,1836,120,1,1
 12675,Cornwall,GB,EU,50.417,-4.750,civil,1868,120,1,1
-12675,Cornwall,GB,EU,50.417,-4.750,civil,1898,120,0,1
+12675,Cornwall,GB,EU,50.417,-4.750,civil,1898,120,1,1
 12675,Cornwall,GB,EU,50.417,-4.750,civil,1900,120,1,1
-12676,Devonshire,GB,EU,50.750,-3.750,civil,1901,120,0,1
+12676,Devonshire,GB,EU,50.750,-3.750,civil,1901,120,1,1
 13056,Rutland,US,NA,43.611,-72.973,ppl,1836,120,1,1
 13056,Rutland,US,NA,43.611,-72.973,ppl,1868,120,1,1
 13056,Rutland,US,NA,43.611,-72.973,ppl,1897,120,1,1
@@ -177,9 +176,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 13670,Aberdeen,US,NA,39.510,-76.164,ppl,1889,120,1,1
 13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1836,120,1,1
 13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1868,120,1,1
-13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1895,120,0,1
+13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1895,120,1,1
 13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1897,120,1,1
-13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1898,120,0,1
+13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1898,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1836,120,1,1
 14225,Huntingdon,GB,EU,52.330,-0.187,ppl,1868,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1878,120,1,1
@@ -189,8 +188,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1883,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1888,120,1,1
 15654,Gloucester,GB,EU,51.866,-2.243,ppl,1894,120,1,1
-15654,Gloucester,GB,EU,51.866,-2.243,ppl,1901,120,0,1
-15654,Gloucester,GB,EU,51.866,-2.243,ppl,1902,120,0,1
+15654,Gloucester,GB,EU,51.866,-2.243,ppl,1901,120,1,1
+15654,Gloucester,GB,EU,51.866,-2.243,ppl,1902,120,1,1
 16777,Tower Hamlets,GB,EU,51.517,-0.050,civil,1881,120,1,1
 16777,Tower Hamlets,GB,EU,51.517,-0.050,civil,1883,120,1,1
 16777,Tower Hamlets,GB,EU,51.517,-0.050,civil,1888,120,1,1
@@ -199,17 +198,17 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17093,East Riding,GB,EU,53.917,-0.500,civil,1889,120,1,2
 17093,East Riding,GB,EU,53.917,-0.500,civil,1894,120,1,1
 17093,East Riding,GB,EU,53.917,-0.500,civil,1900,120,1,1
-17093,East Riding,GB,EU,53.917,-0.500,civil,1904,120,0,1
+17093,East Riding,GB,EU,53.917,-0.500,civil,1904,120,1,1
 17441,Northampton,GB,EU,52.250,-0.883,ppl,1881,120,1,1
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1836,120,1,1
-17445,Denbigh,GB,EU,53.183,-3.417,ppl,1881,120,0,1
-17445,Denbigh,GB,EU,53.183,-3.417,ppl,1895,120,0,2
+17445,Denbigh,GB,EU,53.183,-3.417,ppl,1881,120,1,1
+17445,Denbigh,GB,EU,53.183,-3.417,ppl,1895,120,1,2
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1897,120,1,1
-17445,Denbigh,GB,EU,53.183,-3.417,ppl,1898,120,0,1
+17445,Denbigh,GB,EU,53.183,-3.417,ppl,1898,120,1,1
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1900,120,1,1
 17448,Carnarvon,GB,EU,53.140,-4.261,civil,1836,120,1,1
 17448,Carnarvon,GB,EU,53.140,-4.261,civil,1897,120,1,1
-17448,Carnarvon,GB,EU,53.140,-4.261,civil,1898,120,0,1
+17448,Carnarvon,GB,EU,53.140,-4.261,civil,1898,120,1,1
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1836,120,1,1
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1868,120,1,1
 17595,Lancaster,US,NA,40.038,-76.306,ppl,1897,120,1,1
@@ -248,22 +247,22 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 26125,Stirlingshire,GB,EU,56.115,-4.234,civil,1894,120,1,2
 26125,Stirlingshire,GB,EU,56.115,-4.234,civil,1896,120,1,1
 26125,Stirlingshire,GB,EU,56.115,-4.234,civil,1897,120,1,1
-30134,Stonehouse,GB,EU,51.750,-2.283,ppl,1895,120,0,1
+30134,Stonehouse,GB,EU,51.750,-2.283,ppl,1895,120,1,1
 33649,Forfar,GB,EU,56.643,-2.890,ppl,1889,120,1,1
 37829,Southampton,BM,NA,32.251,-64.856,civila,1897,120,1,1
-42883,Weldon,US,NA,36.427,-77.596,ppl,1895,120,0,1
-44438,Stafford,US,NA,38.422,-77.408,ppl,1913,120,0,1
+42883,Weldon,US,NA,36.427,-77.596,ppl,1895,120,1,1
+44438,Stafford,US,NA,38.422,-77.408,ppl,1913,120,1,1
 44791,Monmouth,US,NA,40.911,-90.647,ppl,1836,120,1,1
 51299,Oxford,US,NA,33.614,-85.835,ppl,1897,120,1,1
 108347,Northumberland,US,NA,44.563,-71.559,ppl,1836,120,1,1
-114628,Claydon,GB,EU,51.936,-0.983,ppl,1895,120,0,1
+114628,Claydon,GB,EU,51.936,-0.983,ppl,1895,120,1,1
 141498,Cheshire,US,NA,41.499,-72.901,ppl,1878,120,1,1
 141498,Cheshire,US,NA,41.499,-72.901,ppl,1883,120,1,1
 141498,Cheshire,US,NA,41.499,-72.901,ppl,1895,120,1,1
 141498,Cheshire,US,NA,41.499,-72.901,ppl,1897,120,1,1
 141960,East Middlesex,US,NA,40.573,-74.493,ppl,1868,120,1,1
 146072,York,GB,EU,54.000,-1.500,civil,1881,120,1,1
-146072,York,GB,EU,54.000,-1.500,civil,1904,120,0,1
+146072,York,GB,EU,54.000,-1.500,civil,1904,120,1,1
 153816,Wigtown,GB,EU,54.868,-4.445,ppl,1880,120,1,1
 153816,Wigtown,GB,EU,54.868,-4.445,ppl,1883,120,1,1
 153816,Wigtown,GB,EU,54.868,-4.445,ppl,1884,120,1,1

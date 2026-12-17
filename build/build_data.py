@@ -31,7 +31,7 @@ for r in tsv("locations.tsv"):
 with open(os.path.join(DATA, "allCommodityLocationCounts_byYear.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["year", "collection", "table", "count"])
-    for yr, coll, tab, n in tsv("totals_by_year_coll_table.tsv"):
+    for yr, coll, tab, n in tsv("totals_by_year_coll_prose.tsv"):
         if yr:
             w.writerow([yr, coll, tab, n])
 
@@ -55,10 +55,10 @@ with open(os.path.join(DATA, "commodities.csv"), "w", encoding="utf-8", newline=
         w.writerow([cid, text, url, t] + list(xw.get(cid, ("", "", "", ""))))
 
 HEAD = ["loID", "location", "country", "continent", "lat", "lon", "feature", "year", "collection", "table", "count"]
-# table = 1 when the sentence is table-like: at least 25% of its characters are not letters or
-# spaces, or it names 20 or more distinct places (fixes.relation_sentence_class.table_like)
+# table = 1 when the sentence is not prose-like: it scores under 0.5 on the prose test
+# (build/prose_filter/) or is longer than 1,500 characters (fixes.relation_prose.prose_like)
 cur, out, fh, nfiles, nrows = None, None, None, 0, 0
-for cid, lid, yr, coll, tab, n in tsv("rows_coll_table.tsv"):
+for cid, lid, yr, coll, tab, n in tsv("rows_coll_prose.tsv"):
     if cid != cur:
         if fh:
             fh.close()

@@ -1,111 +1,97 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 49,Cuba,CU,NA,22.000,-79.500,country,1862,120,1,2
-49,Cuba,CU,NA,22.000,-79.500,country,1863,120,0,5
-49,Cuba,CU,NA,22.000,-79.500,country,1865,120,0,2
-49,Cuba,CU,NA,22.000,-79.500,country,1866,120,0,1
-49,Cuba,CU,NA,22.000,-79.500,country,1867,120,0,2
-49,Cuba,CU,NA,22.000,-79.500,country,1868,120,0,1
-49,Cuba,CU,NA,22.000,-79.500,country,1868,120,1,1
+49,Cuba,CU,NA,22.000,-79.500,country,1863,120,1,5
+49,Cuba,CU,NA,22.000,-79.500,country,1865,120,1,2
+49,Cuba,CU,NA,22.000,-79.500,country,1866,120,1,1
+49,Cuba,CU,NA,22.000,-79.500,country,1867,120,1,2
+49,Cuba,CU,NA,22.000,-79.500,country,1868,120,1,2
 49,Cuba,CU,NA,22.000,-79.500,country,1869,120,1,1
-49,Cuba,CU,NA,22.000,-79.500,country,1870,120,0,1
+49,Cuba,CU,NA,22.000,-79.500,country,1870,120,1,1
 61,Egypt,EG,AF,27.000,30.000,country,1862,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1863,120,0,1
-61,Egypt,EG,AF,27.000,30.000,country,1865,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1867,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1867,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1868,120,0,1
-61,Egypt,EG,AF,27.000,30.000,country,1868,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1863,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1865,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1867,120,1,3
+61,Egypt,EG,AF,27.000,30.000,country,1868,120,1,2
 61,Egypt,EG,AF,27.000,30.000,country,1869,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1870,120,0,1
-90,America,US,NA,39.760,-98.500,country,1863,120,0,1
-90,America,US,NA,39.760,-98.500,country,1865,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1864,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1866,120,0,1
+61,Egypt,EG,AF,27.000,30.000,country,1870,120,1,1
+90,America,US,NA,39.760,-98.500,country,1863,120,1,1
+90,America,US,NA,39.760,-98.500,country,1865,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1864,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1866,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1858,120,1,2
-347,United States,US,NA,39.760,-98.500,country,1860,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1860,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1862,120,1,4
-347,United States,US,NA,39.760,-98.500,country,1863,120,0,19
-347,United States,US,NA,39.760,-98.500,country,1864,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1865,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1866,120,0,8
-347,United States,US,NA,39.760,-98.500,country,1867,120,0,8
-347,United States,US,NA,39.760,-98.500,country,1868,120,0,6
-347,United States,US,NA,39.760,-98.500,country,1868,120,1,3
+347,United States,US,NA,39.760,-98.500,country,1863,120,1,19
+347,United States,US,NA,39.760,-98.500,country,1864,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1865,120,1,5
+347,United States,US,NA,39.760,-98.500,country,1866,120,1,8
+347,United States,US,NA,39.760,-98.500,country,1867,120,1,8
+347,United States,US,NA,39.760,-98.500,country,1868,120,1,9
 347,United States,US,NA,39.760,-98.500,country,1869,120,1,3
-347,United States,US,NA,39.760,-98.500,country,1870,120,0,6
+347,United States,US,NA,39.760,-98.500,country,1870,120,1,6
 371,Spain,ES,EU,40.000,-4.000,country,1862,120,1,1
-371,Spain,ES,EU,40.000,-4.000,country,1863,120,0,3
-373,Australia,AU,OC,-25.000,135.000,country,1860,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1863,120,1,3
+373,Australia,AU,OC,-25.000,135.000,country,1860,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1862,120,1,3
-373,Australia,AU,OC,-25.000,135.000,country,1863,120,0,11
-373,Australia,AU,OC,-25.000,135.000,country,1865,120,0,5
-373,Australia,AU,OC,-25.000,135.000,country,1866,120,0,4
-373,Australia,AU,OC,-25.000,135.000,country,1867,120,0,5
-373,Australia,AU,OC,-25.000,135.000,country,1868,120,0,4
-373,Australia,AU,OC,-25.000,135.000,country,1868,120,1,2
-373,Australia,AU,OC,-25.000,135.000,country,1869,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1869,120,1,2
-373,Australia,AU,OC,-25.000,135.000,country,1870,120,0,4
-401,Brazil,BR,SA,-10.000,-55.000,country,1860,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1863,120,1,11
+373,Australia,AU,OC,-25.000,135.000,country,1865,120,1,5
+373,Australia,AU,OC,-25.000,135.000,country,1866,120,1,4
+373,Australia,AU,OC,-25.000,135.000,country,1867,120,1,5
+373,Australia,AU,OC,-25.000,135.000,country,1868,120,1,6
+373,Australia,AU,OC,-25.000,135.000,country,1869,120,1,3
+373,Australia,AU,OC,-25.000,135.000,country,1870,120,1,4
+401,Brazil,BR,SA,-10.000,-55.000,country,1860,120,1,1
 401,Brazil,BR,SA,-10.000,-55.000,country,1862,120,1,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,0,10
-401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,0,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,0,4
-401,Brazil,BR,SA,-10.000,-55.000,country,1867,120,0,3
-401,Brazil,BR,SA,-10.000,-55.000,country,1868,120,0,3
-401,Brazil,BR,SA,-10.000,-55.000,country,1868,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1869,120,0,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1869,120,1,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1870,120,0,4
+401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,1,10
+401,Brazil,BR,SA,-10.000,-55.000,country,1865,120,1,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1866,120,1,4
+401,Brazil,BR,SA,-10.000,-55.000,country,1867,120,1,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1868,120,1,4
+401,Brazil,BR,SA,-10.000,-55.000,country,1869,120,1,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1870,120,1,4
 413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1862,120,1,2
-413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1863,120,0,5
-476,Russia,RU,EU,60.000,100.000,country,1860,120,0,1
+413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1863,120,1,5
+476,Russia,RU,EU,60.000,100.000,country,1860,120,1,1
 476,Russia,RU,EU,60.000,100.000,country,1862,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1863,120,0,3
+476,Russia,RU,EU,60.000,100.000,country,1863,120,1,3
 521,South Africa,ZA,AF,-29.000,24.000,country,1862,120,1,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1863,120,0,5
-521,South Africa,ZA,AF,-29.000,24.000,country,1865,120,0,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1868,120,0,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1863,120,1,5
+521,South Africa,ZA,AF,-29.000,24.000,country,1865,120,1,2
+521,South Africa,ZA,AF,-29.000,24.000,country,1868,120,1,1
 521,South Africa,ZA,AF,-29.000,24.000,country,1869,120,1,1
-521,South Africa,ZA,AF,-29.000,24.000,country,1870,120,0,1
-709,Naples,IT,EU,40.883,14.417,civil,1860,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1860,120,0,1
-1555,Newcastle,GB,EU,54.973,-1.614,ppl,1869,120,0,1
-1643,Sicily,IT,EU,37.750,14.250,civila,1860,120,0,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1870,120,1,1
+709,Naples,IT,EU,40.883,14.417,civil,1860,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1860,120,1,1
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1869,120,1,1
+1643,Sicily,IT,EU,37.750,14.250,civila,1860,120,1,1
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1862,120,1,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1863,120,0,3
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1865,120,0,2
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1866,120,0,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1867,120,0,2
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1868,120,0,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1868,120,1,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1863,120,1,3
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1865,120,1,2
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1866,120,1,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1867,120,1,2
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1868,120,1,2
 1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1869,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1860,120,0,1
+2169,North America,US,NA,39.760,-98.500,country,1860,120,1,1
 2169,North America,US,NA,39.760,-98.500,country,1862,120,1,3
-2169,North America,US,NA,39.760,-98.500,country,1863,120,0,11
-2169,North America,US,NA,39.760,-98.500,country,1865,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1866,120,0,5
-2169,North America,US,NA,39.760,-98.500,country,1867,120,0,5
-2169,North America,US,NA,39.760,-98.500,country,1868,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1868,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1869,120,0,1
-2169,North America,US,NA,39.760,-98.500,country,1869,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1870,120,0,4
-3115,Tuscany,IT,EU,43.417,11.000,civila,1860,120,0,1
-3115,Tuscany,IT,EU,43.417,11.000,civila,1866,120,0,1
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1867,120,0,1
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1869,120,0,1
+2169,North America,US,NA,39.760,-98.500,country,1863,120,1,11
+2169,North America,US,NA,39.760,-98.500,country,1865,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1866,120,1,5
+2169,North America,US,NA,39.760,-98.500,country,1867,120,1,5
+2169,North America,US,NA,39.760,-98.500,country,1868,120,1,6
+2169,North America,US,NA,39.760,-98.500,country,1869,120,1,3
+2169,North America,US,NA,39.760,-98.500,country,1870,120,1,4
+3115,Tuscany,IT,EU,43.417,11.000,civila,1860,120,1,1
+3115,Tuscany,IT,EU,43.417,11.000,civila,1866,120,1,1
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1867,120,1,1
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1869,120,1,1
 3236,Hanover,DE,EU,52.371,9.733,ppla,1862,120,1,1
-3236,Hanover,DE,EU,52.371,9.733,ppla,1863,120,0,5
-3236,Hanover,DE,EU,52.371,9.733,ppla,1865,120,0,3
-3236,Hanover,DE,EU,52.371,9.733,ppla,1866,120,0,4
-3236,Hanover,DE,EU,52.371,9.733,ppla,1867,120,0,2
-3236,Hanover,DE,EU,52.371,9.733,ppla,1867,120,1,1
-3236,Hanover,DE,EU,52.371,9.733,ppla,1868,120,0,3
-3236,Hanover,DE,EU,52.371,9.733,ppla,1868,120,1,1
+3236,Hanover,DE,EU,52.371,9.733,ppla,1863,120,1,5
+3236,Hanover,DE,EU,52.371,9.733,ppla,1865,120,1,3
+3236,Hanover,DE,EU,52.371,9.733,ppla,1866,120,1,4
+3236,Hanover,DE,EU,52.371,9.733,ppla,1867,120,1,3
+3236,Hanover,DE,EU,52.371,9.733,ppla,1868,120,1,4
 3236,Hanover,DE,EU,52.371,9.733,ppla,1869,120,1,1
-122051,Ore,US,NA,44.000,-120.501,civila,1863,120,0,1
-122051,Ore,US,NA,44.000,-120.501,civila,1863,120,1,1
-581453,V,MR,AF,17.631,-13.410,civila,1866,120,0,1
+122051,Ore,US,NA,44.000,-120.501,civila,1863,120,1,2
+581453,V,MR,AF,17.631,-13.410,civila,1866,120,1,1
 581453,V,MR,AF,17.631,-13.410,civila,1867,120,1,1
-581453,V,MR,AF,17.631,-13.410,civila,1868,120,0,1
+581453,V,MR,AF,17.631,-13.410,civila,1868,120,1,1

@@ -1,97 +1,115 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 56,England,GB,EU,52.160,-0.703,civila,1835,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1882,118,0,1
-56,England,GB,EU,52.160,-0.703,civila,1908,120,0,11
-56,England,GB,EU,52.160,-0.703,civila,1913,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1882,118,1,1
+56,England,GB,EU,52.160,-0.703,civila,1908,120,0,10
+56,England,GB,EU,52.160,-0.703,civila,1908,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1913,120,1,1
 72,Britain,GB,EU,54.758,-2.695,country,1850,116,0,1
-90,America,US,NA,39.760,-98.500,country,1850,116,0,3
-90,America,US,NA,39.760,-98.500,country,1856,116,0,1
-90,America,US,NA,39.760,-98.500,country,1858,116,0,5
+90,America,US,NA,39.760,-98.500,country,1850,116,0,1
+90,America,US,NA,39.760,-98.500,country,1850,116,1,2
+90,America,US,NA,39.760,-98.500,country,1856,116,1,1
+90,America,US,NA,39.760,-98.500,country,1858,116,0,4
+90,America,US,NA,39.760,-98.500,country,1858,116,1,1
 90,America,US,NA,39.760,-98.500,country,1861,118,0,1
 90,America,US,NA,39.760,-98.500,country,1874,118,0,1
-90,America,US,NA,39.760,-98.500,country,1883,116,0,9
-90,America,US,NA,39.760,-98.500,country,1884,116,0,17
-90,America,US,NA,39.760,-98.500,country,1884,116,1,2
-90,America,US,NA,39.760,-98.500,country,1890,116,0,7
-90,America,US,NA,39.760,-98.500,country,1891,116,0,1
-90,America,US,NA,39.760,-98.500,country,1893,110,0,1
+90,America,US,NA,39.760,-98.500,country,1883,116,0,8
+90,America,US,NA,39.760,-98.500,country,1883,116,1,1
+90,America,US,NA,39.760,-98.500,country,1884,116,0,10
+90,America,US,NA,39.760,-98.500,country,1884,116,1,9
+90,America,US,NA,39.760,-98.500,country,1890,116,0,5
+90,America,US,NA,39.760,-98.500,country,1890,116,1,2
+90,America,US,NA,39.760,-98.500,country,1891,116,1,1
+90,America,US,NA,39.760,-98.500,country,1893,110,1,1
 90,America,US,NA,39.760,-98.500,country,1916,116,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1907,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1911,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1911,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1918,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1907,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1911,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1918,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1835,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1835,120,0,7
-112,Ireland,IE,EU,53.000,-8.000,country,1850,116,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1835,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1835,120,1,5
+112,Ireland,IE,EU,53.000,-8.000,country,1850,116,1,1
 112,Ireland,IE,EU,53.000,-8.000,country,1863,116,0,1
 112,Ireland,IE,EU,53.000,-8.000,country,1865,120,0,1
-114,Stafford,GB,EU,52.805,-2.116,ppl,1899,120,0,1
+114,Stafford,GB,EU,52.805,-2.116,ppl,1899,120,1,1
 128,Rome,IT,EU,41.895,12.484,pplc,1893,110,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1835,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1865,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1835,120,0,31
-344,Great Britain,GB,EU,54.758,-2.695,country,1880,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1865,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1835,120,0,19
+344,Great Britain,GB,EU,54.758,-2.695,country,1835,120,1,12
+344,Great Britain,GB,EU,54.758,-2.695,country,1880,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1884,116,0,1
 345,Upper Canada,CA,NA,49.250,-84.500,civila,1858,116,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1850,116,0,23
 346,Canada,CA,NA,60.109,-113.643,country,1851,116,0,2
 346,Canada,CA,NA,60.109,-113.643,country,1858,116,0,3
-346,Canada,CA,NA,60.109,-113.643,country,1859,116,0,6
+346,Canada,CA,NA,60.109,-113.643,country,1859,116,0,5
+346,Canada,CA,NA,60.109,-113.643,country,1859,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1874,118,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1883,116,0,4
+346,Canada,CA,NA,60.109,-113.643,country,1883,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1883,116,1,3
 347,United States,US,NA,39.760,-98.500,country,1884,116,1,1
-372,North America,,,46.073,-100.547,continent,1850,116,0,4
-372,North America,,,46.073,-100.547,continent,1851,116,0,6
-372,North America,,,46.073,-100.547,continent,1853,116,0,16
+372,North America,,,46.073,-100.547,continent,1850,116,0,1
+372,North America,,,46.073,-100.547,continent,1850,116,1,3
+372,North America,,,46.073,-100.547,continent,1851,116,0,4
+372,North America,,,46.073,-100.547,continent,1851,116,1,2
+372,North America,,,46.073,-100.547,continent,1853,116,0,15
+372,North America,,,46.073,-100.547,continent,1853,116,1,1
 372,North America,,,46.073,-100.547,continent,1854,116,0,4
-372,North America,,,46.073,-100.547,continent,1855,116,0,1
-372,North America,,,46.073,-100.547,continent,1856,116,0,6
-372,North America,,,46.073,-100.547,continent,1857,116,0,6
-372,North America,,,46.073,-100.547,continent,1858,116,0,12
+372,North America,,,46.073,-100.547,continent,1855,116,1,1
+372,North America,,,46.073,-100.547,continent,1856,116,0,4
+372,North America,,,46.073,-100.547,continent,1856,116,1,2
+372,North America,,,46.073,-100.547,continent,1857,116,0,5
+372,North America,,,46.073,-100.547,continent,1857,116,1,1
+372,North America,,,46.073,-100.547,continent,1858,116,0,10
+372,North America,,,46.073,-100.547,continent,1858,116,1,2
 372,North America,,,46.073,-100.547,continent,1873,118,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,0,1
-467,Nottingham,GB,EU,52.954,-1.150,ppl,1899,120,0,1
+467,Nottingham,GB,EU,52.954,-1.150,ppl,1899,120,1,1
 474,Hastings,GB,EU,50.855,0.573,ppl,1884,116,0,2
 504,Florence,US,NA,39.734,-74.918,ppl,1858,116,0,1
 505,Manchester,GB,EU,53.481,-2.237,ppl,1835,120,0,1
 515,Notre Dame,MU,AF,-20.141,57.553,ppl,1859,116,0,1
 607,New South Wales,AU,OC,-33.000,146.000,civila,1835,120,0,1
 630,Sheffield,GB,EU,53.383,-1.466,ppl,1863,120,1,1
-630,Sheffield,GB,EU,53.383,-1.466,ppl,1877,120,0,1
-1030,Birmingham,GB,EU,52.481,-1.900,ppl,1880,120,0,1
+630,Sheffield,GB,EU,53.383,-1.466,ppl,1877,120,1,1
+1030,Birmingham,GB,EU,52.481,-1.900,ppl,1880,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1835,120,0,5
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1874,120,0,2
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1850,116,0,35
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1851,116,0,5
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1853,116,0,18
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1874,120,1,2
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1850,116,0,25
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1850,116,1,10
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1851,116,0,4
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1851,116,1,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1853,116,0,16
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1853,116,1,2
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1854,116,0,13
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1857,116,0,5
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1857,116,0,4
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1857,116,1,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1884,116,0,1
 1596,Quebec,CA,NA,52.000,-71.999,civila,1884,116,1,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1884,116,0,1
 1600,Manitoba,CA,NA,55.000,-97.000,civila,1884,116,1,2
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1884,116,1,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1873,118,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1873,118,1,1
 1606,Ontario,CA,NA,49.250,-84.500,civila,1874,118,0,2
 1606,Ontario,CA,NA,49.250,-84.500,civila,1878,115,0,8
 1606,Ontario,CA,NA,49.250,-84.500,civila,1882,116,0,4
 1606,Ontario,CA,NA,49.250,-84.500,civila,1883,116,0,4
-1606,Ontario,CA,NA,49.250,-84.500,civila,1884,116,0,4
-1606,Ontario,CA,NA,49.250,-84.500,civila,1884,116,1,3
+1606,Ontario,CA,NA,49.250,-84.500,civila,1884,116,0,3
+1606,Ontario,CA,NA,49.250,-84.500,civila,1884,116,1,4
 1606,Ontario,CA,NA,49.250,-84.500,civila,1892,116,0,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1873,118,0,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1873,118,1,1
 1607,Toronto,CA,NA,43.700,-79.416,ppla,1886,116,0,1
 1769,Malta,MT,EU,35.917,14.433,country,1835,120,0,3
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1859,116,0,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1877,120,0,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1878,120,0,1
-2037,Dis,CG,AF,-4.198,12.667,ppla,1877,120,0,1
-2037,Dis,CG,AF,-4.198,12.667,ppla,1914,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1877,120,1,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1878,120,1,1
+2037,Dis,CG,AF,-4.198,12.667,ppla,1877,120,1,1
+2037,Dis,CG,AF,-4.198,12.667,ppla,1914,120,1,1
 2141,Kingston,JM,NA,17.997,-76.794,pplc,1884,116,1,2
 2169,North America,US,NA,39.760,-98.500,country,1859,116,0,1
-2485,Province Of Ontario,CA,NA,49.250,-84.500,civila,1874,116,0,1
+2485,Province Of Ontario,CA,NA,49.250,-84.500,civila,1874,116,1,1
 2485,Province Of Ontario,CA,NA,49.250,-84.500,civila,1884,116,0,1
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1854,116,0,1
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1854,116,1,1
 3233,Albion,MU,AF,-20.212,57.401,ppl,1858,116,0,1
 3382,Perth,AU,OC,-31.952,115.861,ppla,1858,116,0,1
 4685,Guelph,CA,NA,43.546,-80.256,ppl,1859,116,0,1
@@ -99,22 +117,24 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 6838,York,CA,NA,44.000,-79.466,civil,1884,116,0,1
 7211,Niagara,CA,NA,43.217,-79.116,rgn,1870,118,0,1
 7211,Niagara,CA,NA,43.217,-79.116,rgn,1884,116,1,1
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1873,118,0,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1873,118,1,1
 7484,Orange County,US,NA,33.677,-117.776,civil,1884,116,0,1
 7970,Derry,GB,EU,54.998,-7.309,ppl,1893,110,0,2
 8779,Baud,FR,EU,47.875,-3.018,ppl,1870,118,0,1
-9519,Blackwood,GB,EU,51.668,-3.208,ppl,1865,120,0,1
+9519,Blackwood,GB,EU,51.668,-3.208,ppl,1865,120,1,1
 9820,Prescott,GB,EU,53.429,-2.800,ppl,1858,116,0,1
 9820,Prescott,GB,EU,53.429,-2.800,ppl,1870,118,0,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1867,120,0,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1867,120,1,1
 10952,Chambly,CA,NA,45.450,-73.282,ppl,1884,116,1,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1871,118,0,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1871,118,1,1
 11017,Belleville,CA,NA,44.167,-77.383,ppl,1890,116,0,1
 11354,City Of Quebec,CA,NA,52.000,-71.999,civila,1859,116,0,1
 11421,Sarnia,CA,NA,42.979,-82.404,ppl,1884,116,1,1
-11432,Saint John,CA,NA,45.273,-66.068,ppl,1850,116,0,12
+11432,Saint John,CA,NA,45.273,-66.068,ppl,1850,116,0,5
+11432,Saint John,CA,NA,45.273,-66.068,ppl,1850,116,1,7
 11432,Saint John,CA,NA,45.273,-66.068,ppl,1851,116,0,1
-11432,Saint John,CA,NA,45.273,-66.068,ppl,1853,116,0,3
+11432,Saint John,CA,NA,45.273,-66.068,ppl,1853,116,0,1
+11432,Saint John,CA,NA,45.273,-66.068,ppl,1853,116,1,2
 11432,Saint John,CA,NA,45.273,-66.068,ppl,1857,116,0,2
 11585,Middlesex,US,NA,40.573,-74.493,ppl,1884,116,0,1
 11647,Calgary,CA,NA,51.050,-114.085,ppl,1884,116,1,3
@@ -124,79 +144,85 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1859,116,0,1
 12984,County Of Middlesex,US,NA,40.573,-74.493,ppl,1884,116,0,1
 12995,Parish Of Portland,JM,NA,18.133,-76.533,civila,1850,116,0,1
-12995,Parish Of Portland,JM,NA,18.133,-76.533,civila,1853,116,0,2
+12995,Parish Of Portland,JM,NA,18.133,-76.533,civila,1853,116,0,1
+12995,Parish Of Portland,JM,NA,18.133,-76.533,civila,1853,116,1,1
 14281,Thorold,CA,NA,43.117,-79.200,ppl,1858,116,0,1
-16277,Saint Mark,GD,NA,12.183,-61.683,civila,1853,116,0,1
+16277,Saint Mark,GD,NA,12.183,-61.683,civila,1853,116,1,1
 16562,City Of Toronto,CA,NA,43.700,-79.416,ppla,1858,116,0,2
-17050,Bene,BJ,AF,9.500,2.250,country,1889,120,0,1
-17311,Leyland,GB,EU,53.698,-2.688,ppl,1913,120,0,1
-17501,Beaufort,US,NA,34.718,-76.664,ppl,1865,120,0,1
+17050,Bene,BJ,AF,9.500,2.250,country,1889,120,1,1
+17311,Leyland,GB,EU,53.698,-2.688,ppl,1913,120,1,1
+17501,Beaufort,US,NA,34.718,-76.664,ppl,1865,120,1,1
 19294,Magog,CA,NA,45.267,-72.149,ppl,1884,116,1,1
-22016,Ark,US,NA,34.750,-92.500,civila,1865,120,0,1
-22490,York County,GB,EU,54.000,-1.500,civil,1854,116,0,3
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1878,120,0,2
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1911,120,0,1
+22016,Ark,US,NA,34.750,-92.500,civila,1865,120,1,1
+22490,York County,GB,EU,54.000,-1.500,civil,1854,116,1,3
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1878,120,1,2
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1911,120,1,1
 23661,Parish Of Lancaster,GB,EU,53.833,-2.500,civil,1850,116,0,1
 23661,Parish Of Lancaster,GB,EU,53.833,-2.500,civil,1854,116,0,1
 27280,Loch Lomond,US,NA,38.786,-77.478,ppl,1853,116,0,1
-28169,Keswick,AU,OC,-34.933,138.567,ppl,1854,116,0,1
-29810,Haviland,US,NA,41.767,-73.902,ppl,1874,116,0,1
+28169,Keswick,AU,OC,-34.933,138.567,ppl,1854,116,1,1
+29810,Haviland,US,NA,41.767,-73.902,ppl,1874,116,1,1
 31616,Alberta,CA,NA,52.283,-117.469,civila,1884,116,1,1
 32478,City Of Hamilton,BM,NA,32.342,-64.728,civila,1858,116,0,1
 32478,City Of Hamilton,BM,NA,32.342,-64.728,civila,1884,116,0,1
 32486,Belleville,US,NA,40.794,-74.150,ppl,1874,118,0,1
 32958,Province Of Quebec,CA,NA,52.000,-71.999,civila,1894,116,0,1
-33238,County Of York,GB,EU,54.000,-1.500,civil,1850,116,0,6
+33238,County Of York,GB,EU,54.000,-1.500,civil,1850,116,0,5
+33238,County Of York,GB,EU,54.000,-1.500,civil,1850,116,1,1
 33238,County Of York,GB,EU,54.000,-1.500,civil,1851,116,0,4
 33238,County Of York,GB,EU,54.000,-1.500,civil,1853,116,0,2
 33238,County Of York,GB,EU,54.000,-1.500,civil,1854,116,0,5
-33238,County Of York,GB,EU,54.000,-1.500,civil,1884,116,0,8
+33238,County Of York,GB,EU,54.000,-1.500,civil,1884,116,1,8
 33268,Goderich,CA,NA,43.750,-81.716,ppl,1890,116,0,1
 33386,Shefford,GB,EU,52.039,-0.334,ppl,1884,116,1,1
 33395,County Of Gloucester,GB,EU,51.866,-2.243,ppl,1851,116,0,1
 34312,County Of Bruce,US,NA,33.992,-89.349,ppl,1859,116,0,1
-34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1850,116,0,3
+34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1850,116,0,2
+34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1850,116,1,1
 34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1853,116,0,1
-34363,North Lanark,GB,EU,55.674,-3.782,ppl,1859,116,0,4
-35368,West Toronto,CA,NA,43.700,-79.416,ppla,1886,116,0,17
-35588,Bellerose,US,NA,40.724,-73.715,ppl,1874,116,0,1
+34363,North Lanark,GB,EU,55.674,-3.782,ppl,1859,116,0,2
+34363,North Lanark,GB,EU,55.674,-3.782,ppl,1859,116,1,2
+35368,West Toronto,CA,NA,43.700,-79.416,ppla,1886,116,0,16
+35368,West Toronto,CA,NA,43.700,-79.416,ppla,1886,116,1,1
+35588,Bellerose,US,NA,40.724,-73.715,ppl,1874,116,1,1
 35602,County Of Down,GB,EU,54.333,-5.750,civil,1825,120,0,2
 39956,District Of Quebec,CA,NA,52.000,-71.999,civila,1858,116,0,1
-40739,Queensbury,GB,EU,53.767,-1.917,ppl,1854,116,0,1
+40739,Queensbury,GB,EU,53.767,-1.917,ppl,1854,116,1,1
 41589,Falkirk,GB,EU,55.999,-3.787,ppl,1911,120,1,1
 51790,New Brunswick,US,NA,40.486,-74.452,ppl,1859,116,0,1
 51969,Augustin,RO,EU,46.046,25.553,ppl,1858,116,0,1
 55494,Middlesex County,US,NA,42.486,-71.392,civil,1884,116,0,1
 74102,Island Of Malta,MT,EU,35.917,14.433,rgn,1835,120,0,2
-105328,Panet,RO,EU,46.555,24.470,ppl,1874,116,0,1
+105328,Panet,RO,EU,46.555,24.470,ppl,1874,116,1,1
 105339,County Of Napierville,CA,NA,45.186,-73.405,ppl,1858,116,0,1
 105520,County Of Terrebonne,CA,NA,45.700,-73.647,ppl,1858,116,0,2
 105535,Parish Of Terrebonne,CA,NA,45.700,-73.647,ppl,1858,116,0,1
 106266,Cranbourne,AU,OC,-38.100,145.283,ppl,1886,116,0,1
-107832,Parish Of Madawaska,US,NA,46.884,-67.947,ppl,1850,116,0,1
+107832,Parish Of Madawaska,US,NA,46.884,-67.947,ppl,1850,116,1,1
 107955,Napanee,CA,NA,44.250,-76.949,ppl,1884,116,1,1
-108601,Ottawa City,CA,NA,45.411,-75.698,pplc,1883,116,0,2
+108601,Ottawa City,CA,NA,45.411,-75.698,pplc,1883,116,1,2
 108832,Oshawa,CA,NA,43.900,-78.850,ppl,1858,116,0,1
 112117,City Of Guelph,CA,NA,43.546,-80.256,ppl,1884,116,1,1
 113669,City Of St. Catharines,CA,NA,43.171,-79.243,ppl,1884,116,1,1
-114574,Hastings,NZ,OC,-39.638,176.849,ppl,1883,116,0,5
+114574,Hastings,NZ,OC,-39.638,176.849,ppl,1883,116,1,5
 114808,Oakville,CA,NA,43.450,-79.683,ppl,1858,116,0,1
 117991,Gore,CA,NA,45.767,-74.249,ppl,1858,116,0,2
 118107,Wardsville,US,NA,38.489,-92.174,ppl,1858,116,0,1
-118399,City Of Fredericton,CA,NA,45.945,-66.666,ppla,1850,116,0,1
+118399,City Of Fredericton,CA,NA,45.945,-66.666,ppla,1850,116,1,1
 118399,City Of Fredericton,CA,NA,45.945,-66.666,ppla,1851,116,0,3
 118399,City Of Fredericton,CA,NA,45.945,-66.666,ppla,1854,116,0,1
 118835,County Of Peel,CA,NA,43.750,-79.783,civil,1858,116,0,1
-124234,County Of Albert,FR,EU,50.001,2.651,ppl,1853,116,0,3
+124234,County Of Albert,FR,EU,50.001,2.651,ppl,1853,116,0,2
+124234,County Of Albert,FR,EU,50.001,2.651,ppl,1853,116,1,1
 128682,Elderslie,GB,EU,55.833,-4.486,ppl,1859,116,0,1
 131127,County Of Wellington,NZ,OC,-41.287,174.776,pplc,1858,116,0,3
 131127,County Of Wellington,NZ,OC,-41.287,174.776,pplc,1884,116,1,1
-132935,City Of Worcester,US,NA,42.263,-71.802,ppl,1824,120,0,1
+132935,City Of Worcester,US,NA,42.263,-71.802,ppl,1824,120,1,1
 137427,County Of Lambton,AU,OC,-32.917,151.700,ppl,1884,116,1,1
 138055,County Of Lanark,GB,EU,55.674,-3.782,ppl,1858,116,0,1
 140044,Parish Of Harvey,US,NA,29.904,-90.077,ppl,1853,116,0,2
 140475,Parish Of Johnston,US,NA,41.673,-93.698,ppl,1854,116,0,1
-140704,Parish Of Douglas,IM,EU,54.150,-4.483,pplc,1850,116,0,1
+140704,Parish Of Douglas,IM,EU,54.150,-4.483,pplc,1850,116,1,1
 140704,Parish Of Douglas,IM,EU,54.150,-4.483,pplc,1851,116,0,1
 140704,Parish Of Douglas,IM,EU,54.150,-4.483,pplc,1853,116,0,1
 140704,Parish Of Douglas,IM,EU,54.150,-4.483,pplc,1854,116,0,1
@@ -206,14 +232,14 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 148273,Parish Of Cambridge,US,NA,42.375,-71.106,ppl,1854,116,0,2
 149760,Diocese Of Saskatchewan,CA,NA,54.000,-106.001,civila,1884,116,1,1
 154420,Waterloo,CA,NA,43.467,-80.516,ppl,1884,116,1,1
-158972,Grand Ledge,US,NA,42.753,-84.746,ppl,1873,118,0,1
+158972,Grand Ledge,US,NA,42.753,-84.746,ppl,1873,118,1,1
 168139,Cornwall District,CA,NA,45.018,-74.728,ppl,1870,118,0,1
 179979,Hilbert,US,NA,44.140,-88.164,ppl,1858,116,0,1
-184999,Rainford,GB,EU,53.502,-2.788,ppl,1865,120,0,1
+184999,Rainford,GB,EU,53.502,-2.788,ppl,1865,120,1,1
 204433,City Of Port Huron,US,NA,42.971,-82.425,ppl,1884,116,1,1
-210957,Sowerby Bridge,GB,EU,53.709,-1.909,ppl,1867,120,0,1
-262514,Hindley,GB,EU,53.533,-2.583,ppl,1878,120,0,2
-320671,Carral,ES,EU,43.229,-8.355,ppl,1874,116,0,1
+210957,Sowerby Bridge,GB,EU,53.709,-1.909,ppl,1867,120,1,1
+262514,Hindley,GB,EU,53.533,-2.583,ppl,1878,120,1,2
+320671,Carral,ES,EU,43.229,-8.355,ppl,1874,116,1,1
 379406,Parish Of Fredericton,CA,NA,45.945,-66.666,ppla,1850,116,0,1
 379567,Parish Of Queensbury,GB,EU,53.767,-1.917,ppl,1850,116,0,1
 379567,Parish Of Queensbury,GB,EU,53.767,-1.917,ppl,1854,116,0,1
@@ -223,11 +249,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 433909,Parish Of Wickham,GB,EU,50.899,-1.188,ppl,1854,116,0,2
 434833,Saint John,JE,EU,49.247,-2.138,civila,1854,116,0,5
 435018,Parish Of Southampton,GB,EU,50.904,-1.404,ppl,1854,116,0,1
-487117,Ayr District,GB,EU,55.463,-4.634,ppl,1878,120,0,1
-636880,Preston District,GB,EU,53.767,-2.717,ppl,1884,120,0,1
-636880,Preston District,GB,EU,53.767,-2.717,ppl,1898,120,0,1
-636880,Preston District,GB,EU,53.767,-2.717,ppl,1902,120,0,1
-636880,Preston District,GB,EU,53.767,-2.717,ppl,1910,120,0,1
-636880,Preston District,GB,EU,53.767,-2.717,ppl,1913,120,0,16
-1087246,Tow Law,GB,EU,54.745,-1.814,ppl,1910,120,0,1
-1385684,Sacriston District,GB,EU,54.818,-1.624,ppl,1874,120,0,1
+487117,Ayr District,GB,EU,55.463,-4.634,ppl,1878,120,1,1
+636880,Preston District,GB,EU,53.767,-2.717,ppl,1884,120,1,1
+636880,Preston District,GB,EU,53.767,-2.717,ppl,1898,120,1,1
+636880,Preston District,GB,EU,53.767,-2.717,ppl,1902,120,1,1
+636880,Preston District,GB,EU,53.767,-2.717,ppl,1910,120,1,1
+636880,Preston District,GB,EU,53.767,-2.717,ppl,1913,120,1,16
+1087246,Tow Law,GB,EU,54.745,-1.814,ppl,1910,120,1,1
+1385684,Sacriston District,GB,EU,54.818,-1.624,ppl,1874,120,1,1

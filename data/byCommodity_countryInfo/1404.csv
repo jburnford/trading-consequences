@@ -1,30 +1,31 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 50,Jamaica,JM,NA,18.167,-77.250,country,1891,109,0,5
 51,India,IN,AS,22.000,79.000,country,1868,120,0,1
-51,India,IN,AS,22.000,79.000,country,1879,120,0,3
+51,India,IN,AS,22.000,79.000,country,1879,120,1,3
 51,India,IN,AS,22.000,79.000,country,1881,120,0,1
-51,India,IN,AS,22.000,79.000,country,1884,120,0,2
+51,India,IN,AS,22.000,79.000,country,1884,120,0,1
+51,India,IN,AS,22.000,79.000,country,1884,120,1,1
 51,India,IN,AS,22.000,79.000,country,1894,120,0,1
 51,India,IN,AS,22.000,79.000,country,1896,120,0,1
 51,India,IN,AS,22.000,79.000,country,1897,120,0,1
 51,India,IN,AS,22.000,79.000,country,1898,120,0,2
-51,India,IN,AS,22.000,79.000,country,1899,120,0,3
+51,India,IN,AS,22.000,79.000,country,1899,120,0,1
+51,India,IN,AS,22.000,79.000,country,1899,120,1,2
 51,India,IN,AS,22.000,79.000,country,1913,120,0,1
 51,India,IN,AS,22.000,79.000,country,1918,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1879,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1884,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1879,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1884,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1891,120,0,2
-61,Egypt,EG,AF,27.000,30.000,country,1887,120,0,1
-69,Europe,,,48.691,9.141,continent,1882,120,0,1
-69,Europe,,,48.691,9.141,continent,1904,120,0,1
-69,Europe,,,48.691,9.141,continent,1904,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1887,120,1,1
+69,Europe,,,48.691,9.141,continent,1882,120,1,1
+69,Europe,,,48.691,9.141,continent,1904,120,1,2
 75,Ceylon,LK,AS,7.750,80.750,country,1881,120,0,1
 75,Ceylon,LK,AS,7.750,80.750,country,1884,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1887,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1887,120,1,1
 75,Ceylon,LK,AS,7.750,80.750,country,1909,120,0,1
 90,America,US,NA,39.760,-98.500,country,1878,120,0,2
 90,America,US,NA,39.760,-98.500,country,1880,120,0,1
-90,America,US,NA,39.760,-98.500,country,1885,120,0,1
+90,America,US,NA,39.760,-98.500,country,1885,120,1,1
 90,America,US,NA,39.760,-98.500,country,1889,120,1,1
 90,America,US,NA,39.760,-98.500,country,1895,120,0,2
 90,America,US,NA,39.760,-98.500,country,1898,120,0,1
@@ -39,26 +40,26 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 97,France,FR,EU,46.000,2.000,country,1899,120,0,1
 97,France,FR,EU,46.000,2.000,country,1905,120,0,2
 99,York,GB,EU,53.958,-1.083,ppl,1882,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1884,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1884,120,1,1
 110,China,CN,AS,35.000,105.000,country,1875,120,0,1
-110,China,CN,AS,35.000,105.000,country,1879,120,0,2
+110,China,CN,AS,35.000,105.000,country,1879,120,1,2
 110,China,CN,AS,35.000,105.000,country,1881,120,0,2
 110,China,CN,AS,35.000,105.000,country,1882,120,0,2
 110,China,CN,AS,35.000,105.000,country,1885,120,0,1
 110,China,CN,AS,35.000,105.000,country,1886,120,0,1
-110,China,CN,AS,35.000,105.000,country,1891,109,0,1
+110,China,CN,AS,35.000,105.000,country,1891,109,1,1
 110,China,CN,AS,35.000,105.000,country,1895,120,0,2
-110,China,CN,AS,35.000,105.000,country,1905,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1879,120,0,1
+110,China,CN,AS,35.000,105.000,country,1905,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1879,120,1,1
 129,Italy,IT,EU,42.833,12.833,country,1905,120,0,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1879,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1879,120,1,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1884,120,0,2
 150,Bombay,IN,AS,19.073,72.883,ppla,1886,120,0,2
 150,Bombay,IN,AS,19.073,72.883,ppla,1898,120,0,2
 162,Macao,MO,AS,22.201,113.546,pplc,1888,120,0,2
-177,Asia,,,29.841,89.297,continent,1879,120,0,1
+177,Asia,,,29.841,89.297,continent,1879,120,1,1
 177,Asia,,,29.841,89.297,continent,1881,120,0,1
-177,Asia,,,29.841,89.297,continent,1887,120,0,1
+177,Asia,,,29.841,89.297,continent,1887,120,1,1
 235,Bengal,IN,AS,24.000,88.000,civila,1894,120,0,2
 235,Bengal,IN,AS,24.000,88.000,civila,1896,120,0,1
 247,Tunis,TN,AF,34.000,9.000,country,1899,120,0,2
@@ -72,22 +73,24 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 311,Calcutta,IN,AS,22.563,88.363,ppla,1896,120,0,3
 311,Calcutta,IN,AS,22.563,88.363,ppla,1903,120,0,1
 327,Madagascar,MG,AF,-20.000,47.000,country,1898,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1879,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1887,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1880,116,0,3
+341,Mauritius,MU,AF,-20.300,57.583,country,1879,120,1,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1887,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1880,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1880,116,1,2
 346,Canada,CA,NA,60.109,-113.643,country,1894,120,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1903,109,0,2
 347,United States,US,NA,39.760,-98.500,country,1871,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1875,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1878,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1879,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1878,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1879,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1879,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1880,116,0,4
 347,United States,US,NA,39.760,-98.500,country,1880,120,0,2
 347,United States,US,NA,39.760,-98.500,country,1881,107,0,1
 347,United States,US,NA,39.760,-98.500,country,1881,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1882,120,0,2
 347,United States,US,NA,39.760,-98.500,country,1883,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1884,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1884,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1885,120,0,4
 347,United States,US,NA,39.760,-98.500,country,1886,120,0,3
 347,United States,US,NA,39.760,-98.500,country,1887,120,0,1
@@ -102,18 +105,18 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1906,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1909,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1910,120,0,1
-371,Spain,ES,EU,40.000,-4.000,country,1879,120,0,1
-372,North America,,,46.073,-100.547,continent,1880,116,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1879,120,1,1
+372,North America,,,46.073,-100.547,continent,1880,116,1,1
 372,North America,,,46.073,-100.547,continent,1886,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1879,120,0,3
-373,Australia,AU,OC,-25.000,135.000,country,1887,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1879,120,1,3
+373,Australia,AU,OC,-25.000,135.000,country,1887,120,1,1
 378,Siam,TH,AS,15.500,101.000,country,1881,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1879,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1879,120,1,1
 380,Germany,DE,EU,51.500,10.500,country,1899,120,0,1
 380,Germany,DE,EU,51.500,10.500,country,1905,120,0,7
 380,Germany,DE,EU,51.500,10.500,country,1905,120,1,1
-388,Turkey,TR,AS,39.000,35.000,country,1886,120,0,1
-388,Turkey,TR,AS,39.000,35.000,country,1887,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1886,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1887,120,1,1
 406,New York,US,NA,40.714,-74.006,ppl,1880,116,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1894,120,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1896,118,0,1
@@ -127,44 +130,45 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 476,Russia,RU,EU,60.000,100.000,country,1907,120,0,1
 476,Russia,RU,EU,60.000,100.000,country,1909,120,0,1
 481,Burma,MM,AS,21.000,96.000,country,1881,120,0,1
-505,Manchester,GB,EU,53.481,-2.237,ppl,1896,120,0,1
+505,Manchester,GB,EU,53.481,-2.237,ppl,1896,120,1,1
 514,Horton,US,NA,39.661,-95.526,ppl,1880,116,0,1
 558,Lagos,NG,AF,6.453,3.396,ppl,1904,120,0,1
 573,Borneo,ID,AS,1.000,114.000,rgn,1909,120,0,1
 578,Accra,GH,AF,5.556,-0.197,pplc,1890,120,0,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1887,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1887,120,1,1
 653,Honduras,HN,NA,15.000,-86.500,country,1897,120,0,1
 654,Barbados,BB,NA,13.167,-59.533,country,1894,120,0,1
 655,British Guiana,GY,SA,5.000,-59.000,country,1892,120,0,1
 658,Singapore,SG,AS,1.367,103.800,country,1872,120,0,1
 658,Singapore,SG,AS,1.367,103.800,country,1881,120,0,2
-672,Georgetown,GD,NA,12.056,-61.748,pplc,1880,116,0,5
+672,Georgetown,GD,NA,12.056,-61.748,pplc,1880,116,0,4
+672,Georgetown,GD,NA,12.056,-61.748,pplc,1880,116,1,1
 865,Central Provinces,GH,AF,5.500,-1.000,civila,1892,120,0,2
 891,Portland,GB,EU,50.567,-2.445,ppl,1880,116,0,3
-907,Portland,US,NA,45.523,-122.676,ppl,1892,120,0,1
-963,Queensland,AU,OC,-20.000,145.000,civila,1916,120,0,1
-979,Lancashire,GB,EU,53.833,-2.500,civil,1879,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1887,120,0,1
+907,Portland,US,NA,45.523,-122.676,ppl,1892,120,1,1
+963,Queensland,AU,OC,-20.000,145.000,civila,1916,120,1,1
+979,Lancashire,GB,EU,53.833,-2.500,civil,1879,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1887,120,1,1
 982,Belgium,BE,EU,50.750,4.500,country,1905,120,0,2
 982,Belgium,BE,EU,50.750,4.500,country,1905,120,1,1
 1109,Dominica,DM,NA,15.500,-61.333,country,1903,109,0,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1897,120,0,2
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1880,116,0,1
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1880,116,1,1
 1116,Bermuda,BM,NA,32.333,-64.750,civil,1897,120,0,1
 1187,Co,US,NA,39.000,-105.501,civila,1899,120,1,1
 1224,Vere,NL,EU,51.548,3.667,ppl,1866,120,0,1
 1245,Hong Kong,HK,AS,22.286,114.158,pplc,1884,120,0,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1886,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1886,120,1,1
 1407,Sweden,SE,EU,62.000,15.000,country,1905,120,0,2
-1472,Papua,PG,OC,-6.000,147.000,country,1916,120,0,1
+1472,Papua,PG,OC,-6.000,147.000,country,1916,120,1,1
 1523,Burmah,MM,AS,21.000,96.000,country,1884,120,0,1
-1644,Persia,IR,AS,32.000,53.000,country,1879,120,0,1
-1644,Persia,IR,AS,32.000,53.000,country,1887,120,0,1
+1644,Persia,IR,AS,32.000,53.000,country,1879,120,1,1
+1644,Persia,IR,AS,32.000,53.000,country,1887,120,1,1
 1792,West India,IN,AS,22.000,79.000,country,1897,120,0,1
 2169,North America,US,NA,39.760,-98.500,country,1883,120,0,1
 2169,North America,US,NA,39.760,-98.500,country,1887,120,0,1
 2476,Klang,MY,AS,3.033,101.450,ppla,1887,120,0,1
-2506,Holland,NL,EU,52.250,5.750,country,1879,120,0,1
+2506,Holland,NL,EU,52.250,5.750,country,1879,120,1,1
 3102,Clarendon,JM,NA,17.983,-77.300,civila,1866,120,0,2
 3415,Rangoon,MM,AS,16.805,96.156,ppla,1876,120,0,1
 3415,Rangoon,MM,AS,16.805,96.156,ppla,1895,120,0,1
@@ -173,7 +177,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 3417,Shanghai,CN,AS,31.233,121.467,civila,1888,120,0,1
 4046,Mandalay,MM,AS,21.975,96.084,ppla,1896,120,0,1
 4046,Mandalay,MM,AS,21.975,96.084,ppla,1908,120,0,1
-4314,Teheran,IR,AS,35.694,51.422,pplc,1896,120,0,2
+4314,Teheran,IR,AS,35.694,51.422,pplc,1896,120,1,2
 4315,Odessa,UA,EU,46.477,30.733,ppla,1903,109,0,1
 4315,Odessa,UA,EU,46.477,30.733,ppla,1904,109,0,1
 4812,Mangalore,IN,AS,12.917,74.856,ppl,1898,120,0,2
@@ -191,8 +195,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 6039,Dehra,IN,AS,30.324,78.034,ppla,1906,120,0,1
 6595,Monghyr,IN,AS,25.376,86.474,ppl,1896,120,0,1
 7058,Japan,JP,AS,35.685,139.753,country,1905,120,0,4
-7516,Provinces Of China,CN,AS,35.000,105.000,country,1882,120,0,1
-7747,Chungking,CN,AS,29.563,106.553,ppla,1882,120,0,1
+7516,Provinces Of China,CN,AS,35.000,105.000,country,1882,120,1,1
+7747,Chungking,CN,AS,29.563,106.553,ppla,1882,120,1,1
 7807,Trieste,IT,EU,45.649,13.780,ppla,1899,120,0,2
 8620,Baku,AZ,AS,40.378,49.892,pplc,1896,120,0,4
 8620,Baku,AZ,AS,40.378,49.892,pplc,1906,120,0,1
@@ -210,11 +214,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 22465,New York,US,NA,43.000,-75.500,civila,1882,120,0,2
 22465,New York,US,NA,43.000,-75.500,civila,1889,120,1,1
 25360,Berbera,SO,AF,10.440,45.014,ppl,1904,120,0,2
-35951,P.E.,CA,NA,46.500,-62.999,civila,1880,116,0,1
+35951,P.E.,CA,NA,46.500,-62.999,civila,1880,116,1,1
 58111,Massowa,ER,AF,15.608,39.475,ppla,1919,109,0,2
-58325,Yezd,IR,AS,31.897,54.368,ppla,1896,120,0,2
+58325,Yezd,IR,AS,31.897,54.368,ppla,1896,120,1,2
 59550,Jizan,SA,AS,16.889,42.551,ppla,1919,109,0,2
-62079,Hamadan,IR,AS,34.799,48.515,ppla,1896,120,0,2
+62079,Hamadan,IR,AS,34.799,48.515,ppla,1896,120,1,2
 64136,Busrah,IQ,AS,30.533,47.797,ppla,1891,120,0,2
 78480,Naihati,IN,AS,23.149,88.967,ppl,1896,120,0,1
 81097,Djibouti,DJ,AF,11.833,42.500,country,1919,109,0,2

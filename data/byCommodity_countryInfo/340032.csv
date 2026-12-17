@@ -5,32 +5,29 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 210,Us,US,NA,39.760,-98.500,country,1863,120,1,1
 210,Us,US,NA,39.760,-98.500,country,1866,120,1,1
 210,Us,US,NA,39.760,-98.500,country,1867,120,1,1
-629,Londonderry,GB,EU,54.998,-7.309,ppl,1865,120,0,2
-629,Londonderry,GB,EU,54.998,-7.309,ppl,1865,120,1,2
+629,Londonderry,GB,EU,54.998,-7.309,ppl,1865,120,1,4
 629,Londonderry,GB,EU,54.998,-7.309,ppl,1867,120,1,1
 629,Londonderry,GB,EU,54.998,-7.309,ppl,1868,120,1,1
 983,Ulster,IE,EU,54.361,-7.417,civila,1867,120,1,1
 983,Ulster,IE,EU,54.361,-7.417,civila,1871,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1864,120,1,2
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1865,120,0,2
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1865,120,1,2
 1187,Co,US,NA,39.000,-105.501,civila,1861,120,1,1
-1187,Co,US,NA,39.000,-105.501,civila,1865,120,0,2
-1187,Co,US,NA,39.000,-105.501,civila,1865,120,1,2
+1187,Co,US,NA,39.000,-105.501,civila,1865,120,1,4
 1187,Co,US,NA,39.000,-105.501,civila,1867,120,1,2
 3054,Ballina,IE,EU,54.117,-9.167,ppl,1864,120,1,1
 3247,Galway,IE,EU,53.272,-9.049,ppla,1864,120,1,1
 3247,Galway,IE,EU,53.272,-9.049,ppla,1865,120,1,2
 6649,Carlow,IE,EU,52.841,-6.926,ppl,1865,120,1,4
 6649,Carlow,IE,EU,52.841,-6.926,ppl,1867,120,1,1
-7706,Sligo,IE,EU,54.270,-8.469,ppl,1868,120,0,1
+7706,Sligo,IE,EU,54.270,-8.469,ppl,1868,120,1,1
 7768,Waterford,US,NA,42.702,-83.403,ppl,1869,120,1,1
 9486,Munster,IE,EU,52.343,-8.717,civila,1871,120,1,1
 11934,Co.,US,NA,39.000,-105.501,civila,1863,120,1,2
 11934,Co.,US,NA,39.000,-105.501,civila,1865,120,1,2
 11934,Co.,US,NA,39.000,-105.501,civila,1867,120,1,3
 11934,Co.,US,NA,39.000,-105.501,civila,1868,120,1,1
-12152,Kildare,IE,EU,53.167,-6.750,civil,1865,120,0,2
-12152,Kildare,IE,EU,53.167,-6.750,civil,1865,120,1,2
+12152,Kildare,IE,EU,53.167,-6.750,civil,1865,120,1,4
 12360,Rivera,UY,SA,-30.905,-55.551,ppla,1864,120,1,1
 12360,Rivera,UY,SA,-30.905,-55.551,ppla,1867,120,1,1
 13129,Baltinglass,IE,EU,52.937,-6.709,ppl,1861,120,1,1
@@ -43,10 +40,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 15801,Coleraine,GB,EU,55.133,-6.667,ppl,1864,120,1,1
 15892,Donegal,IE,EU,54.917,-8.000,civil,1863,120,1,1
 15892,Donegal,IE,EU,54.917,-8.000,civil,1864,120,1,1
-15892,Donegal,IE,EU,54.917,-8.000,civil,1865,120,0,2
+15892,Donegal,IE,EU,54.917,-8.000,civil,1865,120,1,2
 16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1863,120,1,1
-16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1864,120,0,1
-16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1864,120,1,1
+16331,Enniskillen,GB,EU,54.346,-7.641,ppl,1864,120,1,2
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1863,120,1,1
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1864,120,1,1
 16339,Dundalk,US,NA,39.251,-76.521,ppl,1865,120,1,2
@@ -56,7 +52,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 16380,Ballinrobe,IE,EU,53.633,-9.233,ppl,1867,120,1,1
 16381,Mayo,IE,EU,53.900,-9.250,civil,1867,120,1,1
 16391,Ballymena,GB,EU,54.864,-6.276,ppl,1864,120,1,1
-17093,East Riding,GB,EU,53.917,-0.500,civil,1862,120,0,1
+17093,East Riding,GB,EU,53.917,-0.500,civil,1862,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1863,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1864,120,1,1
 17187,Drogheda,IE,EU,53.719,-6.348,ppl,1865,120,1,2
@@ -68,12 +64,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1863,120,1,1
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1864,120,1,1
 17420,Dungarvan,IE,EU,52.088,-7.625,ppl,1865,120,1,2
-17422,Banbridge,GB,EU,54.350,-6.283,ppl,1864,120,0,1
-17422,Banbridge,GB,EU,54.350,-6.283,ppl,1864,120,1,1
+17422,Banbridge,GB,EU,54.350,-6.283,ppl,1864,120,1,2
 17422,Banbridge,GB,EU,54.350,-6.283,ppl,1867,120,1,1
 17423,Ennis,IE,EU,52.844,-8.986,ppl,1863,120,1,1
 17423,Ennis,IE,EU,52.844,-8.986,ppl,1864,120,1,1
-17424,Strabane,GB,EU,54.824,-7.469,ppl,1868,120,0,1
+17424,Strabane,GB,EU,54.824,-7.469,ppl,1868,120,1,1
 17425,Fermoy,IE,EU,52.136,-8.276,ppl,1863,120,1,1
 17425,Fermoy,IE,EU,52.136,-8.276,ppl,1864,120,1,1
 17427,Clonmel,IE,EU,52.355,-7.704,ppl,1863,120,1,1
@@ -85,8 +80,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 26899,Bantry,IE,EU,51.683,-9.450,ppl,1864,120,1,1
 26899,Bantry,IE,EU,51.683,-9.450,ppl,1867,120,1,1
 27018,Enniscorthy,IE,EU,52.501,-6.558,ppl,1863,120,1,1
-27018,Enniscorthy,IE,EU,52.501,-6.558,ppl,1864,120,0,1
-27018,Enniscorthy,IE,EU,52.501,-6.558,ppl,1864,120,1,1
+27018,Enniscorthy,IE,EU,52.501,-6.558,ppl,1864,120,1,2
 27267,Waterford,IE,EU,52.258,-7.112,ppl,1867,120,1,1
 27997,Athy,IE,EU,52.991,-6.980,ppl,1864,120,1,1
 27997,Athy,IE,EU,52.991,-6.980,ppl,1867,120,1,1
@@ -94,7 +88,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 29167,Claremorris,IE,EU,53.717,-9.000,ppl,1867,120,1,1
 29997,Callan,IE,EU,52.545,-7.391,ppl,1864,120,1,1
 31152,Leinster,IE,EU,53.167,-7.021,civila,1861,120,1,1
-31152,Leinster,IE,EU,53.167,-7.021,civila,1868,120,0,1
+31152,Leinster,IE,EU,53.167,-7.021,civila,1868,120,1,1
 31152,Leinster,IE,EU,53.167,-7.021,civila,1869,120,1,1
 32420,Ballymoney,GB,EU,55.071,-6.510,ppl,1864,120,1,1
 32420,Ballymoney,GB,EU,55.071,-6.510,ppl,1867,120,1,1
@@ -105,8 +99,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 104708,Glin,IE,EU,52.570,-9.283,ppl,1864,120,1,1
 104733,Cavan,IE,EU,53.917,-7.250,civil,1865,120,1,2
 104733,Cavan,IE,EU,53.917,-7.250,civil,1867,120,1,1
-104733,Cavan,IE,EU,53.917,-7.250,civil,1868,120,0,1
-104733,Cavan,IE,EU,53.917,-7.250,civil,1868,120,1,1
+104733,Cavan,IE,EU,53.917,-7.250,civil,1868,120,1,2
 111966,Bandon,IE,EU,51.747,-8.743,ppl,1864,120,1,1
 111966,Bandon,IE,EU,51.747,-8.743,ppl,1865,120,1,2
 111966,Bandon,IE,EU,51.747,-8.743,ppl,1867,120,1,1
@@ -117,7 +110,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 120990,Antrim,GB,EU,54.700,-6.200,ppl,1864,120,1,2
 120990,Antrim,GB,EU,54.700,-6.200,ppl,1865,120,1,4
 120990,Antrim,GB,EU,54.700,-6.200,ppl,1867,120,1,1
-128719,Fermanagh,GB,EU,54.333,-7.500,civil,1865,120,0,2
+128719,Fermanagh,GB,EU,54.333,-7.500,civil,1865,120,1,2
 129606,Clonakilty,IE,EU,51.623,-8.871,ppl,1863,120,1,1
 129606,Clonakilty,IE,EU,51.623,-8.871,ppl,1864,120,1,1
 129619,Croom,IE,EU,52.519,-8.718,ppl,1864,120,1,1
@@ -128,10 +121,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 163548,Gort,IE,EU,53.066,-8.817,ppl,1863,120,1,1
 163548,Gort,IE,EU,53.066,-8.817,ppl,1864,120,1,1
 170894,Castlebar,IE,EU,53.850,-9.300,ppl,1864,120,1,1
-171065,Raphoe,IE,EU,54.875,-7.598,ppl,1864,120,0,1
+171065,Raphoe,IE,EU,54.875,-7.598,ppl,1864,120,1,1
 180815,Roscommon,IE,EU,53.750,-8.250,civil,1861,120,1,4
 180815,Roscommon,IE,EU,53.750,-8.250,civil,1863,120,1,2
-180815,Roscommon,IE,EU,53.750,-8.250,civil,1868,120,0,2
+180815,Roscommon,IE,EU,53.750,-8.250,civil,1868,120,1,2
 188230,Abbeyleix,IE,EU,52.899,-7.358,ppl,1864,120,1,1
 188230,Abbeyleix,IE,EU,52.899,-7.358,ppl,1867,120,1,1
 222606,Mohill,IE,EU,53.917,-7.867,ppl,1867,120,1,1
@@ -146,7 +139,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 269807,Ardee,IE,EU,53.860,-6.541,ppl,1864,120,1,1
 269807,Ardee,IE,EU,53.860,-6.541,ppl,1865,120,1,2
 269807,Ardee,IE,EU,53.860,-6.541,ppl,1867,120,1,1
-271413,Nenagh,IE,EU,52.862,-8.197,ppl,1869,120,0,1
+271413,Nenagh,IE,EU,52.862,-8.197,ppl,1869,120,1,1
 282328,Carrickmacross,IE,EU,53.973,-6.719,ppl,1864,120,1,1
 282328,Carrickmacross,IE,EU,53.973,-6.719,ppl,1867,120,1,1
 310035,Bailieborough,IE,EU,53.917,-6.967,ppl,1864,120,1,1
@@ -169,17 +162,16 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 556610,Ballymahon,IE,EU,53.567,-7.767,ppl,1865,120,1,2
 556616,Celbridge,IE,EU,53.339,-6.544,ppl,1864,120,1,1
 556616,Celbridge,IE,EU,53.339,-6.544,ppl,1867,120,1,1
-556629,Irvinestown,GB,EU,54.467,-7.633,ppl,1869,120,0,1
+556629,Irvinestown,GB,EU,54.467,-7.633,ppl,1869,120,1,1
 686037,Clare Co,IE,EU,52.833,-9.000,civil,1867,120,1,1
 688729,Rathvilly,IE,EU,52.879,-6.693,ppl,1867,120,1,1
-728707,Tulla,IE,EU,52.865,-8.761,ppl,1865,120,0,2
+728707,Tulla,IE,EU,52.865,-8.761,ppl,1865,120,1,2
 774799,Balrothery,IE,EU,53.588,-6.187,ppl,1864,120,1,1
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1863,120,1,1
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1864,120,1,1
 833659,Dunfanaghy,IE,EU,55.183,-7.967,ppl,1865,120,1,2
 847386,Ennistimon,IE,EU,52.945,-9.292,ppl,1863,120,1,1
-847386,Ennistimon,IE,EU,52.945,-9.292,ppl,1864,120,0,1
-847386,Ennistimon,IE,EU,52.945,-9.292,ppl,1864,120,1,1
+847386,Ennistimon,IE,EU,52.945,-9.292,ppl,1864,120,1,2
 855618,Kilkenny,US,NA,44.313,-93.574,ppl,1861,120,1,1
 870230,Leitrim,IE,EU,53.991,-8.064,ppl,1867,120,1,1
 871481,Castleblayney,IE,EU,54.117,-6.733,ppl,1864,120,1,1
@@ -189,7 +181,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 902458,Corrofin,IE,EU,52.948,-9.063,ppl,1864,120,1,1
 917430,West Rathvilly,IE,EU,52.879,-6.693,ppl,1865,120,1,2
 970683,Cahersiveen,IE,EU,51.949,-10.222,ppl,1864,120,1,1
-1075167,West Kilmacrenan,IE,EU,55.031,-7.779,ppl,1865,120,0,2
+1075167,West Kilmacrenan,IE,EU,55.031,-7.779,ppl,1865,120,1,2
 1101913,Glennamaddy,IE,EU,53.606,-8.560,ppl,1863,120,1,1
 1101913,Glennamaddy,IE,EU,53.606,-8.560,ppl,1864,120,1,1
 1101913,Glennamaddy,IE,EU,53.606,-8.560,ppl,1865,120,1,2

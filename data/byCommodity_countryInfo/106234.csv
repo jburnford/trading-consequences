@@ -1,83 +1,79 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-56,England,GB,EU,52.160,-0.703,civila,1803,120,0,6
-56,England,GB,EU,52.160,-0.703,civila,1815,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1825,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1828,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1851,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1854,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1854,120,1,4
-56,England,GB,EU,52.160,-0.703,civila,1860,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1803,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1815,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1825,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1828,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1851,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1854,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1860,120,1,1
 69,Europe,,,48.691,9.141,continent,1862,120,0,1
-82,Dover,GB,EU,51.133,1.300,ppl,1860,120,0,1
+82,Dover,GB,EU,51.133,1.300,ppl,1860,120,1,1
 90,America,US,NA,39.760,-98.500,country,1805,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1803,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1815,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1803,120,1,6
+103,Scotland,GB,EU,56.000,-4.000,civila,1815,120,1,2
 103,Scotland,GB,EU,56.000,-4.000,civila,1850,120,1,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1851,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,1,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1860,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1854,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1815,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1823,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1851,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,1,8
+103,Scotland,GB,EU,56.000,-4.000,civila,1860,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1854,120,1,6
+112,Ireland,IE,EU,53.000,-8.000,country,1815,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1823,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1824,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1825,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1844,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1825,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1844,120,1,1
 112,Ireland,IE,EU,53.000,-8.000,country,1845,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1850,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1851,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1854,120,0,18
-112,Ireland,IE,EU,53.000,-8.000,country,1854,120,1,2
-112,Ireland,IE,EU,53.000,-8.000,country,1860,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1861,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1850,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1851,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1854,120,1,20
+112,Ireland,IE,EU,53.000,-8.000,country,1860,120,1,6
+112,Ireland,IE,EU,53.000,-8.000,country,1861,120,1,1
 160,Dut,US,NA,53.890,-166.542,ppl,1862,120,0,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1851,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1803,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1815,120,0,2
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1851,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1803,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1815,120,1,2
 344,Great Britain,GB,EU,54.758,-2.695,country,1824,120,0,7
-344,Great Britain,GB,EU,54.758,-2.695,country,1838,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1854,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1854,120,1,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1860,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1838,120,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1854,120,1,4
+344,Great Britain,GB,EU,54.758,-2.695,country,1860,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1867,120,0,2
 371,Spain,ES,EU,40.000,-4.000,country,1852,120,0,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1824,120,0,3
 448,United Kingdom,GB,EU,54.758,-2.695,country,1828,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1830,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1850,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1861,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,0,4
-505,Manchester,GB,EU,53.481,-2.237,ppl,1851,120,0,4
-891,Portland,GB,EU,50.567,-2.445,ppl,1860,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1830,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1850,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1861,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1861,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,1,4
+505,Manchester,GB,EU,53.481,-2.237,ppl,1851,120,1,4
+891,Portland,GB,EU,50.567,-2.445,ppl,1860,120,1,1
 959,Portugal,PT,EU,39.695,-8.131,country,1843,120,0,2
 959,Portugal,PT,EU,39.695,-8.131,country,1860,120,0,1
-1147,Guernsey,GG,EU,49.583,-2.333,civil,1860,120,0,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1893,119,0,1
+1147,Guernsey,GG,EU,49.583,-2.333,civil,1860,120,1,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1893,119,1,1
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1834,120,0,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1854,120,0,6
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1854,120,1,2
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1860,120,0,1
-2220,Orkney,GB,EU,58.985,-2.960,ppl,1855,120,0,2
-9860,Kingstown,VC,NA,13.159,-61.225,pplc,1850,120,0,2
-9997,Plymouth,GB,EU,50.372,-4.143,ppl,1860,120,0,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1893,119,0,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1854,120,1,8
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1860,120,1,1
+2220,Orkney,GB,EU,58.985,-2.960,ppl,1855,120,1,2
+9860,Kingstown,VC,NA,13.159,-61.225,pplc,1850,120,1,2
+9997,Plymouth,GB,EU,50.372,-4.143,ppl,1860,120,1,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1893,119,1,1
 11352,Saint John,AG,NA,17.117,-61.846,pplc,1835,116,0,1
-12181,Holyhead,GB,EU,53.306,-4.632,ppl,1850,120,0,2
-14004,Maidstone,GB,EU,51.267,0.517,ppl,1815,120,0,1
-14012,Lambeth,GB,EU,51.417,-0.133,civil,1851,120,0,4
-17050,Bene,BJ,AF,9.500,2.250,country,1860,120,0,1
-20557,Inverness,GB,EU,57.479,-4.224,ppl,1851,120,0,2
-31236,Enfield,AU,OC,-34.853,138.603,ppl,1861,120,0,1
-38902,Sams,TR,AS,41.287,36.330,ppla,1842,120,0,1
-39845,Jersey,JE,EU,49.217,-2.117,civil,1860,120,0,1
-55240,Heer,NL,EU,50.838,5.730,ppl,1840,120,0,1
+12181,Holyhead,GB,EU,53.306,-4.632,ppl,1850,120,1,2
+14004,Maidstone,GB,EU,51.267,0.517,ppl,1815,120,1,1
+14012,Lambeth,GB,EU,51.417,-0.133,civil,1851,120,1,4
+17050,Bene,BJ,AF,9.500,2.250,country,1860,120,1,1
+20557,Inverness,GB,EU,57.479,-4.224,ppl,1851,120,1,2
+31236,Enfield,AU,OC,-34.853,138.603,ppl,1861,120,1,1
+38902,Sams,TR,AS,41.287,36.330,ppla,1842,120,1,1
+39845,Jersey,JE,EU,49.217,-2.117,civil,1860,120,1,1
+55240,Heer,NL,EU,50.838,5.730,ppl,1840,120,1,1
 55240,Heer,NL,EU,50.838,5.730,ppl,1848,120,0,1
-55240,Heer,NL,EU,50.838,5.730,ppl,1849,120,0,3
-55240,Heer,NL,EU,50.838,5.730,ppl,1852,120,0,16
-67148,South,BJ,AF,6.667,2.250,civila,1861,120,0,1
-121240,City Of Dublin,IE,EU,53.333,-6.249,pplc,1853,120,0,4
-149699,County Of Tipperary,IE,EU,52.473,-8.156,ppl,1851,120,0,2
-168376,Baer,CH,EU,47.261,8.931,ppl,1846,120,0,1
-204504,Ross,GB,EU,51.917,-2.567,ppl,1851,120,0,2
+55240,Heer,NL,EU,50.838,5.730,ppl,1849,120,1,3
+55240,Heer,NL,EU,50.838,5.730,ppl,1852,120,1,16
+67148,South,BJ,AF,6.667,2.250,civila,1861,120,1,1
+121240,City Of Dublin,IE,EU,53.333,-6.249,pplc,1853,120,1,4
+149699,County Of Tipperary,IE,EU,52.473,-8.156,ppl,1851,120,1,2
+168376,Baer,CH,EU,47.261,8.931,ppl,1846,120,1,1
+204504,Ross,GB,EU,51.917,-2.567,ppl,1851,120,1,2

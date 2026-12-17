@@ -1,14 +1,17 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 48,Mexico,MX,NA,23.000,-102.000,country,1847,120,0,1
-48,Mexico,MX,NA,23.000,-102.000,country,1857,120,0,2
+48,Mexico,MX,NA,23.000,-102.000,country,1857,120,1,2
 51,India,IN,AS,22.000,79.000,country,1848,120,0,1
-51,India,IN,AS,22.000,79.000,country,1857,120,0,12
-51,India,IN,AS,22.000,79.000,country,1869,120,0,6
+51,India,IN,AS,22.000,79.000,country,1857,120,0,6
+51,India,IN,AS,22.000,79.000,country,1857,120,1,6
+51,India,IN,AS,22.000,79.000,country,1869,120,0,5
+51,India,IN,AS,22.000,79.000,country,1869,120,1,1
 51,India,IN,AS,22.000,79.000,country,1880,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1832,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1847,120,0,1
 56,England,GB,EU,52.160,-0.703,civila,1848,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1857,120,0,60
+56,England,GB,EU,52.160,-0.703,civila,1857,120,0,50
+56,England,GB,EU,52.160,-0.703,civila,1857,120,1,10
 56,England,GB,EU,52.160,-0.703,civila,1863,120,0,2
 61,Egypt,EG,AF,27.000,30.000,country,1863,120,0,1
 69,Europe,,,48.691,9.141,continent,1857,120,0,4
@@ -17,23 +20,26 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 90,America,US,NA,39.760,-98.500,country,1847,120,0,1
 90,America,US,NA,39.760,-98.500,country,1848,120,0,2
 90,America,US,NA,39.760,-98.500,country,1853,120,0,4
-90,America,US,NA,39.760,-98.500,country,1857,120,0,12
+90,America,US,NA,39.760,-98.500,country,1857,120,0,8
+90,America,US,NA,39.760,-98.500,country,1857,120,1,4
 90,America,US,NA,39.760,-98.500,country,1904,120,0,1
 110,China,CN,AS,35.000,105.000,country,1847,120,0,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1832,120,0,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1847,120,0,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1848,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1848,120,1,1
 150,Bombay,IN,AS,19.073,72.883,ppla,1858,120,0,4
 150,Bombay,IN,AS,19.073,72.883,ppla,1869,120,0,4
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1812,120,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1843,120,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1847,120,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1848,120,0,4
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1857,120,0,38
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1857,120,0,26
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1857,120,1,12
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1865,120,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1869,120,0,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1878,120,0,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1857,120,0,14
+311,Calcutta,IN,AS,22.563,88.363,ppla,1857,120,0,4
+311,Calcutta,IN,AS,22.563,88.363,ppla,1857,120,1,10
 311,Calcutta,IN,AS,22.563,88.363,ppla,1863,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1832,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1846,120,0,1
@@ -43,8 +49,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 347,United States,US,NA,39.760,-98.500,country,1862,120,0,1
 406,New York,US,NA,40.714,-74.006,ppl,1894,118,0,1
 433,New Orleans,US,NA,29.955,-90.075,ppl,1847,120,0,2
-433,New Orleans,US,NA,29.955,-90.075,ppl,1848,120,0,3
-433,New Orleans,US,NA,29.955,-90.075,ppl,1857,120,0,178
+433,New Orleans,US,NA,29.955,-90.075,ppl,1848,120,0,2
+433,New Orleans,US,NA,29.955,-90.075,ppl,1848,120,1,1
+433,New Orleans,US,NA,29.955,-90.075,ppl,1857,120,0,110
+433,New Orleans,US,NA,29.955,-90.075,ppl,1857,120,1,68
 505,Manchester,GB,EU,53.481,-2.237,ppl,1812,120,0,1
 703,Mysore,IN,AS,13.500,76.000,civila,1857,120,0,2
 703,Mysore,IN,AS,13.500,76.000,civila,1863,120,0,1
@@ -54,19 +62,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1429,Sind,PK,AS,26.135,68.770,civila,1857,120,0,4
 1641,Tanjore,IN,AS,10.785,79.139,ppl,1857,120,0,2
 1774,Shaw,GB,EU,53.567,-2.083,ppl,1857,120,0,2
-1836,St. George,AU,OC,-33.960,151.121,rgn,1857,120,0,2
+1836,St. George,AU,OC,-33.960,151.121,rgn,1857,120,1,2
 2169,North America,US,NA,39.760,-98.500,country,1846,120,0,1
 2520,Ootacamund,IN,AS,11.413,76.695,ppl,1847,120,0,1
 2936,Pernambuco,BR,SA,-8.054,-34.881,ppla,1857,120,0,2
 3396,Louisiana,US,NA,31.000,-92.000,civila,1830,120,0,1
 3396,Louisiana,US,NA,31.000,-92.000,civila,1846,120,0,1
 3530,Salem,IL,AS,31.769,35.216,ppla,1847,120,0,1
-4793,Agra,IN,AS,27.183,78.017,ppl,1857,120,0,2
+4793,Agra,IN,AS,27.183,78.017,ppl,1857,120,1,2
 4793,Agra,IN,AS,27.183,78.017,ppl,1871,120,0,1
 4906,Broach,IN,AS,21.695,72.981,ppl,1832,120,0,1
 4906,Broach,IN,AS,21.695,72.981,ppl,1848,120,0,1
 4906,Broach,IN,AS,21.695,72.981,ppl,1853,120,0,2
-5002,Poona,IN,AS,18.520,73.855,ppl,1857,120,0,2
+5002,Poona,IN,AS,18.520,73.855,ppl,1857,120,1,2
 5021,Belgaum,IN,AS,15.852,74.504,ppl,1848,120,0,2
 5021,Belgaum,IN,AS,15.852,74.504,ppl,1857,120,0,10
 5021,Belgaum,IN,AS,15.852,74.504,ppl,1858,120,0,2
@@ -74,7 +82,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 5566,Coimbatore District,IN,AS,11.006,76.966,ppl,1848,120,0,1
 6407,Coimbatore,IN,AS,11.006,76.966,ppl,1847,120,0,4
 6407,Coimbatore,IN,AS,11.006,76.966,ppl,1848,120,0,2
-6407,Coimbatore,IN,AS,11.006,76.966,ppl,1857,120,0,6
+6407,Coimbatore,IN,AS,11.006,76.966,ppl,1857,120,0,4
+6407,Coimbatore,IN,AS,11.006,76.966,ppl,1857,120,1,2
 9203,Georgia,US,NA,32.750,-83.500,civila,1857,120,0,2
 9973,Surat,TH,AS,9.001,99.039,civila,1832,120,0,1
 13323,Georgia,GE,AS,42.000,43.500,country,1812,120,0,1
@@ -90,12 +99,13 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 135913,Orleans,US,NA,40.129,-99.455,ppl,1857,120,0,4
 282215,Kode,SE,EU,57.933,11.850,ppl,1857,120,0,2
 996288,Belgaon,IN,AS,15.852,74.504,ppl,1857,120,0,4
-1051552,Nagpore,IN,AS,21.146,79.085,ppl,1869,120,0,1
-1072487,Coompta,IN,AS,14.429,74.419,ppl,1857,120,0,8
+1051552,Nagpore,IN,AS,21.146,79.085,ppl,1869,120,1,1
+1072487,Coompta,IN,AS,14.429,74.419,ppl,1857,120,0,2
+1072487,Coompta,IN,AS,14.429,74.419,ppl,1857,120,1,6
 1072553,Districts Of Coimbatore,IN,AS,11.006,76.966,ppl,1847,120,0,1
 1072699,District Of Coimbatore,IN,AS,11.006,76.966,ppl,1847,120,0,1
-1072710,Districts Of Broach,IN,AS,21.695,72.981,ppl,1857,120,0,4
+1072710,Districts Of Broach,IN,AS,21.695,72.981,ppl,1857,120,1,4
 1080755,Rutnagherry,IN,AS,16.992,73.310,ppl,1848,120,0,1
 1180301,Ins Districts,CH,EU,47.006,7.106,ppl,1857,120,0,2
 1207726,District Of Debar,MK,EU,41.533,20.584,civila,1863,120,0,1
-1322899,Akola District,IN,AS,20.710,76.998,ppl,1869,120,0,1
+1322899,Akola District,IN,AS,20.710,76.998,ppl,1869,120,1,1

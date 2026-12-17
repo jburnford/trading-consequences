@@ -1,355 +1,451 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-51,India,IN,AS,22.000,79.000,country,1874,120,0,1
-51,India,IN,AS,22.000,79.000,country,1878,120,0,1
-52,Africa,,,7.188,21.094,continent,1872,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1827,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1830,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1831,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1832,120,0,6
-56,England,GB,EU,52.160,-0.703,civila,1833,120,0,9
-56,England,GB,EU,52.160,-0.703,civila,1834,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1835,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1836,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1837,120,0,7
-56,England,GB,EU,52.160,-0.703,civila,1838,120,0,6
-56,England,GB,EU,52.160,-0.703,civila,1839,120,0,7
-56,England,GB,EU,52.160,-0.703,civila,1840,120,0,9
-56,England,GB,EU,52.160,-0.703,civila,1841,120,0,12
-56,England,GB,EU,52.160,-0.703,civila,1841,120,1,1
+51,India,IN,AS,22.000,79.000,country,1874,120,1,1
+51,India,IN,AS,22.000,79.000,country,1878,120,1,1
+52,Africa,,,7.188,21.094,continent,1872,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1827,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1830,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1831,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1832,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1832,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1833,120,0,5
+56,England,GB,EU,52.160,-0.703,civila,1833,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1834,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1835,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1835,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1836,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1836,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1837,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1837,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1838,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1838,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1839,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1839,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1840,120,0,3
+56,England,GB,EU,52.160,-0.703,civila,1840,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1841,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1841,120,1,9
 56,England,GB,EU,52.160,-0.703,civila,1842,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1843,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1844,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1845,120,0,26
-56,England,GB,EU,52.160,-0.703,civila,1846,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1847,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1848,120,0,12
-56,England,GB,EU,52.160,-0.703,civila,1849,120,0,20
-56,England,GB,EU,52.160,-0.703,civila,1850,120,0,34
-56,England,GB,EU,52.160,-0.703,civila,1851,120,0,16
-56,England,GB,EU,52.160,-0.703,civila,1852,120,0,34
-56,England,GB,EU,52.160,-0.703,civila,1853,120,0,74
-56,England,GB,EU,52.160,-0.703,civila,1854,120,0,34
-56,England,GB,EU,52.160,-0.703,civila,1855,120,0,142
-56,England,GB,EU,52.160,-0.703,civila,1856,120,0,42
-56,England,GB,EU,52.160,-0.703,civila,1857,120,0,78
-56,England,GB,EU,52.160,-0.703,civila,1858,120,0,106
-56,England,GB,EU,52.160,-0.703,civila,1859,120,0,106
-56,England,GB,EU,52.160,-0.703,civila,1860,120,0,48
-56,England,GB,EU,52.160,-0.703,civila,1861,120,0,15
-56,England,GB,EU,52.160,-0.703,civila,1862,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1863,120,0,11
-56,England,GB,EU,52.160,-0.703,civila,1864,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1865,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1866,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1867,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1868,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1868,120,1,1
-56,England,GB,EU,52.160,-0.703,civila,1869,120,0,6
-56,England,GB,EU,52.160,-0.703,civila,1870,120,0,6
-56,England,GB,EU,52.160,-0.703,civila,1871,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1872,120,0,7
-56,England,GB,EU,52.160,-0.703,civila,1873,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1874,120,0,11
-56,England,GB,EU,52.160,-0.703,civila,1875,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1876,120,0,8
-56,England,GB,EU,52.160,-0.703,civila,1877,120,0,5
-56,England,GB,EU,52.160,-0.703,civila,1878,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1879,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1881,120,0,8
-56,England,GB,EU,52.160,-0.703,civila,1882,120,0,7
-56,England,GB,EU,52.160,-0.703,civila,1883,120,0,4
-75,Ceylon,LK,AS,7.750,80.750,country,1843,120,0,1
-90,America,US,NA,39.760,-98.500,country,1843,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1843,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1844,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1845,120,1,26
+56,England,GB,EU,52.160,-0.703,civila,1846,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1847,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1847,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1848,120,1,12
+56,England,GB,EU,52.160,-0.703,civila,1849,120,1,20
+56,England,GB,EU,52.160,-0.703,civila,1850,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1850,120,1,32
+56,England,GB,EU,52.160,-0.703,civila,1851,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1851,120,1,12
+56,England,GB,EU,52.160,-0.703,civila,1852,120,1,34
+56,England,GB,EU,52.160,-0.703,civila,1853,120,1,74
+56,England,GB,EU,52.160,-0.703,civila,1854,120,0,12
+56,England,GB,EU,52.160,-0.703,civila,1854,120,1,22
+56,England,GB,EU,52.160,-0.703,civila,1855,120,0,26
+56,England,GB,EU,52.160,-0.703,civila,1855,120,1,116
+56,England,GB,EU,52.160,-0.703,civila,1856,120,1,42
+56,England,GB,EU,52.160,-0.703,civila,1857,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1857,120,1,74
+56,England,GB,EU,52.160,-0.703,civila,1858,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1858,120,1,102
+56,England,GB,EU,52.160,-0.703,civila,1859,120,0,4
+56,England,GB,EU,52.160,-0.703,civila,1859,120,1,102
+56,England,GB,EU,52.160,-0.703,civila,1860,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1860,120,1,47
+56,England,GB,EU,52.160,-0.703,civila,1861,120,1,15
+56,England,GB,EU,52.160,-0.703,civila,1862,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1863,120,1,11
+56,England,GB,EU,52.160,-0.703,civila,1864,120,0,3
+56,England,GB,EU,52.160,-0.703,civila,1864,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1865,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1866,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1867,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1868,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1868,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1869,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1870,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1871,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1872,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1872,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1873,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1874,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1874,120,1,9
+56,England,GB,EU,52.160,-0.703,civila,1875,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1875,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1876,120,0,3
+56,England,GB,EU,52.160,-0.703,civila,1876,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1877,120,1,5
+56,England,GB,EU,52.160,-0.703,civila,1878,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1879,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1879,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1881,120,1,8
+56,England,GB,EU,52.160,-0.703,civila,1882,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1882,120,1,6
+56,England,GB,EU,52.160,-0.703,civila,1883,120,1,4
+75,Ceylon,LK,AS,7.750,80.750,country,1843,120,1,1
+90,America,US,NA,39.760,-98.500,country,1843,120,1,1
 91,Edinburgh,GB,EU,55.952,-3.196,ppla,1831,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1827,120,0,8
-103,Scotland,GB,EU,56.000,-4.000,civila,1828,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1830,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1832,120,0,8
-103,Scotland,GB,EU,56.000,-4.000,civila,1833,120,0,13
-103,Scotland,GB,EU,56.000,-4.000,civila,1834,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1835,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1836,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1837,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1838,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1839,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1840,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1841,120,0,13
+103,Scotland,GB,EU,56.000,-4.000,civila,1827,120,0,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1827,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1828,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1830,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1832,120,0,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1832,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1833,120,0,10
+103,Scotland,GB,EU,56.000,-4.000,civila,1833,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1834,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1835,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1835,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1836,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1836,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1837,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1837,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1838,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1838,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1839,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1839,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1840,120,0,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1840,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1841,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1841,120,1,11
 103,Scotland,GB,EU,56.000,-4.000,civila,1842,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1843,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1844,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1845,120,0,17
-103,Scotland,GB,EU,56.000,-4.000,civila,1846,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1847,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1848,120,0,11
-103,Scotland,GB,EU,56.000,-4.000,civila,1849,120,0,16
-103,Scotland,GB,EU,56.000,-4.000,civila,1850,120,0,14
-103,Scotland,GB,EU,56.000,-4.000,civila,1851,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1852,120,0,22
-103,Scotland,GB,EU,56.000,-4.000,civila,1853,120,0,38
-103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,0,20
-103,Scotland,GB,EU,56.000,-4.000,civila,1855,120,0,74
-103,Scotland,GB,EU,56.000,-4.000,civila,1856,120,0,28
-103,Scotland,GB,EU,56.000,-4.000,civila,1857,120,0,54
-103,Scotland,GB,EU,56.000,-4.000,civila,1858,120,0,66
-103,Scotland,GB,EU,56.000,-4.000,civila,1859,120,0,68
-103,Scotland,GB,EU,56.000,-4.000,civila,1860,120,0,33
-103,Scotland,GB,EU,56.000,-4.000,civila,1861,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1862,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1863,120,0,7
+103,Scotland,GB,EU,56.000,-4.000,civila,1843,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1844,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1845,120,1,17
+103,Scotland,GB,EU,56.000,-4.000,civila,1846,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1847,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1847,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1848,120,1,11
+103,Scotland,GB,EU,56.000,-4.000,civila,1849,120,1,16
+103,Scotland,GB,EU,56.000,-4.000,civila,1850,120,0,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1850,120,1,10
+103,Scotland,GB,EU,56.000,-4.000,civila,1851,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1851,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1852,120,1,22
+103,Scotland,GB,EU,56.000,-4.000,civila,1853,120,1,38
+103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,0,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1854,120,1,16
+103,Scotland,GB,EU,56.000,-4.000,civila,1855,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1855,120,1,72
+103,Scotland,GB,EU,56.000,-4.000,civila,1856,120,1,28
+103,Scotland,GB,EU,56.000,-4.000,civila,1857,120,0,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1857,120,1,50
+103,Scotland,GB,EU,56.000,-4.000,civila,1858,120,1,66
+103,Scotland,GB,EU,56.000,-4.000,civila,1859,120,1,68
+103,Scotland,GB,EU,56.000,-4.000,civila,1860,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1860,120,1,32
+103,Scotland,GB,EU,56.000,-4.000,civila,1861,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1862,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1863,120,1,7
 103,Scotland,GB,EU,56.000,-4.000,civila,1864,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1865,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1866,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1867,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1868,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1869,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1870,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1871,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1872,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1873,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1873,120,1,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1874,120,0,7
-103,Scotland,GB,EU,56.000,-4.000,civila,1875,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1876,120,0,7
-103,Scotland,GB,EU,56.000,-4.000,civila,1877,120,0,5
-103,Scotland,GB,EU,56.000,-4.000,civila,1878,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1879,120,0,4
-103,Scotland,GB,EU,56.000,-4.000,civila,1881,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1882,120,0,6
-103,Scotland,GB,EU,56.000,-4.000,civila,1883,120,0,5
-105,Mil,IT,EU,45.464,9.190,ppla,1855,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1865,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1866,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1867,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1868,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1868,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1869,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1870,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1871,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1872,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1872,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1873,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1874,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1874,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1875,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1875,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1876,120,0,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1876,120,1,4
+103,Scotland,GB,EU,56.000,-4.000,civila,1877,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1878,120,1,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1879,120,0,3
+103,Scotland,GB,EU,56.000,-4.000,civila,1879,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1881,120,1,6
+103,Scotland,GB,EU,56.000,-4.000,civila,1882,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1882,120,1,5
+103,Scotland,GB,EU,56.000,-4.000,civila,1883,120,1,5
+105,Mil,IT,EU,45.464,9.190,ppla,1855,120,1,2
 109,London,GB,EU,51.509,-0.126,pplc,1841,120,1,1
-109,London,GB,EU,51.509,-0.126,pplc,1878,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1882,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1827,120,0,8
-112,Ireland,IE,EU,53.000,-8.000,country,1828,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1830,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1831,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1832,120,0,8
-112,Ireland,IE,EU,53.000,-8.000,country,1833,120,0,9
-112,Ireland,IE,EU,53.000,-8.000,country,1834,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1835,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1836,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1837,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1838,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1839,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1840,120,0,7
-112,Ireland,IE,EU,53.000,-8.000,country,1841,120,0,11
+109,London,GB,EU,51.509,-0.126,pplc,1878,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1882,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1827,120,0,3
+112,Ireland,IE,EU,53.000,-8.000,country,1827,120,1,5
+112,Ireland,IE,EU,53.000,-8.000,country,1828,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1830,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1831,120,0,4
+112,Ireland,IE,EU,53.000,-8.000,country,1831,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1832,120,0,4
+112,Ireland,IE,EU,53.000,-8.000,country,1832,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1833,120,0,6
+112,Ireland,IE,EU,53.000,-8.000,country,1833,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1834,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1835,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1835,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1836,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1837,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1838,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1839,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1840,120,0,3
+112,Ireland,IE,EU,53.000,-8.000,country,1840,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1841,120,0,6
+112,Ireland,IE,EU,53.000,-8.000,country,1841,120,1,5
 112,Ireland,IE,EU,53.000,-8.000,country,1842,120,0,2
 112,Ireland,IE,EU,53.000,-8.000,country,1843,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1844,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1845,120,0,22
-112,Ireland,IE,EU,53.000,-8.000,country,1846,120,0,5
-112,Ireland,IE,EU,53.000,-8.000,country,1847,120,0,8
-112,Ireland,IE,EU,53.000,-8.000,country,1848,120,0,17
-112,Ireland,IE,EU,53.000,-8.000,country,1849,120,0,16
-112,Ireland,IE,EU,53.000,-8.000,country,1850,120,0,28
-112,Ireland,IE,EU,53.000,-8.000,country,1851,120,0,18
-112,Ireland,IE,EU,53.000,-8.000,country,1852,120,0,22
-112,Ireland,IE,EU,53.000,-8.000,country,1853,120,0,74
-112,Ireland,IE,EU,53.000,-8.000,country,1854,120,0,24
-112,Ireland,IE,EU,53.000,-8.000,country,1855,120,0,82
-112,Ireland,IE,EU,53.000,-8.000,country,1856,120,0,38
-112,Ireland,IE,EU,53.000,-8.000,country,1857,120,0,66
-112,Ireland,IE,EU,53.000,-8.000,country,1858,120,0,66
-112,Ireland,IE,EU,53.000,-8.000,country,1859,120,0,68
-112,Ireland,IE,EU,53.000,-8.000,country,1860,120,0,32
-112,Ireland,IE,EU,53.000,-8.000,country,1861,120,0,20
-112,Ireland,IE,EU,53.000,-8.000,country,1862,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1863,120,0,6
+112,Ireland,IE,EU,53.000,-8.000,country,1844,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1845,120,0,5
+112,Ireland,IE,EU,53.000,-8.000,country,1845,120,1,17
+112,Ireland,IE,EU,53.000,-8.000,country,1846,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1846,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1847,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1847,120,1,6
+112,Ireland,IE,EU,53.000,-8.000,country,1848,120,0,6
+112,Ireland,IE,EU,53.000,-8.000,country,1848,120,1,11
+112,Ireland,IE,EU,53.000,-8.000,country,1849,120,1,16
+112,Ireland,IE,EU,53.000,-8.000,country,1850,120,0,14
+112,Ireland,IE,EU,53.000,-8.000,country,1850,120,1,14
+112,Ireland,IE,EU,53.000,-8.000,country,1851,120,0,4
+112,Ireland,IE,EU,53.000,-8.000,country,1851,120,1,14
+112,Ireland,IE,EU,53.000,-8.000,country,1852,120,1,22
+112,Ireland,IE,EU,53.000,-8.000,country,1853,120,0,20
+112,Ireland,IE,EU,53.000,-8.000,country,1853,120,1,54
+112,Ireland,IE,EU,53.000,-8.000,country,1854,120,0,6
+112,Ireland,IE,EU,53.000,-8.000,country,1854,120,1,18
+112,Ireland,IE,EU,53.000,-8.000,country,1855,120,0,10
+112,Ireland,IE,EU,53.000,-8.000,country,1855,120,1,72
+112,Ireland,IE,EU,53.000,-8.000,country,1856,120,0,8
+112,Ireland,IE,EU,53.000,-8.000,country,1856,120,1,30
+112,Ireland,IE,EU,53.000,-8.000,country,1857,120,0,12
+112,Ireland,IE,EU,53.000,-8.000,country,1857,120,1,54
+112,Ireland,IE,EU,53.000,-8.000,country,1858,120,1,66
+112,Ireland,IE,EU,53.000,-8.000,country,1859,120,1,68
+112,Ireland,IE,EU,53.000,-8.000,country,1860,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1860,120,1,31
+112,Ireland,IE,EU,53.000,-8.000,country,1861,120,1,20
+112,Ireland,IE,EU,53.000,-8.000,country,1862,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1863,120,1,6
 112,Ireland,IE,EU,53.000,-8.000,country,1864,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1865,120,0,5
-112,Ireland,IE,EU,53.000,-8.000,country,1866,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1867,120,0,5
-112,Ireland,IE,EU,53.000,-8.000,country,1868,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1869,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1870,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1871,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1872,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1873,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1873,120,1,1
-112,Ireland,IE,EU,53.000,-8.000,country,1874,120,0,10
-112,Ireland,IE,EU,53.000,-8.000,country,1875,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1876,120,0,7
-112,Ireland,IE,EU,53.000,-8.000,country,1877,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1878,120,0,3
-112,Ireland,IE,EU,53.000,-8.000,country,1879,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1881,120,0,6
-112,Ireland,IE,EU,53.000,-8.000,country,1882,120,0,10
-112,Ireland,IE,EU,53.000,-8.000,country,1883,120,0,3
+112,Ireland,IE,EU,53.000,-8.000,country,1865,120,1,5
+112,Ireland,IE,EU,53.000,-8.000,country,1866,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1867,120,1,5
+112,Ireland,IE,EU,53.000,-8.000,country,1868,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1868,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1869,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1870,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1871,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1872,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1872,120,1,5
+112,Ireland,IE,EU,53.000,-8.000,country,1873,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1874,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1874,120,1,8
+112,Ireland,IE,EU,53.000,-8.000,country,1875,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1875,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1876,120,0,3
+112,Ireland,IE,EU,53.000,-8.000,country,1876,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1877,120,1,6
+112,Ireland,IE,EU,53.000,-8.000,country,1878,120,1,3
+112,Ireland,IE,EU,53.000,-8.000,country,1879,120,0,3
+112,Ireland,IE,EU,53.000,-8.000,country,1879,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1881,120,1,6
+112,Ireland,IE,EU,53.000,-8.000,country,1882,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1882,120,1,9
+112,Ireland,IE,EU,53.000,-8.000,country,1883,120,1,3
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1841,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1867,120,0,1
 191,Surrey,GB,EU,51.250,-0.333,civil,1841,120,1,1
 201,Bristol,GB,EU,51.455,-2.597,ppl,1841,120,1,1
-210,Us,US,NA,39.760,-98.500,country,1830,120,0,1
+210,Us,US,NA,39.760,-98.500,country,1830,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1831,120,0,4
-344,Great Britain,GB,EU,54.758,-2.695,country,1845,120,0,4
-344,Great Britain,GB,EU,54.758,-2.695,country,1856,116,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1858,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1845,120,1,4
+344,Great Britain,GB,EU,54.758,-2.695,country,1856,116,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1858,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1860,116,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1867,120,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1870,120,0,1
-345,Upper Canada,CA,NA,49.250,-84.500,civila,1880,116,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1851,120,0,2
-346,Canada,CA,NA,60.109,-113.643,country,1855,116,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1856,116,0,5
-346,Canada,CA,NA,60.109,-113.643,country,1857,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1870,120,1,1
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1880,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1851,120,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1855,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1856,116,1,5
+346,Canada,CA,NA,60.109,-113.643,country,1857,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1857,118,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1858,116,0,4
+346,Canada,CA,NA,60.109,-113.643,country,1858,116,1,4
 346,Canada,CA,NA,60.109,-113.643,country,1860,116,1,3
 346,Canada,CA,NA,60.109,-113.643,country,1862,116,1,1
 346,Canada,CA,NA,60.109,-113.643,country,1864,116,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1870,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1872,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1855,116,0,1
-347,United States,US,NA,39.760,-98.500,country,1856,116,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1827,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1830,120,0,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1831,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1833,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1834,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1836,120,0,6
-448,United Kingdom,GB,EU,54.758,-2.695,country,1837,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1838,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1839,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1840,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1841,120,0,8
+346,Canada,CA,NA,60.109,-113.643,country,1870,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1872,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1855,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1856,116,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1827,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1827,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1830,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1831,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1833,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1834,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,1,7
+448,United Kingdom,GB,EU,54.758,-2.695,country,1836,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1836,120,1,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1837,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1838,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1838,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1839,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1839,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1840,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1840,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1841,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1841,120,1,7
 448,United Kingdom,GB,EU,54.758,-2.695,country,1842,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1843,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1844,120,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1845,120,0,8
-448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1848,120,0,7
-448,United Kingdom,GB,EU,54.758,-2.695,country,1849,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1850,120,0,18
-448,United Kingdom,GB,EU,54.758,-2.695,country,1851,120,0,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1852,120,0,10
-448,United Kingdom,GB,EU,54.758,-2.695,country,1853,120,0,20
-448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,0,16
-448,United Kingdom,GB,EU,54.758,-2.695,country,1855,120,0,36
-448,United Kingdom,GB,EU,54.758,-2.695,country,1856,120,0,12
-448,United Kingdom,GB,EU,54.758,-2.695,country,1857,120,0,22
-448,United Kingdom,GB,EU,54.758,-2.695,country,1858,120,0,22
-448,United Kingdom,GB,EU,54.758,-2.695,country,1859,120,0,24
-448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,0,16
-448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,0,7
-448,United Kingdom,GB,EU,54.758,-2.695,country,1863,120,0,9
+448,United Kingdom,GB,EU,54.758,-2.695,country,1843,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1844,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1844,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1845,120,1,8
+448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1848,120,1,7
+448,United Kingdom,GB,EU,54.758,-2.695,country,1849,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1849,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1850,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1850,120,1,16
+448,United Kingdom,GB,EU,54.758,-2.695,country,1851,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1852,120,1,10
+448,United Kingdom,GB,EU,54.758,-2.695,country,1853,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1853,120,1,18
+448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,0,8
+448,United Kingdom,GB,EU,54.758,-2.695,country,1854,120,1,8
+448,United Kingdom,GB,EU,54.758,-2.695,country,1855,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1855,120,1,32
+448,United Kingdom,GB,EU,54.758,-2.695,country,1856,120,1,12
+448,United Kingdom,GB,EU,54.758,-2.695,country,1857,120,0,6
+448,United Kingdom,GB,EU,54.758,-2.695,country,1857,120,1,16
+448,United Kingdom,GB,EU,54.758,-2.695,country,1858,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1858,120,1,20
+448,United Kingdom,GB,EU,54.758,-2.695,country,1859,120,1,24
+448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,0,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,1,11
+448,United Kingdom,GB,EU,54.758,-2.695,country,1862,120,1,7
+448,United Kingdom,GB,EU,54.758,-2.695,country,1863,120,1,9
 448,United Kingdom,GB,EU,54.758,-2.695,country,1864,120,0,8
-448,United Kingdom,GB,EU,54.758,-2.695,country,1865,120,0,20
-448,United Kingdom,GB,EU,54.758,-2.695,country,1866,120,0,9
-448,United Kingdom,GB,EU,54.758,-2.695,country,1867,120,0,26
-448,United Kingdom,GB,EU,54.758,-2.695,country,1868,120,0,24
-448,United Kingdom,GB,EU,54.758,-2.695,country,1868,120,1,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1869,120,0,25
-448,United Kingdom,GB,EU,54.758,-2.695,country,1870,120,0,23
-448,United Kingdom,GB,EU,54.758,-2.695,country,1871,120,0,20
-448,United Kingdom,GB,EU,54.758,-2.695,country,1872,120,0,24
-448,United Kingdom,GB,EU,54.758,-2.695,country,1873,120,0,19
-448,United Kingdom,GB,EU,54.758,-2.695,country,1874,120,0,14
-448,United Kingdom,GB,EU,54.758,-2.695,country,1875,120,0,21
-448,United Kingdom,GB,EU,54.758,-2.695,country,1876,120,0,18
-448,United Kingdom,GB,EU,54.758,-2.695,country,1877,120,0,22
-448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,0,22
-448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,0,20
-448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,0,33
-448,United Kingdom,GB,EU,54.758,-2.695,country,1882,120,0,36
-448,United Kingdom,GB,EU,54.758,-2.695,country,1883,120,0,20
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,1
-480,Tain,GB,EU,57.809,-4.060,ppl,1831,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1865,120,1,20
+448,United Kingdom,GB,EU,54.758,-2.695,country,1866,120,1,9
+448,United Kingdom,GB,EU,54.758,-2.695,country,1867,120,1,26
+448,United Kingdom,GB,EU,54.758,-2.695,country,1868,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1868,120,1,23
+448,United Kingdom,GB,EU,54.758,-2.695,country,1869,120,1,25
+448,United Kingdom,GB,EU,54.758,-2.695,country,1870,120,1,23
+448,United Kingdom,GB,EU,54.758,-2.695,country,1871,120,1,20
+448,United Kingdom,GB,EU,54.758,-2.695,country,1872,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1872,120,1,22
+448,United Kingdom,GB,EU,54.758,-2.695,country,1873,120,1,19
+448,United Kingdom,GB,EU,54.758,-2.695,country,1874,120,0,10
+448,United Kingdom,GB,EU,54.758,-2.695,country,1874,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1875,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1875,120,1,19
+448,United Kingdom,GB,EU,54.758,-2.695,country,1876,120,0,14
+448,United Kingdom,GB,EU,54.758,-2.695,country,1876,120,1,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1877,120,1,22
+448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,1,22
+448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,0,17
+448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,1,33
+448,United Kingdom,GB,EU,54.758,-2.695,country,1882,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1882,120,1,34
+448,United Kingdom,GB,EU,54.758,-2.695,country,1883,120,1,20
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,1,1
+480,Tain,GB,EU,57.809,-4.060,ppl,1831,120,1,1
 505,Manchester,GB,EU,53.481,-2.237,ppl,1841,120,1,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1870,120,0,1
-628,Brighton,GB,EU,50.828,-0.139,ppl,1854,120,0,2
-777,East India,IN,AS,22.000,79.000,country,1831,120,0,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1870,120,1,1
+628,Brighton,GB,EU,50.828,-0.139,ppl,1854,120,1,2
+777,East India,IN,AS,22.000,79.000,country,1831,120,1,1
 777,East India,IN,AS,22.000,79.000,country,1840,120,0,1
-777,East India,IN,AS,22.000,79.000,country,1843,120,0,2
-777,East India,IN,AS,22.000,79.000,country,1874,120,0,1
-961,Union Of South Africa,ZA,AF,-29.000,24.000,country,1916,120,0,1
-979,Lancashire,GB,EU,53.833,-2.500,civil,1863,120,0,2
-979,Lancashire,GB,EU,53.833,-2.500,civil,1870,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1870,120,0,1
-1018,Northern Rhodesia,ZM,AF,-14.333,28.500,country,1916,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1870,120,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1843,120,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1858,116,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1870,120,0,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1858,116,0,1
-1147,Guernsey,GG,EU,49.583,-2.333,civil,1835,120,0,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1870,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1843,120,1,2
+777,East India,IN,AS,22.000,79.000,country,1874,120,1,1
+961,Union Of South Africa,ZA,AF,-29.000,24.000,country,1916,120,1,1
+979,Lancashire,GB,EU,53.833,-2.500,civil,1863,120,1,2
+979,Lancashire,GB,EU,53.833,-2.500,civil,1870,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1870,120,1,1
+1018,Northern Rhodesia,ZM,AF,-14.333,28.500,country,1916,120,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1870,120,1,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1843,120,1,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1858,116,1,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1870,120,1,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1858,116,1,1
+1147,Guernsey,GG,EU,49.583,-2.333,civil,1835,120,1,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1870,120,1,1
 1555,Newcastle,GB,EU,54.973,-1.614,ppl,1841,120,1,1
-1555,Newcastle,GB,EU,54.973,-1.614,ppl,1843,120,0,1
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1855,116,0,3
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1856,116,0,2
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1857,116,0,3
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1843,120,1,1
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1855,116,1,3
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1856,116,1,2
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1857,116,1,3
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1896,116,1,1
-1644,Persia,IR,AS,32.000,53.000,country,1857,120,0,2
-1792,West India,IN,AS,22.000,79.000,country,1843,120,0,1
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1853,120,0,2
-2015,Greenwich,GB,EU,51.450,0.050,civil,1854,120,0,2
-2139,British Columbia,CA,NA,54.000,-125.003,civila,1870,120,0,1
-2142,Quebec,CA,NA,46.812,-71.215,ppla,1843,120,0,1
-2142,Quebec,CA,NA,46.812,-71.215,ppla,1855,116,0,3
-2142,Quebec,CA,NA,46.812,-71.215,ppla,1856,116,0,2
-2142,Quebec,CA,NA,46.812,-71.215,ppla,1857,116,0,3
+1644,Persia,IR,AS,32.000,53.000,country,1857,120,1,2
+1792,West India,IN,AS,22.000,79.000,country,1843,120,1,1
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1853,120,1,2
+2015,Greenwich,GB,EU,51.450,0.050,civil,1854,120,1,2
+2139,British Columbia,CA,NA,54.000,-125.003,civila,1870,120,1,1
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1843,120,1,1
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1855,116,1,3
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1856,116,1,2
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1857,116,1,3
 2174,Aberdeen,GB,EU,57.144,-2.098,ppl,1831,120,1,1
-3067,Winchester,US,NA,42.452,-71.137,ppl,1871,120,0,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1877,120,0,1
+3067,Winchester,US,NA,42.452,-71.137,ppl,1871,120,1,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1877,120,1,1
 3382,Perth,AU,OC,-31.952,115.861,ppla,1831,120,1,1
 4589,Ayr,GB,EU,55.463,-4.634,ppl,1831,120,1,1
 5868,Elgin,US,NA,42.037,-88.281,ppl,1831,120,1,1
-6646,Geneva,CH,EU,46.202,6.146,ppla,1845,120,0,4
-7126,Canada West,CA,NA,49.250,-84.500,civila,1859,116,0,1
-7245,Cavendish,US,NA,43.382,-72.608,ppl,1885,120,0,2
+6646,Geneva,CH,EU,46.202,6.146,ppla,1845,120,1,4
+7126,Canada West,CA,NA,49.250,-84.500,civila,1859,116,1,1
+7245,Cavendish,US,NA,43.382,-72.608,ppl,1885,120,1,2
 8833,Uni,RU,EU,57.751,51.491,ppl,1860,120,0,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1843,120,0,1
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1851,116,0,2
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1851,120,0,2
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1853,116,0,1
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1855,116,0,1
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1856,116,0,1
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1857,116,0,2
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1858,116,0,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1843,120,1,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1851,116,1,2
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1851,120,1,2
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1853,116,1,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1855,116,1,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1856,116,1,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1857,116,0,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1857,116,1,1
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1858,116,1,1
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1859,116,1,2
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1860,116,1,3
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1862,116,1,3
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1864,116,1,3
-10831,Province Of Canada,CA,NA,60.109,-113.643,country,1865,116,0,4
+10831,Province Of Canada,CA,NA,60.109,-113.643,country,1865,116,1,4
 10953,Arnold,US,NA,39.032,-76.503,ppl,1892,116,1,1
-11350,Stockport,GB,EU,53.410,-2.158,ppl,1863,120,0,1
-12243,Rochdale,GB,EU,53.583,-2.167,civil,1865,120,0,1
-13098,Durham,US,NA,35.994,-78.899,ppl,1857,120,0,2
+11350,Stockport,GB,EU,53.410,-2.158,ppl,1863,120,1,1
+12243,Rochdale,GB,EU,53.583,-2.167,civil,1865,120,1,1
+13098,Durham,US,NA,35.994,-78.899,ppl,1857,120,1,2
 13670,Aberdeen,US,NA,39.510,-76.164,ppl,1833,120,0,1
 14038,Argyle,US,NA,33.121,-97.183,ppl,1831,120,1,1
 14290,Kincardine,GB,EU,56.067,-3.717,ppl,1833,120,0,1
-14955,Southern Rhodesia,ZW,AF,-19.000,29.750,country,1916,120,0,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1856,120,0,4
-17677,Wales,GB,EU,52.500,-3.500,civila,1874,120,0,4
-17678,Rato,PK,AS,27.803,68.287,ppl,1853,120,0,2
-18152,Balerno,GB,EU,55.884,-3.340,ppl,1827,120,0,2
-19576,Macclesfield,GB,EU,53.260,-2.126,ppl,1863,120,0,1
-20344,Rom,IT,EU,41.895,12.484,pplc,1854,120,0,2
-20344,Rom,IT,EU,41.895,12.484,pplc,1855,120,0,4
-20557,Inverness,GB,EU,57.479,-4.224,ppl,1827,120,0,1
+14955,Southern Rhodesia,ZW,AF,-19.000,29.750,country,1916,120,1,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1856,120,1,4
+17677,Wales,GB,EU,52.500,-3.500,civila,1874,120,1,4
+17678,Rato,PK,AS,27.803,68.287,ppl,1853,120,1,2
+18152,Balerno,GB,EU,55.884,-3.340,ppl,1827,120,1,2
+19576,Macclesfield,GB,EU,53.260,-2.126,ppl,1863,120,1,1
+20344,Rom,IT,EU,41.895,12.484,pplc,1854,120,1,2
+20344,Rom,IT,EU,41.895,12.484,pplc,1855,120,1,4
+20557,Inverness,GB,EU,57.479,-4.224,ppl,1827,120,1,1
 20557,Inverness,GB,EU,57.479,-4.224,ppl,1831,120,1,1
 30799,Montrose,GB,EU,56.700,-2.450,ppl,1831,120,1,1
-33050,Miramichi,CA,NA,47.029,-65.502,ppl,1843,120,0,1
-33176,Cromarty,GB,EU,57.681,-4.034,ppl,1831,120,0,2
-33592,Stockton,GB,EU,54.568,-1.319,ppl,1843,120,0,1
-34351,City Police,GB,EU,51.513,-0.092,ppl,1853,120,0,2
-43051,Seafield,GB,EU,55.967,-3.150,ppl,1831,120,0,2
+33050,Miramichi,CA,NA,47.029,-65.502,ppl,1843,120,1,1
+33176,Cromarty,GB,EU,57.681,-4.034,ppl,1831,120,1,2
+33592,Stockton,GB,EU,54.568,-1.319,ppl,1843,120,1,1
+34351,City Police,GB,EU,51.513,-0.092,ppl,1853,120,1,2
+43051,Seafield,GB,EU,55.967,-3.150,ppl,1831,120,1,2
 73108,Linlithgow,GB,EU,55.917,-3.500,civil,1831,120,1,1
-108347,Northumberland,US,NA,44.563,-71.559,ppl,1857,120,0,2
-115569,Helmsdale,GB,EU,58.117,-3.653,ppl,1831,120,0,1
-129607,County Of Clare,IE,EU,52.833,-9.000,civil,1847,120,0,1
-130097,Ecclefechan,GB,EU,55.059,-3.267,ppl,1827,120,0,1
-141597,Banff,GB,EU,57.665,-2.530,ppl,1827,120,0,1
-145780,Charterhouse,GB,EU,51.299,-2.716,ppl,1871,120,0,1
-150013,Beauly,GB,EU,57.484,-4.459,ppl,1831,120,0,1
-158497,Portsoy,GB,EU,57.681,-2.690,ppl,1827,120,0,1
-202646,Fortrose,GB,EU,57.581,-4.133,ppl,1827,120,0,1
-210981,Kippen,GB,EU,56.127,-4.171,ppl,1827,120,0,1
-306406,Diocese Of Durham,US,NA,35.994,-78.899,ppl,1856,120,0,2
-656510,Gargunnock,GB,EU,56.125,-4.083,ppl,1827,120,0,2
-844612,Sligo Borough,IE,EU,54.270,-8.469,ppl,1856,120,0,2
+108347,Northumberland,US,NA,44.563,-71.559,ppl,1857,120,1,2
+115569,Helmsdale,GB,EU,58.117,-3.653,ppl,1831,120,1,1
+129607,County Of Clare,IE,EU,52.833,-9.000,civil,1847,120,1,1
+130097,Ecclefechan,GB,EU,55.059,-3.267,ppl,1827,120,1,1
+141597,Banff,GB,EU,57.665,-2.530,ppl,1827,120,1,1
+145780,Charterhouse,GB,EU,51.299,-2.716,ppl,1871,120,1,1
+150013,Beauly,GB,EU,57.484,-4.459,ppl,1831,120,1,1
+158497,Portsoy,GB,EU,57.681,-2.690,ppl,1827,120,1,1
+202646,Fortrose,GB,EU,57.581,-4.133,ppl,1827,120,1,1
+210981,Kippen,GB,EU,56.127,-4.171,ppl,1827,120,1,1
+306406,Diocese Of Durham,US,NA,35.994,-78.899,ppl,1856,120,1,2
+656510,Gargunnock,GB,EU,56.125,-4.083,ppl,1827,120,1,2
+844612,Sligo Borough,IE,EU,54.270,-8.469,ppl,1856,120,1,2
 1023420,Svints,TJ,AS,40.492,69.702,ppl,1842,120,0,1

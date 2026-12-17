@@ -7,7 +7,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 50,Jamaica,JM,NA,18.167,-77.250,country,1888,118,1,1
 50,Jamaica,JM,NA,18.167,-77.250,country,1889,118,1,1
 50,Jamaica,JM,NA,18.167,-77.250,country,1890,118,1,3
-56,England,GB,EU,52.160,-0.703,civila,1878,118,0,1
+56,England,GB,EU,52.160,-0.703,civila,1878,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1878,118,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1879,118,1,2
 109,London,GB,EU,51.509,-0.126,pplc,1882,118,1,1
@@ -43,7 +43,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 840,Trinidad,TT,NA,11.000,-61.000,country,1874,118,0,1
 1091,Porto,PT,EU,41.150,-8.611,ppla,1890,118,1,2
 1091,Porto,PT,EU,41.150,-8.611,ppla,1891,118,1,3
-1114,Barbadoes,BB,NA,13.167,-59.533,country,1874,118,0,2
+1114,Barbadoes,BB,NA,13.167,-59.533,country,1874,118,0,1
+1114,Barbadoes,BB,NA,13.167,-59.533,country,1874,118,1,1
 1114,Barbadoes,BB,NA,13.167,-59.533,country,1892,118,1,1
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1886,118,1,1
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1887,118,1,6
@@ -82,8 +83,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11013,London,CA,NA,42.983,-81.233,ppl,1883,118,1,1
 11013,London,CA,NA,42.983,-81.233,ppl,1887,118,1,1
 11026,Man,CA,NA,55.000,-97.000,civila,1891,118,1,1
-11934,Co.,US,NA,39.000,-105.501,civila,1894,120,0,5
-11934,Co.,US,NA,39.000,-105.501,civila,1894,120,1,18
+11934,Co.,US,NA,39.000,-105.501,civila,1894,120,1,23
 18676,Vermillion,US,NA,42.779,-96.929,ppl,1887,118,1,1
 18676,Vermillion,US,NA,42.779,-96.929,ppl,1888,118,1,1
 18676,Vermillion,US,NA,42.779,-96.929,ppl,1889,118,1,2
@@ -94,11 +94,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 20508,Sel,KR,AS,37.568,126.978,pplc,1892,118,1,1
 20667,Black Diamond,US,NA,47.309,-122.003,ppl,1892,118,1,1
 37136,Downey,US,NA,33.940,-118.133,ppl,1879,118,1,1
-38524,Tarragona,ES,EU,41.117,1.250,ppl,1878,118,0,1
+38524,Tarragona,ES,EU,41.117,1.250,ppl,1878,118,1,1
 50567,Syrie,SY,AS,35.000,38.000,country,1879,118,1,1
 52239,Bage,BR,SA,-31.331,-54.107,ppl,1891,118,1,1
 55801,Paris,US,NA,39.611,-87.696,ppl,1889,118,1,1
-57745,Al,US,NA,32.750,-86.750,civila,1878,118,0,1
+57745,Al,US,NA,32.750,-86.750,civila,1878,118,1,1
 79307,Grenoble,FR,EU,45.167,5.717,ppl,1892,118,1,1
 87123,Harpenden,GB,EU,51.817,-0.357,ppl,1894,120,1,1
 96207,St,US,NA,44.501,-75.116,civil,1881,118,1,1
@@ -114,5 +114,5 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 355746,Vostizza,GR,EU,38.249,22.082,ppl,1883,118,1,1
 355746,Vostizza,GR,EU,38.249,22.082,ppl,1885,118,1,1
 392513,Wa,GH,AF,10.061,-2.502,ppla,1891,118,1,1
-835014,Chelsea,US,NA,36.536,-95.432,ppl,1894,120,0,1
+835014,Chelsea,US,NA,36.536,-95.432,ppl,1894,120,1,1
 841217,Wheathampstead,GB,EU,51.811,-0.294,ppl,1894,120,1,1

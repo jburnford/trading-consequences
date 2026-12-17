@@ -6,11 +6,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 97,France,FR,EU,46.000,2.000,country,1909,120,1,26
 97,France,FR,EU,46.000,2.000,country,1910,120,1,2
 97,France,FR,EU,46.000,2.000,country,1914,120,1,34
-110,China,CN,AS,35.000,105.000,country,1869,120,0,1
+110,China,CN,AS,35.000,105.000,country,1869,120,1,1
 110,China,CN,AS,35.000,105.000,country,1910,120,1,1
 110,China,CN,AS,35.000,105.000,country,1911,120,1,1
 110,China,CN,AS,35.000,105.000,country,1914,120,1,6
-112,Ireland,IE,EU,53.000,-8.000,country,1866,120,0,1
+112,Ireland,IE,EU,53.000,-8.000,country,1866,120,1,1
 247,Tunis,TN,AF,34.000,9.000,country,1909,120,1,2
 247,Tunis,TN,AF,34.000,9.000,country,1914,120,1,16
 283,Austria,AT,EU,47.333,13.333,country,1914,120,1,8
@@ -33,15 +33,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,6
 476,Russia,RU,EU,60.000,100.000,country,1909,120,1,4
 476,Russia,RU,EU,60.000,100.000,country,1914,120,1,1
-777,East India,IN,AS,22.000,79.000,country,1838,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1838,120,1,1
 780,Netherlands,NL,EU,52.250,5.750,country,1909,120,1,8
 780,Netherlands,NL,EU,52.250,5.750,country,1914,120,1,12
 959,Portugal,PT,EU,39.695,-8.131,country,1909,120,1,4
 982,Belgium,BE,EU,50.750,4.500,country,1909,120,1,2
 982,Belgium,BE,EU,50.750,4.500,country,1914,120,1,2
 1028,Roumania,RO,EU,46.000,25.000,country,1909,120,1,2
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1838,120,0,1
-1187,Co,US,NA,39.000,-105.501,civila,1918,120,0,1
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1838,120,1,1
+1187,Co,US,NA,39.000,-105.501,civila,1918,120,1,1
 1407,Sweden,SE,EU,62.000,15.000,country,1909,120,1,2
 1407,Sweden,SE,EU,62.000,15.000,country,1914,120,1,6
 1529,Venezuela,VE,SA,8.000,-66.000,country,1909,120,1,2
@@ -53,4 +53,4 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 4597,Hungary,HU,EU,47.000,20.000,country,1914,120,1,8
 7286,Porto Rico,PR,NA,18.248,-66.500,civil,1909,120,1,2
 65543,Ar,US,NA,34.750,-92.500,civila,1914,120,1,1
-122051,Ore,US,NA,44.000,-120.501,civila,1868,120,0,1
+122051,Ore,US,NA,44.000,-120.501,civila,1868,120,1,1

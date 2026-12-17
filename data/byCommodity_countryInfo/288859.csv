@@ -4,8 +4,8 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 92,Glasgow,GB,EU,55.865,-4.258,ppl,1840,120,1,1
 92,Glasgow,GB,EU,55.865,-4.258,ppl,1841,120,1,4
 109,London,GB,EU,51.509,-0.126,pplc,1838,120,1,3
-109,London,GB,EU,51.509,-0.126,pplc,1842,120,0,1
-110,China,CN,AS,35.000,105.000,country,1883,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1842,120,1,1
+110,China,CN,AS,35.000,105.000,country,1883,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1838,120,1,5
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1839,120,1,1
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1840,120,1,6
@@ -17,13 +17,13 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 198,Belfast,GB,EU,54.583,-5.933,ppla,1842,120,1,1
 201,Bristol,GB,EU,51.455,-2.597,ppl,1838,120,1,2
 201,Bristol,GB,EU,51.455,-2.597,ppl,1842,120,1,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1890,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1891,120,0,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1894,120,0,2
-380,Germany,DE,EU,51.500,10.500,country,1890,120,0,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1890,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1891,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1894,120,1,2
+380,Germany,DE,EU,51.500,10.500,country,1890,120,1,2
 391,Copenhagen,DK,EU,55.676,12.566,pplc,1838,120,1,2
 449,Swansea,GB,EU,51.621,-3.943,ppl,1838,120,1,1
-476,Russia,RU,EU,60.000,100.000,country,1894,120,0,2
+476,Russia,RU,EU,60.000,100.000,country,1894,120,1,2
 629,Londonderry,GB,EU,54.998,-7.309,ppl,1838,120,1,1
 629,Londonderry,GB,EU,54.998,-7.309,ppl,1842,120,1,1
 629,Londonderry,GB,EU,54.998,-7.309,ppl,1851,120,1,2
@@ -31,7 +31,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1838,120,1,4
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1839,120,1,1
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1842,120,1,1
-1187,Co,US,NA,39.000,-105.501,civila,1879,120,0,1
+1187,Co,US,NA,39.000,-105.501,civila,1879,120,1,1
 1380,Anstruther,GB,EU,56.223,-2.702,ppl,1838,120,1,1
 1468,Boston,US,NA,42.358,-71.060,ppla,1838,120,1,1
 1555,Newcastle,GB,EU,54.973,-1.614,ppl,1838,120,1,22
@@ -61,7 +61,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 7706,Sligo,IE,EU,54.270,-8.469,ppl,1838,120,1,2
 7706,Sligo,IE,EU,54.270,-8.469,ppl,1842,120,1,1
 12194,Fort William,GB,EU,56.816,-5.112,ppl,1838,120,1,4
-12194,Fort William,GB,EU,56.816,-5.112,ppl,1842,120,0,1
+12194,Fort William,GB,EU,56.816,-5.112,ppl,1842,120,1,1
 13721,Lerwick,GB,EU,60.155,-1.149,ppl,1838,120,1,1
 13723,Stromness,GB,EU,58.965,-3.296,ppl,1838,120,1,1
 13823,Berwick,GB,EU,55.783,-2.000,ppl,1838,120,1,2
@@ -83,11 +83,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 20557,Inverness,GB,EU,57.479,-4.224,ppl,1851,120,1,16
 21473,Macduff,GB,EU,57.670,-2.497,ppl,1841,120,1,1
 23072,Port Glasgow,GB,EU,55.935,-4.690,ppl,1838,120,1,1
-23072,Port Glasgow,GB,EU,55.935,-4.690,ppl,1879,120,0,1
+23072,Port Glasgow,GB,EU,55.935,-4.690,ppl,1879,120,1,1
 25474,Stranraer,GB,EU,54.902,-5.027,ppl,1841,120,1,1
 26172,Kirkcudbright,GB,EU,54.838,-4.049,ppl,1839,120,1,2
 26172,Kirkcudbright,GB,EU,54.838,-4.049,ppl,1841,120,1,2
-26172,Kirkcudbright,GB,EU,54.838,-4.049,ppl,1842,120,0,1
+26172,Kirkcudbright,GB,EU,54.838,-4.049,ppl,1842,120,1,1
 26672,Oban,GB,EU,56.413,-5.471,ppl,1840,120,1,2
 27026,Arbroath,GB,EU,56.563,-2.587,ppl,1841,120,1,1
 27158,Dingwall,GB,EU,57.595,-4.427,ppl,1838,120,1,1
@@ -102,20 +102,18 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 33175,Maryport,GB,EU,54.714,-3.495,ppl,1841,120,1,1
 33176,Cromarty,GB,EU,57.681,-4.034,ppl,1838,120,1,1
 33176,Cromarty,GB,EU,57.681,-4.034,ppl,1840,120,1,2
-33176,Cromarty,GB,EU,57.681,-4.034,ppl,1842,120,0,1
-33176,Cromarty,GB,EU,57.681,-4.034,ppl,1842,120,1,3
+33176,Cromarty,GB,EU,57.681,-4.034,ppl,1842,120,1,4
 33176,Cromarty,GB,EU,57.681,-4.034,ppl,1851,120,1,2
-33230,Morrison,US,NA,41.810,-89.965,ppl,1842,120,0,2
-33230,Morrison,US,NA,41.810,-89.965,ppl,1842,120,1,1
+33230,Morrison,US,NA,41.810,-89.965,ppl,1842,120,1,3
 39403,Buckie,GB,EU,57.676,-2.962,ppl,1838,120,1,1
 39403,Buckie,GB,EU,57.676,-2.962,ppl,1840,120,1,1
 44333,Astoria,US,NA,46.188,-123.831,ppl,1887,120,1,4
 115569,Helmsdale,GB,EU,58.117,-3.653,ppl,1838,120,1,2
-120211,Dugal,PH,AS,13.624,123.161,ppl,1842,120,0,1
+120211,Dugal,PH,AS,13.624,123.161,ppl,1842,120,1,1
 121261,Newburgh,GB,EU,57.300,-2.000,ppl,1838,120,1,1
 124955,Troon,GB,EU,55.544,-4.663,ppl,1851,120,1,2
 130697,Brora,GB,EU,58.010,-3.852,ppl,1838,120,1,1
-135274,Portaferry,GB,EU,54.381,-5.546,ppl,1842,120,0,1
+135274,Portaferry,GB,EU,54.381,-5.546,ppl,1842,120,1,1
 135315,Inverkeithing,GB,EU,56.033,-3.396,ppl,1839,120,1,1
 141597,Banff,GB,EU,57.665,-2.530,ppl,1838,120,1,4
 141597,Banff,GB,EU,57.665,-2.530,ppl,1839,120,1,1
@@ -132,7 +130,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 170172,Tobermory,GB,EU,56.625,-6.069,ppl,1842,120,1,1
 182893,Inverness,US,NA,48.557,-110.684,ppl,1840,120,1,2
 183215,Bo'Ness,GB,EU,56.017,-3.617,ppl,1839,120,1,2
-184074,Wishaw,GB,EU,55.767,-3.917,ppl,1879,120,0,1
+184074,Wishaw,GB,EU,55.767,-3.917,ppl,1879,120,1,1
 199513,Dunean,US,NA,34.825,-82.419,ppl,1838,120,1,1
 238278,Invergordon,GB,EU,57.689,-4.167,ppl,1851,120,1,2
 265765,Fraserburgh,GB,EU,57.687,-2.018,ppl,1838,120,1,3

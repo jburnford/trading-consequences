@@ -1,163 +1,113 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 90,America,US,NA,39.760,-98.500,country,1886,120,1,1
-90,America,US,NA,39.760,-98.500,country,1888,120,0,1
+90,America,US,NA,39.760,-98.500,country,1888,120,1,1
 90,America,US,NA,39.760,-98.500,country,1890,120,1,1
 90,America,US,NA,39.760,-98.500,country,1891,120,1,1
-97,France,FR,EU,46.000,2.000,country,1876,120,0,1
-97,France,FR,EU,46.000,2.000,country,1877,120,0,1
-110,China,CN,AS,35.000,105.000,country,1876,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1884,120,0,3
-129,Italy,IT,EU,42.833,12.833,country,1885,120,0,4
-129,Italy,IT,EU,42.833,12.833,country,1886,120,0,4
-129,Italy,IT,EU,42.833,12.833,country,1886,120,1,2
-129,Italy,IT,EU,42.833,12.833,country,1887,120,0,5
-129,Italy,IT,EU,42.833,12.833,country,1887,120,1,1
-129,Italy,IT,EU,42.833,12.833,country,1888,120,0,4
-129,Italy,IT,EU,42.833,12.833,country,1888,120,1,2
-129,Italy,IT,EU,42.833,12.833,country,1889,120,0,7
+97,France,FR,EU,46.000,2.000,country,1876,120,1,1
+97,France,FR,EU,46.000,2.000,country,1877,120,1,1
+110,China,CN,AS,35.000,105.000,country,1876,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1884,120,1,3
+129,Italy,IT,EU,42.833,12.833,country,1885,120,1,4
+129,Italy,IT,EU,42.833,12.833,country,1886,120,1,6
+129,Italy,IT,EU,42.833,12.833,country,1887,120,1,6
+129,Italy,IT,EU,42.833,12.833,country,1888,120,1,6
+129,Italy,IT,EU,42.833,12.833,country,1889,120,1,7
 129,Italy,IT,EU,42.833,12.833,country,1890,120,1,1
-129,Italy,IT,EU,42.833,12.833,country,1891,120,0,7
-129,Italy,IT,EU,42.833,12.833,country,1891,120,1,1
-129,Italy,IT,EU,42.833,12.833,country,1894,120,0,1
-129,Italy,IT,EU,42.833,12.833,country,1894,120,1,1
-210,Us,US,NA,39.760,-98.500,country,1885,120,0,1
-318,Greece,GR,EU,39.000,22.000,country,1892,120,0,3
-318,Greece,GR,EU,39.000,22.000,country,1892,120,1,2
-318,Greece,GR,EU,39.000,22.000,country,1894,120,0,4
-318,Greece,GR,EU,39.000,22.000,country,1894,120,1,3
-340,Good Hope,US,NA,34.116,-86.864,ppl,1886,120,0,3
-340,Good Hope,US,NA,34.116,-86.864,ppl,1888,120,0,1
-340,Good Hope,US,NA,34.116,-86.864,ppl,1888,120,1,2
-340,Good Hope,US,NA,34.116,-86.864,ppl,1889,120,0,2
-347,United States,US,NA,39.760,-98.500,country,1885,120,0,12
-347,United States,US,NA,39.760,-98.500,country,1886,120,0,15
-347,United States,US,NA,39.760,-98.500,country,1886,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1887,120,0,14
-347,United States,US,NA,39.760,-98.500,country,1887,120,1,3
-347,United States,US,NA,39.760,-98.500,country,1888,120,0,11
-347,United States,US,NA,39.760,-98.500,country,1888,120,1,6
-347,United States,US,NA,39.760,-98.500,country,1889,120,0,22
+129,Italy,IT,EU,42.833,12.833,country,1891,120,1,8
+129,Italy,IT,EU,42.833,12.833,country,1894,120,1,2
+210,Us,US,NA,39.760,-98.500,country,1885,120,1,1
+318,Greece,GR,EU,39.000,22.000,country,1892,120,1,5
+318,Greece,GR,EU,39.000,22.000,country,1894,120,1,7
+340,Good Hope,US,NA,34.116,-86.864,ppl,1886,120,1,3
+340,Good Hope,US,NA,34.116,-86.864,ppl,1888,120,1,3
+340,Good Hope,US,NA,34.116,-86.864,ppl,1889,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1885,120,1,12
+347,United States,US,NA,39.760,-98.500,country,1886,120,1,20
+347,United States,US,NA,39.760,-98.500,country,1887,120,1,17
+347,United States,US,NA,39.760,-98.500,country,1888,120,1,17
+347,United States,US,NA,39.760,-98.500,country,1889,120,1,22
 347,United States,US,NA,39.760,-98.500,country,1890,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1891,120,0,20
-347,United States,US,NA,39.760,-98.500,country,1891,120,1,6
-347,United States,US,NA,39.760,-98.500,country,1892,120,0,5
-347,United States,US,NA,39.760,-98.500,country,1892,120,1,5
-347,United States,US,NA,39.760,-98.500,country,1894,120,0,14
-347,United States,US,NA,39.760,-98.500,country,1894,120,1,8
-371,Spain,ES,EU,40.000,-4.000,country,1884,120,0,4
-371,Spain,ES,EU,40.000,-4.000,country,1885,120,0,4
-371,Spain,ES,EU,40.000,-4.000,country,1886,120,0,6
-371,Spain,ES,EU,40.000,-4.000,country,1886,120,1,2
-371,Spain,ES,EU,40.000,-4.000,country,1887,120,0,5
-371,Spain,ES,EU,40.000,-4.000,country,1887,120,1,1
-371,Spain,ES,EU,40.000,-4.000,country,1888,120,0,4
-371,Spain,ES,EU,40.000,-4.000,country,1888,120,1,2
-371,Spain,ES,EU,40.000,-4.000,country,1889,120,0,9
+347,United States,US,NA,39.760,-98.500,country,1891,120,1,26
+347,United States,US,NA,39.760,-98.500,country,1892,120,1,10
+347,United States,US,NA,39.760,-98.500,country,1894,120,1,22
+371,Spain,ES,EU,40.000,-4.000,country,1884,120,1,4
+371,Spain,ES,EU,40.000,-4.000,country,1885,120,1,4
+371,Spain,ES,EU,40.000,-4.000,country,1886,120,1,8
+371,Spain,ES,EU,40.000,-4.000,country,1887,120,1,6
+371,Spain,ES,EU,40.000,-4.000,country,1888,120,1,6
+371,Spain,ES,EU,40.000,-4.000,country,1889,120,1,9
 371,Spain,ES,EU,40.000,-4.000,country,1890,120,1,2
-371,Spain,ES,EU,40.000,-4.000,country,1891,120,0,21
-371,Spain,ES,EU,40.000,-4.000,country,1891,120,1,6
-371,Spain,ES,EU,40.000,-4.000,country,1892,120,0,7
-371,Spain,ES,EU,40.000,-4.000,country,1892,120,1,6
-371,Spain,ES,EU,40.000,-4.000,country,1894,120,0,17
-371,Spain,ES,EU,40.000,-4.000,country,1894,120,1,10
-380,Germany,DE,EU,51.500,10.500,country,1880,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1881,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1882,120,0,2
-380,Germany,DE,EU,51.500,10.500,country,1883,120,0,1
-380,Germany,DE,EU,51.500,10.500,country,1892,120,0,3
-380,Germany,DE,EU,51.500,10.500,country,1892,120,1,2
-380,Germany,DE,EU,51.500,10.500,country,1894,120,0,5
-380,Germany,DE,EU,51.500,10.500,country,1894,120,1,3
-476,Russia,RU,EU,60.000,100.000,country,1882,120,0,1
-959,Portugal,PT,EU,39.695,-8.131,country,1884,120,0,3
-959,Portugal,PT,EU,39.695,-8.131,country,1885,120,0,4
-959,Portugal,PT,EU,39.695,-8.131,country,1886,120,0,6
-959,Portugal,PT,EU,39.695,-8.131,country,1886,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1887,120,0,5
-959,Portugal,PT,EU,39.695,-8.131,country,1887,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1888,120,0,3
-959,Portugal,PT,EU,39.695,-8.131,country,1888,120,1,2
-959,Portugal,PT,EU,39.695,-8.131,country,1889,120,0,9
+371,Spain,ES,EU,40.000,-4.000,country,1891,120,1,27
+371,Spain,ES,EU,40.000,-4.000,country,1892,120,1,13
+371,Spain,ES,EU,40.000,-4.000,country,1894,120,1,27
+380,Germany,DE,EU,51.500,10.500,country,1880,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1881,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1882,120,1,2
+380,Germany,DE,EU,51.500,10.500,country,1883,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1892,120,1,5
+380,Germany,DE,EU,51.500,10.500,country,1894,120,1,8
+476,Russia,RU,EU,60.000,100.000,country,1882,120,1,1
+959,Portugal,PT,EU,39.695,-8.131,country,1884,120,1,3
+959,Portugal,PT,EU,39.695,-8.131,country,1885,120,1,4
+959,Portugal,PT,EU,39.695,-8.131,country,1886,120,1,7
+959,Portugal,PT,EU,39.695,-8.131,country,1887,120,1,6
+959,Portugal,PT,EU,39.695,-8.131,country,1888,120,1,5
+959,Portugal,PT,EU,39.695,-8.131,country,1889,120,1,9
 959,Portugal,PT,EU,39.695,-8.131,country,1890,120,1,2
-959,Portugal,PT,EU,39.695,-8.131,country,1891,120,0,7
-959,Portugal,PT,EU,39.695,-8.131,country,1891,120,1,3
-959,Portugal,PT,EU,39.695,-8.131,country,1892,120,0,1
-959,Portugal,PT,EU,39.695,-8.131,country,1892,120,1,1
-959,Portugal,PT,EU,39.695,-8.131,country,1894,120,0,5
-959,Portugal,PT,EU,39.695,-8.131,country,1894,120,1,3
-982,Belgium,BE,EU,50.750,4.500,country,1874,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1880,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1881,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1882,120,0,2
-982,Belgium,BE,EU,50.750,4.500,country,1883,120,0,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1884,120,0,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1885,120,0,4
-1529,Venezuela,VE,SA,8.000,-66.000,country,1886,120,0,4
-1529,Venezuela,VE,SA,8.000,-66.000,country,1886,120,1,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1887,120,0,5
-1529,Venezuela,VE,SA,8.000,-66.000,country,1887,120,1,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1889,120,0,7
-1529,Venezuela,VE,SA,8.000,-66.000,country,1891,120,0,7
-1529,Venezuela,VE,SA,8.000,-66.000,country,1891,120,1,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1892,120,0,1
-1529,Venezuela,VE,SA,8.000,-66.000,country,1892,120,1,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1894,120,0,4
-1529,Venezuela,VE,SA,8.000,-66.000,country,1894,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1884,120,0,3
-2169,North America,US,NA,39.760,-98.500,country,1885,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1886,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1886,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1887,120,0,5
-2169,North America,US,NA,39.760,-98.500,country,1887,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1888,120,0,3
-2169,North America,US,NA,39.760,-98.500,country,1888,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1889,120,0,9
-2169,North America,US,NA,39.760,-98.500,country,1891,120,0,6
-2169,North America,US,NA,39.760,-98.500,country,1891,120,1,1
-2169,North America,US,NA,39.760,-98.500,country,1892,120,0,2
-2169,North America,US,NA,39.760,-98.500,country,1892,120,1,2
-2169,North America,US,NA,39.760,-98.500,country,1894,120,0,4
-2169,North America,US,NA,39.760,-98.500,country,1894,120,1,3
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1884,120,0,3
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1885,120,0,4
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1886,120,0,4
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1886,120,1,2
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1887,120,0,5
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1887,120,1,1
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1888,120,0,4
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1888,120,1,2
-2496,Bolivia,BO,SA,-17.000,-65.000,country,1889,120,0,7
+959,Portugal,PT,EU,39.695,-8.131,country,1891,120,1,10
+959,Portugal,PT,EU,39.695,-8.131,country,1892,120,1,2
+959,Portugal,PT,EU,39.695,-8.131,country,1894,120,1,8
+982,Belgium,BE,EU,50.750,4.500,country,1874,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1880,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1881,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1882,120,1,2
+982,Belgium,BE,EU,50.750,4.500,country,1883,120,1,1
+1529,Venezuela,VE,SA,8.000,-66.000,country,1884,120,1,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1885,120,1,4
+1529,Venezuela,VE,SA,8.000,-66.000,country,1886,120,1,6
+1529,Venezuela,VE,SA,8.000,-66.000,country,1887,120,1,6
+1529,Venezuela,VE,SA,8.000,-66.000,country,1889,120,1,7
+1529,Venezuela,VE,SA,8.000,-66.000,country,1891,120,1,9
+1529,Venezuela,VE,SA,8.000,-66.000,country,1892,120,1,3
+1529,Venezuela,VE,SA,8.000,-66.000,country,1894,120,1,6
+2169,North America,US,NA,39.760,-98.500,country,1884,120,1,3
+2169,North America,US,NA,39.760,-98.500,country,1885,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1886,120,1,5
+2169,North America,US,NA,39.760,-98.500,country,1887,120,1,6
+2169,North America,US,NA,39.760,-98.500,country,1888,120,1,5
+2169,North America,US,NA,39.760,-98.500,country,1889,120,1,9
+2169,North America,US,NA,39.760,-98.500,country,1891,120,1,7
+2169,North America,US,NA,39.760,-98.500,country,1892,120,1,4
+2169,North America,US,NA,39.760,-98.500,country,1894,120,1,7
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1884,120,1,3
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1885,120,1,4
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1886,120,1,6
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1887,120,1,6
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1888,120,1,6
+2496,Bolivia,BO,SA,-17.000,-65.000,country,1889,120,1,7
 2496,Bolivia,BO,SA,-17.000,-65.000,country,1890,120,1,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1884,120,0,8
-4629,Chile,CL,SA,-30.000,-71.000,country,1885,120,0,8
-4629,Chile,CL,SA,-30.000,-71.000,country,1886,120,0,17
-4629,Chile,CL,SA,-30.000,-71.000,country,1886,120,1,6
-4629,Chile,CL,SA,-30.000,-71.000,country,1887,120,0,13
-4629,Chile,CL,SA,-30.000,-71.000,country,1887,120,1,3
-4629,Chile,CL,SA,-30.000,-71.000,country,1888,120,0,12
-4629,Chile,CL,SA,-30.000,-71.000,country,1888,120,1,6
-4629,Chile,CL,SA,-30.000,-71.000,country,1889,120,0,15
+4629,Chile,CL,SA,-30.000,-71.000,country,1884,120,1,8
+4629,Chile,CL,SA,-30.000,-71.000,country,1885,120,1,8
+4629,Chile,CL,SA,-30.000,-71.000,country,1886,120,1,23
+4629,Chile,CL,SA,-30.000,-71.000,country,1887,120,1,16
+4629,Chile,CL,SA,-30.000,-71.000,country,1888,120,1,18
+4629,Chile,CL,SA,-30.000,-71.000,country,1889,120,1,15
 4629,Chile,CL,SA,-30.000,-71.000,country,1890,120,1,5
-4629,Chile,CL,SA,-30.000,-71.000,country,1891,120,0,14
-4629,Chile,CL,SA,-30.000,-71.000,country,1891,120,1,5
-4629,Chile,CL,SA,-30.000,-71.000,country,1892,120,0,4
-4629,Chile,CL,SA,-30.000,-71.000,country,1892,120,1,5
-4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,0,8
-4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,1,4
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1884,120,0,2
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1885,120,0,2
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1887,120,0,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1891,120,1,19
+4629,Chile,CL,SA,-30.000,-71.000,country,1892,120,1,9
+4629,Chile,CL,SA,-30.000,-71.000,country,1894,120,1,12
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1884,120,1,2
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1885,120,1,2
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1887,120,1,1
 15941,Good Hope,US,NA,33.765,-117.267,ppl,1890,120,1,1
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1891,120,0,3
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1891,120,1,3
 122051,Ore,US,NA,44.000,-120.501,civila,1888,120,1,1
-122051,Ore,US,NA,44.000,-120.501,civila,1891,120,0,1
+122051,Ore,US,NA,44.000,-120.501,civila,1891,120,1,1
 123749,Oro,KP,AS,40.018,127.455,ppl,1888,120,1,1
-123749,Oro,KP,AS,40.018,127.455,ppl,1894,120,0,1
-165477,Chilo,US,NA,38.793,-84.141,ppl,1884,120,0,1
-165477,Chilo,US,NA,38.793,-84.141,ppl,1885,120,0,2
-165477,Chilo,US,NA,38.793,-84.141,ppl,1887,120,0,2
-165477,Chilo,US,NA,38.793,-84.141,ppl,1889,120,0,5
-1444432,Bolt,US,NA,37.762,-81.412,ppl,1890,120,0,3
-1444432,Bolt,US,NA,37.762,-81.412,ppl,1890,120,1,2
-1444432,Bolt,US,NA,37.762,-81.412,ppl,1894,120,0,2
-1444432,Bolt,US,NA,37.762,-81.412,ppl,1894,120,1,1
+123749,Oro,KP,AS,40.018,127.455,ppl,1894,120,1,1
+165477,Chilo,US,NA,38.793,-84.141,ppl,1884,120,1,1
+165477,Chilo,US,NA,38.793,-84.141,ppl,1885,120,1,2
+165477,Chilo,US,NA,38.793,-84.141,ppl,1887,120,1,2
+165477,Chilo,US,NA,38.793,-84.141,ppl,1889,120,1,5
+1444432,Bolt,US,NA,37.762,-81.412,ppl,1890,120,1,5
+1444432,Bolt,US,NA,37.762,-81.412,ppl,1894,120,1,3

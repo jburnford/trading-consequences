@@ -7,16 +7,20 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 69,Europe,,,48.691,9.141,continent,1835,120,0,6
 90,America,US,NA,39.760,-98.500,country,1835,116,0,3
 90,America,US,NA,39.760,-98.500,country,1835,120,0,4
-109,London,GB,EU,51.509,-0.126,pplc,1833,116,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1835,116,0,11
+109,London,GB,EU,51.509,-0.126,pplc,1833,116,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1835,116,0,5
+112,Ireland,IE,EU,53.000,-8.000,country,1835,116,1,6
 112,Ireland,IE,EU,53.000,-8.000,country,1835,120,0,11
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1835,116,0,5
-231,Paris,FR,EU,48.853,2.349,pplc,1879,120,0,1
+231,Paris,FR,EU,48.853,2.349,pplc,1879,120,1,1
 255,Baltic,US,NA,41.617,-72.085,ppl,1831,120,0,1
 255,Baltic,US,NA,41.617,-72.085,ppl,1834,120,0,1
-255,Baltic,US,NA,41.617,-72.085,ppl,1835,116,0,18
-255,Baltic,US,NA,41.617,-72.085,ppl,1835,120,0,47
-255,Baltic,US,NA,41.617,-72.085,ppl,1841,116,0,5
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,116,0,17
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,116,1,1
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,120,0,42
+255,Baltic,US,NA,41.617,-72.085,ppl,1835,120,1,5
+255,Baltic,US,NA,41.617,-72.085,ppl,1841,116,0,4
+255,Baltic,US,NA,41.617,-72.085,ppl,1841,116,1,1
 255,Baltic,US,NA,41.617,-72.085,ppl,1860,116,0,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1825,116,0,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1831,116,0,1
@@ -27,17 +31,20 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 344,Great Britain,GB,EU,54.758,-2.695,country,1862,116,0,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1862,120,0,2
 346,Canada,CA,NA,60.109,-113.643,country,1834,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1835,116,0,11
-346,Canada,CA,NA,60.109,-113.643,country,1835,120,0,13
+346,Canada,CA,NA,60.109,-113.643,country,1835,116,0,10
+346,Canada,CA,NA,60.109,-113.643,country,1835,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1835,120,0,8
+346,Canada,CA,NA,60.109,-113.643,country,1835,120,1,5
 346,Canada,CA,NA,60.109,-113.643,country,1841,116,0,2
 346,Canada,CA,NA,60.109,-113.643,country,1842,116,0,3
 346,Canada,CA,NA,60.109,-113.643,country,1846,116,0,2
 346,Canada,CA,NA,60.109,-113.643,country,1849,116,0,1
 346,Canada,CA,NA,60.109,-113.643,country,1862,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1834,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1835,116,0,3
+347,United States,US,NA,39.760,-98.500,country,1835,116,0,2
+347,United States,US,NA,39.760,-98.500,country,1835,116,1,1
 347,United States,US,NA,39.760,-98.500,country,1835,120,0,3
-347,United States,US,NA,39.760,-98.500,country,1840,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1840,120,1,1
 347,United States,US,NA,39.760,-98.500,country,1841,120,0,1
 347,United States,US,NA,39.760,-98.500,country,1891,116,0,1
 372,North America,,,46.073,-100.547,continent,1835,116,0,2
@@ -45,27 +52,32 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 372,North America,,,46.073,-100.547,continent,1841,120,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1831,120,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1835,116,0,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,0,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1835,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1836,116,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1837,116,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1841,116,0,3
 448,United Kingdom,GB,EU,54.758,-2.695,country,1842,116,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1848,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1848,120,1,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1891,116,0,1
-474,Hastings,GB,EU,50.855,0.573,ppl,1842,116,0,1
+474,Hastings,GB,EU,50.855,0.573,ppl,1842,116,1,1
 476,Russia,RU,EU,60.000,100.000,country,1834,120,0,1
 476,Russia,RU,EU,60.000,100.000,country,1835,116,0,1
-476,Russia,RU,EU,60.000,100.000,country,1835,120,0,2
+476,Russia,RU,EU,60.000,100.000,country,1835,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1835,120,1,1
 965,East Africa,TN,AF,35.505,11.062,ppla,1909,120,0,1
-1013,Norway,NO,EU,62.000,10.000,country,1835,116,0,6
-1013,Norway,NO,EU,62.000,10.000,country,1835,120,0,7
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1835,116,0,5
+1013,Norway,NO,EU,62.000,10.000,country,1835,116,0,4
+1013,Norway,NO,EU,62.000,10.000,country,1835,116,1,2
+1013,Norway,NO,EU,62.000,10.000,country,1835,120,0,6
+1013,Norway,NO,EU,62.000,10.000,country,1835,120,1,1
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1835,116,0,2
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1835,116,1,3
 1039,Dublin,IE,EU,53.333,-6.249,pplc,1835,120,0,3
 1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1835,120,0,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1837,116,0,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1841,120,0,1
 1118,New Brunswick,CA,NA,46.500,-65.999,civila,1891,116,0,1
-1146,Bouse,US,NA,33.933,-114.006,ppl,1833,116,0,1
+1146,Bouse,US,NA,33.933,-114.006,ppl,1833,116,1,1
 1146,Bouse,US,NA,33.933,-114.006,ppl,1837,116,0,1
 1146,Bouse,US,NA,33.933,-114.006,ppl,1841,116,0,1
 1407,Sweden,SE,EU,62.000,15.000,country,1835,116,0,1
@@ -74,9 +86,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1408,Denmark,DK,EU,56.000,10.000,country,1835,120,0,1
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1835,116,0,1
 1605,Montreal,CA,NA,45.509,-73.588,ppl,1835,120,0,1
-2142,Quebec,CA,NA,46.812,-71.215,ppla,1835,116,0,5
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1835,116,0,4
+2142,Quebec,CA,NA,46.812,-71.215,ppla,1835,116,1,1
 2142,Quebec,CA,NA,46.812,-71.215,ppla,1835,120,0,1
-4298,Gray,US,NA,29.698,-90.786,ppl,1848,120,0,2
+4298,Gray,US,NA,29.698,-90.786,ppl,1848,120,1,2
 4334,St. Andrews,GB,EU,56.339,-2.799,ppl,1841,116,0,1
 4334,St. Andrews,GB,EU,56.339,-2.799,ppl,1841,120,0,1
 6713,Uganda,UG,AF,1.250,32.500,country,1909,120,0,3
@@ -87,21 +100,22 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 10508,Maine,US,NA,45.500,-69.250,civila,1835,120,0,1
 10508,Maine,US,NA,45.500,-69.250,civila,1891,116,0,1
 10576,Halifax,CA,NA,44.645,-63.572,ppla,1835,120,0,2
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1841,116,0,3
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1841,116,0,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1841,116,1,2
 10576,Halifax,CA,NA,44.645,-63.572,ppla,1841,120,0,1
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1841,116,0,3
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1842,116,0,2
 10831,Province Of Canada,CA,NA,60.109,-113.643,country,1853,116,0,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1835,116,0,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1835,120,0,1
-16562,City Of Toronto,CA,NA,43.700,-79.416,ppla,1842,116,0,1
+16562,City Of Toronto,CA,NA,43.700,-79.416,ppla,1842,116,1,1
 17494,Cana,US,NA,36.590,-80.672,ppl,1842,116,0,1
 17703,North Amer,ES,EU,42.012,2.604,civil,1836,116,0,1
 19944,Stockton,US,NA,37.958,-121.291,ppl,1835,116,0,1
 19944,Stockton,US,NA,37.958,-121.291,ppl,1835,120,0,1
-30399,Sandbach,GB,EU,53.145,-2.363,ppl,1848,120,0,1
+30399,Sandbach,GB,EU,53.145,-2.363,ppl,1848,120,1,1
 32975,Saint Lawrence,JE,EU,49.215,-2.140,civila,1841,116,0,1
 35913,Eastport,US,NA,44.906,-66.990,ppl,1891,116,0,1
 51790,New Brunswick,US,NA,40.486,-74.452,ppl,1835,116,0,1
 51790,New Brunswick,US,NA,40.486,-74.452,ppl,1835,120,0,4
-60482,Bai,CR,NA,9.172,-83.334,ppl,1835,120,0,3
+60482,Bai,CR,NA,9.172,-83.334,ppl,1835,120,1,3

@@ -3,7 +3,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 99,York,GB,EU,53.958,-1.083,ppl,1845,120,1,3
 99,York,GB,EU,53.958,-1.083,ppl,1862,120,1,2
 99,York,GB,EU,53.958,-1.083,ppl,1866,120,1,2
-99,York,GB,EU,53.958,-1.083,ppl,1870,120,0,1
+99,York,GB,EU,53.958,-1.083,ppl,1870,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1842,120,1,1
 114,Stafford,GB,EU,52.805,-2.116,ppl,1842,120,1,2
 114,Stafford,GB,EU,52.805,-2.116,ppl,1845,120,1,2
@@ -20,7 +20,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 284,Welwyn,GB,EU,51.833,-0.214,ppl,1870,120,1,1
 305,Windsor,AU,OC,-37.855,144.993,ppl,1861,120,1,2
 305,Windsor,AU,OC,-37.855,144.993,ppl,1862,120,1,2
-305,Windsor,AU,OC,-37.855,144.993,ppl,1863,120,0,1
+305,Windsor,AU,OC,-37.855,144.993,ppl,1863,120,1,1
 305,Windsor,AU,OC,-37.855,144.993,ppl,1867,120,1,1
 449,Swansea,GB,EU,51.621,-3.943,ppl,1842,120,1,2
 449,Swansea,GB,EU,51.621,-3.943,ppl,1845,120,1,2
@@ -39,7 +39,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 630,Sheffield,GB,EU,53.383,-1.466,ppl,1842,120,1,1
 630,Sheffield,GB,EU,53.383,-1.466,ppl,1845,120,1,2
 631,Ormskirk,GB,EU,53.567,-2.882,ppl,1842,120,1,1
-631,Ormskirk,GB,EU,53.567,-2.882,ppl,1871,120,0,1
+631,Ormskirk,GB,EU,53.567,-2.882,ppl,1871,120,1,1
 903,Taunton,GB,EU,51.015,-3.103,ppl,1845,120,1,2
 903,Taunton,GB,EU,51.015,-3.103,ppl,1866,120,1,1
 903,Taunton,GB,EU,51.015,-3.103,ppl,1870,120,1,1
@@ -58,7 +58,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 1328,Worcester,GB,EU,52.189,-2.220,ppl,1862,120,1,1
 1328,Worcester,GB,EU,52.189,-2.220,ppl,1867,120,1,1
 2031,Westminster,GB,EU,51.500,-0.167,civil,1869,120,1,1
-2031,Westminster,GB,EU,51.500,-0.167,civil,1870,120,0,1
+2031,Westminster,GB,EU,51.500,-0.167,civil,1870,120,1,1
 2199,Melton,AU,OC,-37.683,144.585,ppl,1842,120,1,1
 2329,Sunderland,GB,EU,54.905,-1.382,ppl,1842,120,1,1
 2329,Sunderland,GB,EU,54.905,-1.382,ppl,1845,120,1,1
@@ -69,8 +69,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2504,Wandsworth,GB,EU,51.457,-0.191,civil,1862,120,1,1
 2504,Wandsworth,GB,EU,51.457,-0.191,civil,1866,120,1,1
 2504,Wandsworth,GB,EU,51.457,-0.191,civil,1869,120,1,2
-2504,Wandsworth,GB,EU,51.457,-0.191,civil,1870,120,0,1
-2504,Wandsworth,GB,EU,51.457,-0.191,civil,1870,120,1,1
+2504,Wandsworth,GB,EU,51.457,-0.191,civil,1870,120,1,2
 2660,Wakefield,GB,EU,53.683,-1.498,ppl,1857,120,1,2
 2660,Wakefield,GB,EU,53.683,-1.498,ppl,1861,120,1,1
 2660,Wakefield,GB,EU,53.683,-1.498,ppl,1866,120,1,1
@@ -78,15 +77,15 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 2660,Wakefield,GB,EU,53.683,-1.498,ppl,1870,120,1,1
 3067,Winchester,US,NA,42.452,-71.137,ppl,1842,120,1,2
 3067,Winchester,US,NA,42.452,-71.137,ppl,1845,120,1,2
-3067,Winchester,US,NA,42.452,-71.137,ppl,1868,120,0,1
+3067,Winchester,US,NA,42.452,-71.137,ppl,1868,120,1,1
 3067,Winchester,US,NA,42.452,-71.137,ppl,1895,120,1,1
 3138,Southampton,GB,EU,50.904,-1.404,ppl,1861,120,1,2
 3138,Southampton,GB,EU,50.904,-1.404,ppl,1862,120,1,2
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1863,120,0,1
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1863,120,1,1
 3138,Southampton,GB,EU,50.904,-1.404,ppl,1866,120,1,3
 3138,Southampton,GB,EU,50.904,-1.404,ppl,1867,120,1,1
 3138,Southampton,GB,EU,50.904,-1.404,ppl,1869,120,1,1
-3138,Southampton,GB,EU,50.904,-1.404,ppl,1870,120,0,1
+3138,Southampton,GB,EU,50.904,-1.404,ppl,1870,120,1,1
 3150,Monmouth,GB,EU,51.813,-2.714,ppl,1842,120,1,2
 3162,Lewes,GB,EU,50.874,0.011,ppl,1842,120,1,1
 4704,Newark,US,NA,40.736,-74.172,ppl,1842,120,1,1
@@ -96,8 +95,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 6902,Uckfield,GB,EU,50.969,0.096,ppl,1845,120,1,2
 6902,Uckfield,GB,EU,50.969,0.096,ppl,1861,120,1,2
 6902,Uckfield,GB,EU,50.969,0.096,ppl,1866,120,1,1
-6902,Uckfield,GB,EU,50.969,0.096,ppl,1870,120,0,1
-6902,Uckfield,GB,EU,50.969,0.096,ppl,1870,120,1,1
+6902,Uckfield,GB,EU,50.969,0.096,ppl,1870,120,1,2
 6902,Uckfield,GB,EU,50.969,0.096,ppl,1895,120,1,1
 7021,Woburn,US,NA,42.479,-71.152,ppl,1842,120,1,3
 7021,Woburn,US,NA,42.479,-71.152,ppl,1845,120,1,2
@@ -112,8 +110,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9875,Shaftesbury,GB,EU,51.005,-2.193,ppl,1866,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1842,120,1,3
 9893,Worcester,US,NA,42.263,-71.802,ppl,1845,120,1,2
-9893,Worcester,US,NA,42.263,-71.802,ppl,1857,120,0,2
-9893,Worcester,US,NA,42.263,-71.802,ppl,1857,120,1,2
+9893,Worcester,US,NA,42.263,-71.802,ppl,1857,120,1,4
 9893,Worcester,US,NA,42.263,-71.802,ppl,1861,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1862,120,1,1
 9893,Worcester,US,NA,42.263,-71.802,ppl,1866,120,1,1
@@ -121,12 +118,11 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 11350,Stockport,GB,EU,53.410,-2.158,ppl,1845,120,1,2
 11359,Truro,CA,NA,45.367,-63.265,ppl,1842,120,1,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1842,120,1,3
-11387,Whitby,CA,NA,43.883,-78.933,ppl,1845,120,0,1
-11387,Whitby,CA,NA,43.883,-78.933,ppl,1845,120,1,3
-11387,Whitby,CA,NA,43.883,-78.933,ppl,1849,120,0,1
-11387,Whitby,CA,NA,43.883,-78.933,ppl,1858,120,0,2
+11387,Whitby,CA,NA,43.883,-78.933,ppl,1845,120,1,4
+11387,Whitby,CA,NA,43.883,-78.933,ppl,1849,120,1,1
+11387,Whitby,CA,NA,43.883,-78.933,ppl,1858,120,1,2
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1861,120,1,1
-11387,Whitby,CA,NA,43.883,-78.933,ppl,1863,120,0,1
+11387,Whitby,CA,NA,43.883,-78.933,ppl,1863,120,1,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1867,120,1,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1869,120,1,1
 11387,Whitby,CA,NA,43.883,-78.933,ppl,1895,120,1,1
@@ -142,7 +138,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 12971,Stamford,US,NA,41.053,-73.539,ppl,1842,120,1,2
 12971,Stamford,US,NA,41.053,-73.539,ppl,1845,120,1,2
 12971,Stamford,US,NA,41.053,-73.539,ppl,1895,120,1,1
-13014,York,US,NA,39.963,-76.728,ppl,1857,120,0,2
+13014,York,US,NA,39.963,-76.728,ppl,1857,120,1,2
 13126,Newport,GB,EU,50.701,-1.291,ppl,1842,120,1,2
 13336,Swaffham,GB,EU,52.647,0.689,ppl,1842,120,1,2
 13336,Swaffham,GB,EU,52.647,0.689,ppl,1845,120,1,1
@@ -157,15 +153,13 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1861,120,1,2
 13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1866,120,1,1
 13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1869,120,1,1
-13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1870,120,0,1
-13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1870,120,1,1
+13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1870,120,1,2
 13817,Uttoxeter,GB,EU,52.898,-1.865,ppl,1895,120,1,1
 14015,Penrith,AU,OC,-33.750,150.700,ppl,1842,120,1,1
 14651,Poole,GB,EU,50.733,-1.967,civil,1845,120,1,1
 14721,Woodstock,CA,NA,43.133,-80.750,ppl,1842,120,1,3
 14721,Woodstock,CA,NA,43.133,-80.750,ppl,1845,120,1,2
-14721,Woodstock,CA,NA,43.133,-80.750,ppl,1857,120,0,2
-14721,Woodstock,CA,NA,43.133,-80.750,ppl,1857,120,1,2
+14721,Woodstock,CA,NA,43.133,-80.750,ppl,1857,120,1,4
 14721,Woodstock,CA,NA,43.133,-80.750,ppl,1862,120,1,1
 14721,Woodstock,CA,NA,43.133,-80.750,ppl,1867,120,1,1
 14727,Tonbridge,GB,EU,51.192,0.275,ppl,1842,120,1,1
@@ -191,20 +185,19 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17196,Wolverhampton,GB,EU,52.585,-2.123,ppl,1866,120,1,1
 17196,Wolverhampton,GB,EU,52.585,-2.123,ppl,1867,120,1,1
 17445,Denbigh,GB,EU,53.183,-3.417,ppl,1866,120,1,1
-17449,Ruthin,GB,EU,53.114,-3.318,ppl,1871,120,0,1
+17449,Ruthin,GB,EU,53.114,-3.318,ppl,1871,120,1,1
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1842,120,1,2
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1845,120,1,2
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1861,120,1,1
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1862,120,1,2
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1866,120,1,1
 17451,Wrexham,GB,EU,53.047,-2.991,ppl,1867,120,1,1
-17451,Wrexham,GB,EU,53.047,-2.991,ppl,1870,120,0,1
+17451,Wrexham,GB,EU,53.047,-2.991,ppl,1870,120,1,1
 17457,Lymington,GB,EU,50.758,-1.544,ppl,1842,120,1,1
 17460,Sherborne,GB,EU,50.946,-2.518,ppl,1842,120,1,1
 17460,Sherborne,GB,EU,50.946,-2.518,ppl,1845,120,1,2
 17462,Warminster,GB,EU,51.204,-2.179,ppl,1842,120,1,4
-17462,Warminster,GB,EU,51.204,-2.179,ppl,1845,120,0,1
-17462,Warminster,GB,EU,51.204,-2.179,ppl,1845,120,1,2
+17462,Warminster,GB,EU,51.204,-2.179,ppl,1845,120,1,3
 17462,Warminster,GB,EU,51.204,-2.179,ppl,1857,120,1,2
 17462,Warminster,GB,EU,51.204,-2.179,ppl,1861,120,1,1
 17462,Warminster,GB,EU,51.204,-2.179,ppl,1862,120,1,1
@@ -215,7 +208,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 17465,Yeovil,GB,EU,50.942,-2.632,ppl,1862,120,1,2
 17465,Yeovil,GB,EU,50.942,-2.632,ppl,1866,120,1,1
 17465,Yeovil,GB,EU,50.942,-2.632,ppl,1867,120,1,1
-17465,Yeovil,GB,EU,50.942,-2.632,ppl,1870,120,0,1
+17465,Yeovil,GB,EU,50.942,-2.632,ppl,1870,120,1,1
 17945,Tiverton,US,NA,41.626,-71.213,ppl,1842,120,1,1
 17945,Tiverton,US,NA,41.626,-71.213,ppl,1845,120,1,2
 17945,Tiverton,US,NA,41.626,-71.213,ppl,1857,120,1,2
@@ -228,14 +221,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 18162,Uxbridge,US,NA,42.077,-71.630,ppl,1861,120,1,2
 18162,Uxbridge,US,NA,42.077,-71.630,ppl,1866,120,1,1
 18162,Uxbridge,US,NA,42.077,-71.630,ppl,1869,120,1,1
-18162,Uxbridge,US,NA,42.077,-71.630,ppl,1870,120,0,1
-18162,Uxbridge,US,NA,42.077,-71.630,ppl,1870,120,1,1
+18162,Uxbridge,US,NA,42.077,-71.630,ppl,1870,120,1,2
 18162,Uxbridge,US,NA,42.077,-71.630,ppl,1895,120,1,1
 18300,Leominster,US,NA,42.525,-71.760,ppl,1842,120,1,1
 18876,Radnor,US,NA,40.046,-75.360,ppl,1866,120,1,1
 18917,Warwick,BM,NA,32.266,-64.807,civila,1842,120,1,4
-18917,Warwick,BM,NA,32.266,-64.807,civila,1845,120,0,1
-18917,Warwick,BM,NA,32.266,-64.807,civila,1845,120,1,3
+18917,Warwick,BM,NA,32.266,-64.807,civila,1845,120,1,4
 18917,Warwick,BM,NA,32.266,-64.807,civila,1857,120,1,2
 18917,Warwick,BM,NA,32.266,-64.807,civila,1861,120,1,1
 18917,Warwick,BM,NA,32.266,-64.807,civila,1862,120,1,1
@@ -251,21 +242,18 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 20394,Thetford,GB,EU,52.417,0.750,ppl,1861,120,1,1
 21053,Upton,US,NA,42.175,-71.602,ppl,1845,120,1,1
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1842,120,1,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1845,120,0,1
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1845,120,1,1
+21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1845,120,1,2
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1857,120,1,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1858,120,0,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1860,120,0,1
+21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1858,120,1,2
+21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1860,120,1,1
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1861,120,1,3
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1862,120,1,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1863,120,0,1
+21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1863,120,1,1
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1866,120,1,2
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1869,120,1,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1870,120,0,2
-21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1870,120,1,1
+21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1870,120,1,3
 21538,West Bromwich,GB,EU,52.519,-1.995,ppl,1895,120,1,1
-22222,Somerset,GB,EU,51.083,-3.000,civil,1845,120,0,1
-22222,Somerset,GB,EU,51.083,-3.000,civil,1845,120,1,2
+22222,Somerset,GB,EU,51.083,-3.000,civil,1845,120,1,3
 22717,Walsall,GB,EU,52.585,-1.984,ppl,1861,120,1,1
 22717,Walsall,GB,EU,52.585,-1.984,ppl,1866,120,1,1
 22719,Tynemouth,GB,EU,55.018,-1.426,ppl,1842,120,1,1
@@ -277,42 +265,38 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 23011,Wincanton,GB,EU,51.057,-2.406,ppl,1845,120,1,2
 23011,Wincanton,GB,EU,51.057,-2.406,ppl,1861,120,1,1
 23011,Wincanton,GB,EU,51.057,-2.406,ppl,1862,120,1,2
-23011,Wincanton,GB,EU,51.057,-2.406,ppl,1863,120,0,1
-23011,Wincanton,GB,EU,51.057,-2.406,ppl,1870,120,0,1
+23011,Wincanton,GB,EU,51.057,-2.406,ppl,1863,120,1,1
+23011,Wincanton,GB,EU,51.057,-2.406,ppl,1870,120,1,1
 23011,Wincanton,GB,EU,51.057,-2.406,ppl,1895,120,1,1
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1842,120,1,1
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1845,120,1,2
-23092,Worksop,GB,EU,53.302,-1.124,ppl,1857,120,0,2
-23092,Worksop,GB,EU,53.302,-1.124,ppl,1857,120,1,2
+23092,Worksop,GB,EU,53.302,-1.124,ppl,1857,120,1,4
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1861,120,1,1
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1862,120,1,2
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1866,120,1,1
 23092,Worksop,GB,EU,53.302,-1.124,ppl,1867,120,1,1
 23337,Salop,GB,EU,52.667,-2.750,civil,1842,120,1,3
 23337,Salop,GB,EU,52.667,-2.750,civil,1845,120,1,3
-23337,Salop,GB,EU,52.667,-2.750,civil,1857,120,0,2
-23337,Salop,GB,EU,52.667,-2.750,civil,1857,120,1,2
-23337,Salop,GB,EU,52.667,-2.750,civil,1858,120,0,4
-23337,Salop,GB,EU,52.667,-2.750,civil,1860,120,0,2
+23337,Salop,GB,EU,52.667,-2.750,civil,1857,120,1,4
+23337,Salop,GB,EU,52.667,-2.750,civil,1858,120,1,4
+23337,Salop,GB,EU,52.667,-2.750,civil,1860,120,1,2
 23337,Salop,GB,EU,52.667,-2.750,civil,1861,120,1,5
 23337,Salop,GB,EU,52.667,-2.750,civil,1862,120,1,3
-23337,Salop,GB,EU,52.667,-2.750,civil,1863,120,0,1
+23337,Salop,GB,EU,52.667,-2.750,civil,1863,120,1,1
 23337,Salop,GB,EU,52.667,-2.750,civil,1866,120,1,4
 23337,Salop,GB,EU,52.667,-2.750,civil,1867,120,1,1
-23337,Salop,GB,EU,52.667,-2.750,civil,1868,120,0,1
-23337,Salop,GB,EU,52.667,-2.750,civil,1870,120,0,2
-23337,Salop,GB,EU,52.667,-2.750,civil,1870,120,1,1
+23337,Salop,GB,EU,52.667,-2.750,civil,1868,120,1,1
+23337,Salop,GB,EU,52.667,-2.750,civil,1870,120,1,3
 23337,Salop,GB,EU,52.667,-2.750,civil,1895,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1842,120,1,2
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1845,120,1,3
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1857,120,0,2
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1857,120,1,2
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1857,120,1,4
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1861,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1862,120,1,1
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1863,120,0,1
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1863,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1866,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1869,120,1,1
-23383,Wigan,GB,EU,53.533,-2.617,ppl,1870,120,0,1
+23383,Wigan,GB,EU,53.533,-2.617,ppl,1870,120,1,1
 23505,Midhurst,GB,EU,50.986,-0.740,ppl,1842,120,1,1
 23515,Tewkesbury,GB,EU,51.995,-2.157,ppl,1842,120,1,2
 23515,Tewkesbury,GB,EU,51.995,-2.157,ppl,1861,120,1,1
@@ -339,10 +323,10 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 24807,Prescot,GB,EU,53.429,-2.800,ppl,1842,120,1,1
 24807,Prescot,GB,EU,53.429,-2.800,ppl,1845,120,1,1
 24824,Weymouth,US,NA,42.221,-70.940,ppl,1842,120,1,4
-24824,Weymouth,US,NA,42.221,-70.940,ppl,1849,120,0,1
+24824,Weymouth,US,NA,42.221,-70.940,ppl,1849,120,1,1
 24938,Okehampton,GB,EU,50.738,-4.002,ppl,1842,120,1,1
 25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1842,120,1,2
-25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1845,120,0,1
+25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1845,120,1,1
 25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1862,120,1,1
 25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1866,120,1,1
 25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1869,120,1,1
@@ -351,12 +335,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1857,120,1,2
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1861,120,1,2
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1862,120,1,2
-26416,Wimborne,GB,EU,50.783,-1.983,ppl,1863,120,0,1
+26416,Wimborne,GB,EU,50.783,-1.983,ppl,1863,120,1,1
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1866,120,1,1
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1867,120,1,1
-26416,Wimborne,GB,EU,50.783,-1.983,ppl,1868,120,0,1
+26416,Wimborne,GB,EU,50.783,-1.983,ppl,1868,120,1,1
 26416,Wimborne,GB,EU,50.783,-1.983,ppl,1869,120,1,1
-26416,Wimborne,GB,EU,50.783,-1.983,ppl,1870,120,0,1
+26416,Wimborne,GB,EU,50.783,-1.983,ppl,1870,120,1,1
 26431,Windsor,GB,EU,51.483,-0.600,ppl,1845,120,1,2
 26711,Petersfield,GB,EU,51.005,-0.934,ppl,1842,120,1,1
 26732,Barnet,GB,EU,51.657,-0.214,civil,1866,120,1,1
@@ -367,13 +351,12 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 27233,Clapham,AU,OC,-34.991,138.600,ppl,1862,120,1,1
 27233,Clapham,AU,OC,-34.991,138.600,ppl,1866,120,1,1
 27233,Clapham,AU,OC,-34.991,138.600,ppl,1869,120,1,2
-27233,Clapham,AU,OC,-34.991,138.600,ppl,1870,120,0,1
-27233,Clapham,AU,OC,-34.991,138.600,ppl,1870,120,1,1
+27233,Clapham,AU,OC,-34.991,138.600,ppl,1870,120,1,2
 27272,Preston,GB,EU,53.767,-2.717,ppl,1842,120,1,1
 27272,Preston,GB,EU,53.767,-2.717,ppl,1845,120,1,1
 28080,Winslow,GB,EU,51.943,-0.881,ppl,1857,120,1,2
 28080,Winslow,GB,EU,51.943,-0.881,ppl,1861,120,1,1
-28080,Winslow,GB,EU,51.943,-0.881,ppl,1863,120,0,1
+28080,Winslow,GB,EU,51.943,-0.881,ppl,1863,120,1,1
 28080,Winslow,GB,EU,51.943,-0.881,ppl,1869,120,1,1
 28195,Witham,GB,EU,51.800,0.640,ppl,1842,120,1,2
 28195,Witham,GB,EU,51.800,0.640,ppl,1845,120,1,1
@@ -389,7 +372,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 29298,Tadcaster,GB,EU,53.883,-1.263,ppl,1870,120,1,1
 29661,Mansfield,GB,EU,53.133,-1.200,ppl,1842,120,1,1
 29925,Weymouth,GB,EU,50.611,-2.453,ppl,1845,120,1,2
-29925,Weymouth,GB,EU,50.611,-2.453,ppl,1858,120,0,2
+29925,Weymouth,GB,EU,50.611,-2.453,ppl,1858,120,1,2
 29925,Weymouth,GB,EU,50.611,-2.453,ppl,1861,120,1,2
 29925,Weymouth,GB,EU,50.611,-2.453,ppl,1862,120,1,1
 29925,Weymouth,GB,EU,50.611,-2.453,ppl,1866,120,1,2
@@ -401,8 +384,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 30531,Staines,GB,EU,51.431,-0.506,ppl,1842,120,1,2
 30531,Staines,GB,EU,51.431,-0.506,ppl,1845,120,1,2
 30531,Staines,GB,EU,51.431,-0.506,ppl,1895,120,1,1
-30751,Watford,GB,EU,51.655,-0.396,ppl,1845,120,0,1
-30751,Watford,GB,EU,51.655,-0.396,ppl,1845,120,1,3
+30751,Watford,GB,EU,51.655,-0.396,ppl,1845,120,1,4
 30751,Watford,GB,EU,51.655,-0.396,ppl,1857,120,1,2
 30751,Watford,GB,EU,51.655,-0.396,ppl,1861,120,1,1
 30751,Watford,GB,EU,51.655,-0.396,ppl,1862,120,1,1
@@ -411,8 +393,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 30751,Watford,GB,EU,51.655,-0.396,ppl,1895,120,1,1
 30893,Malton,GB,EU,54.135,-0.797,ppl,1842,120,1,1
 31452,Westbury,US,NA,40.756,-73.588,ppl,1842,120,1,1
-31452,Westbury,US,NA,40.756,-73.588,ppl,1845,120,0,1
-31452,Westbury,US,NA,40.756,-73.588,ppl,1845,120,1,3
+31452,Westbury,US,NA,40.756,-73.588,ppl,1845,120,1,4
 31452,Westbury,US,NA,40.756,-73.588,ppl,1857,120,1,2
 31452,Westbury,US,NA,40.756,-73.588,ppl,1861,120,1,2
 31452,Westbury,US,NA,40.756,-73.588,ppl,1867,120,1,1
@@ -428,8 +409,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 33592,Stockton,GB,EU,54.568,-1.319,ppl,1845,120,1,2
 35199,Medway,GB,EU,51.417,0.500,civil,1842,120,1,1
 38511,Wayland,US,NA,42.363,-71.361,ppl,1842,120,1,3
-38511,Wayland,US,NA,42.363,-71.361,ppl,1845,120,0,1
-38511,Wayland,US,NA,42.363,-71.361,ppl,1845,120,1,3
+38511,Wayland,US,NA,42.363,-71.361,ppl,1845,120,1,4
 41061,Maldon,GB,EU,51.731,0.675,ppl,1842,120,1,1
 41385,Wokingham,GB,EU,51.411,-0.836,ppl,1842,120,1,1
 41385,Wokingham,GB,EU,51.411,-0.836,ppl,1845,120,1,2
@@ -453,8 +433,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 105001,Wakefield,US,NA,42.506,-71.073,ppl,1842,120,1,2
 105236,Woodbridge,GB,EU,52.093,1.320,ppl,1842,120,1,3
 105236,Woodbridge,GB,EU,52.093,1.320,ppl,1845,120,1,1
-105236,Woodbridge,GB,EU,52.093,1.320,ppl,1857,120,0,2
-105236,Woodbridge,GB,EU,52.093,1.320,ppl,1857,120,1,2
+105236,Woodbridge,GB,EU,52.093,1.320,ppl,1857,120,1,4
 105236,Woodbridge,GB,EU,52.093,1.320,ppl,1861,120,1,1
 105236,Woodbridge,GB,EU,52.093,1.320,ppl,1862,120,1,2
 105236,Woodbridge,GB,EU,52.093,1.320,ppl,1866,120,1,1
@@ -471,7 +450,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 115859,Wycombe,GB,EU,51.629,-0.749,ppl,1862,120,1,2
 115859,Wycombe,GB,EU,51.629,-0.749,ppl,1866,120,1,1
 115859,Wycombe,GB,EU,51.629,-0.749,ppl,1867,120,1,1
-115859,Wycombe,GB,EU,51.629,-0.749,ppl,1870,120,0,1
+115859,Wycombe,GB,EU,51.629,-0.749,ppl,1870,120,1,1
 115866,Towcester,GB,EU,52.134,-0.991,ppl,1842,120,1,1
 115866,Towcester,GB,EU,52.134,-0.991,ppl,1845,120,1,2
 115866,Towcester,GB,EU,52.134,-0.991,ppl,1895,120,1,1
@@ -481,7 +460,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 129609,Wigton,GB,EU,54.825,-3.161,ppl,1845,120,1,2
 129609,Wigton,GB,EU,54.825,-3.161,ppl,1861,120,1,1
 129609,Wigton,GB,EU,54.825,-3.161,ppl,1862,120,1,1
-129609,Wigton,GB,EU,54.825,-3.161,ppl,1870,120,0,1
+129609,Wigton,GB,EU,54.825,-3.161,ppl,1870,120,1,1
 131892,Milton,US,NA,42.250,-71.066,ppl,1842,120,1,1
 133227,Malmsbury,GB,EU,51.582,-2.097,ppl,1842,120,1,1
 135276,Ulverston,GB,EU,54.196,-3.096,ppl,1845,120,1,1
@@ -501,8 +480,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 140966,Woodstock,GB,EU,51.849,-1.351,ppl,1862,120,1,1
 140966,Woodstock,GB,EU,51.849,-1.351,ppl,1866,120,1,1
 146026,Uppingham,GB,EU,52.588,-0.723,ppl,1842,120,1,2
-146026,Uppingham,GB,EU,52.588,-0.723,ppl,1845,120,0,1
-146026,Uppingham,GB,EU,52.588,-0.723,ppl,1845,120,1,2
+146026,Uppingham,GB,EU,52.588,-0.723,ppl,1845,120,1,3
 146026,Uppingham,GB,EU,52.588,-0.723,ppl,1866,120,1,1
 146026,Uppingham,GB,EU,52.588,-0.723,ppl,1870,120,1,1
 146072,York,GB,EU,54.000,-1.500,civil,1842,120,1,2
@@ -520,7 +498,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 158848,Wem,GB,EU,52.858,-2.718,ppl,1862,120,1,1
 158848,Wem,GB,EU,52.858,-2.718,ppl,1866,120,1,1
 167876,Nuneaton,GB,EU,52.523,-1.465,ppl,1842,120,1,1
-167876,Nuneaton,GB,EU,52.523,-1.465,ppl,1871,120,0,1
+167876,Nuneaton,GB,EU,52.523,-1.465,ppl,1871,120,1,1
 168384,Dudley,GB,EU,52.500,-2.083,ppl,1866,120,1,1
 171837,Spilsby,GB,EU,53.174,0.094,ppl,1842,120,1,1
 171837,Spilsby,GB,EU,53.174,0.094,ppl,1845,120,1,2
@@ -536,8 +514,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 175289,Rochford,GB,EU,51.582,0.707,ppl,1842,120,1,1
 175289,Rochford,GB,EU,51.582,0.707,ppl,1895,120,1,1
 178234,Stourbridge,GB,EU,52.456,-2.143,ppl,1895,120,1,1
-191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1857,120,0,2
-191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1857,120,1,2
+191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1857,120,1,4
 191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1861,120,1,1
 191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1862,120,1,1
 191523,Whittlesey,GB,EU,52.558,-0.130,ppl,1866,120,1,1
@@ -560,9 +537,9 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 456242,Williton,GB,EU,51.161,-3.321,ppl,1845,120,1,1
 514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1861,120,1,1
 514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1862,120,1,2
-514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1863,120,0,1
+514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1863,120,1,1
 514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1866,120,1,1
-514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1868,120,0,1
+514025,Winchcomb,GB,EU,51.954,-1.964,ppl,1868,120,1,1
 518467,Penkridge,GB,EU,52.726,-2.116,ppl,1842,120,1,1
 524186,Solihull,GB,EU,52.414,-1.781,ppl,1842,120,1,2
 524186,Solihull,GB,EU,52.414,-1.781,ppl,1845,120,1,2
@@ -583,7 +560,7 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 927210,South Stoneham,US,NA,42.480,-71.100,ppl,1842,120,1,1
 927210,South Stoneham,US,NA,42.480,-71.100,ppl,1845,120,1,2
 927210,South Stoneham,US,NA,42.480,-71.100,ppl,1866,120,1,1
-969206,West Ashford,GB,EU,51.146,0.873,ppl,1863,120,0,1
+969206,West Ashford,GB,EU,51.146,0.873,ppl,1863,120,1,1
 969206,West Ashford,GB,EU,51.146,0.873,ppl,1866,120,1,1
 969206,West Ashford,GB,EU,51.146,0.873,ppl,1869,120,1,1
 1020157,West Longtown,GB,EU,51.950,-2.983,ppl,1842,120,1,1

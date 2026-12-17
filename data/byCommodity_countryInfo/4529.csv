@@ -1,264 +1,222 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-50,Jamaica,JM,NA,18.167,-77.250,country,1855,120,0,2
-50,Jamaica,JM,NA,18.167,-77.250,country,1856,120,0,2
+50,Jamaica,JM,NA,18.167,-77.250,country,1855,120,1,2
+50,Jamaica,JM,NA,18.167,-77.250,country,1856,120,1,2
 50,Jamaica,JM,NA,18.167,-77.250,country,1859,120,1,4
 50,Jamaica,JM,NA,18.167,-77.250,country,1890,120,1,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1899,120,0,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1899,120,1,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1900,106,1,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1901,120,0,3
-50,Jamaica,JM,NA,18.167,-77.250,country,1901,120,1,10
-50,Jamaica,JM,NA,18.167,-77.250,country,1913,120,0,1
-51,India,IN,AS,22.000,79.000,country,1858,120,0,2
-51,India,IN,AS,22.000,79.000,country,1865,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1899,120,1,2
+50,Jamaica,JM,NA,18.167,-77.250,country,1900,106,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1901,120,1,13
+50,Jamaica,JM,NA,18.167,-77.250,country,1913,120,1,1
+51,India,IN,AS,22.000,79.000,country,1858,120,1,2
+51,India,IN,AS,22.000,79.000,country,1865,120,1,1
 52,Africa,,,7.188,21.094,continent,1899,118,0,1
-52,Africa,,,7.188,21.094,continent,1907,120,0,2
+52,Africa,,,7.188,21.094,continent,1907,120,1,2
 61,Egypt,EG,AF,27.000,30.000,country,1890,120,1,1
-61,Egypt,EG,AF,27.000,30.000,country,1914,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1890,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1892,120,0,1
-75,Ceylon,LK,AS,7.750,80.750,country,1899,120,0,3
-75,Ceylon,LK,AS,7.750,80.750,country,1899,120,1,1
-75,Ceylon,LK,AS,7.750,80.750,country,1900,106,1,1
-75,Ceylon,LK,AS,7.750,80.750,country,1910,120,0,3
+61,Egypt,EG,AF,27.000,30.000,country,1914,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1890,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1892,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1899,120,1,4
+75,Ceylon,LK,AS,7.750,80.750,country,1900,106,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1910,120,1,3
 103,Scotland,GB,EU,56.000,-4.000,civila,1859,120,1,2
-110,China,CN,AS,35.000,105.000,country,1846,120,0,1
-110,China,CN,AS,35.000,105.000,country,1865,120,0,2
-112,Ireland,IE,EU,53.000,-8.000,country,1855,120,0,2
+110,China,CN,AS,35.000,105.000,country,1846,120,1,1
+110,China,CN,AS,35.000,105.000,country,1865,120,1,2
+112,Ireland,IE,EU,53.000,-8.000,country,1855,120,1,2
 112,Ireland,IE,EU,53.000,-8.000,country,1859,120,1,2
-129,Italy,IT,EU,42.833,12.833,country,1914,120,0,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1916,120,0,3
-235,Bengal,IN,AS,24.000,88.000,civila,1910,120,0,4
-235,Bengal,IN,AS,24.000,88.000,civila,1916,120,0,2
+129,Italy,IT,EU,42.833,12.833,country,1914,120,1,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1916,120,1,3
+235,Bengal,IN,AS,24.000,88.000,civila,1910,120,1,4
+235,Bengal,IN,AS,24.000,88.000,civila,1916,120,1,2
 318,Greece,GR,EU,39.000,22.000,country,1859,120,1,2
-319,Seychelles,SC,AF,-4.583,55.667,country,1899,120,0,3
-319,Seychelles,SC,AF,-4.583,55.667,country,1899,120,1,1
-319,Seychelles,SC,AF,-4.583,55.667,country,1901,120,0,6
-319,Seychelles,SC,AF,-4.583,55.667,country,1901,120,1,15
-340,Good Hope,US,NA,34.116,-86.864,ppl,1910,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1846,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1855,120,0,2
-341,Mauritius,MU,AF,-20.300,57.583,country,1856,120,0,2
-341,Mauritius,MU,AF,-20.300,57.583,country,1865,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1892,120,0,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1900,106,1,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1901,120,0,6
-341,Mauritius,MU,AF,-20.300,57.583,country,1901,120,1,13
-341,Mauritius,MU,AF,-20.300,57.583,country,1910,120,0,1
+319,Seychelles,SC,AF,-4.583,55.667,country,1899,120,1,4
+319,Seychelles,SC,AF,-4.583,55.667,country,1901,120,1,21
+340,Good Hope,US,NA,34.116,-86.864,ppl,1910,120,1,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1846,120,1,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1855,120,1,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1856,120,1,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1865,120,1,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1892,120,1,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1900,106,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1901,120,1,19
+341,Mauritius,MU,AF,-20.300,57.583,country,1910,120,1,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1899,118,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1855,120,0,2
-346,Canada,CA,NA,60.109,-113.643,country,1858,120,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1855,120,1,2
+346,Canada,CA,NA,60.109,-113.643,country,1858,120,1,2
 346,Canada,CA,NA,60.109,-113.643,country,1901,120,1,1
-346,Canada,CA,NA,60.109,-113.643,country,1907,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1910,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1914,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1916,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1846,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1900,106,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1907,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1910,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1914,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1916,120,1,1
+373,Australia,AU,OC,-25.000,135.000,country,1846,120,1,1
+373,Australia,AU,OC,-25.000,135.000,country,1900,106,0,1
 373,Australia,AU,OC,-25.000,135.000,country,1901,120,1,1
-380,Germany,DE,EU,51.500,10.500,country,1914,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1914,120,1,1
 433,New Orleans,US,NA,29.955,-90.075,ppl,1859,120,1,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1865,120,0,1
-476,Russia,RU,EU,60.000,100.000,country,1914,120,0,1
-554,Labuan,MY,AS,5.277,115.242,ppla,1899,120,0,3
-554,Labuan,MY,AS,5.277,115.242,ppla,1899,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1865,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1914,120,1,1
+554,Labuan,MY,AS,5.277,115.242,ppla,1899,120,1,4
 558,Lagos,NG,AF,6.453,3.396,ppl,1859,120,1,2
-558,Lagos,NG,AF,6.453,3.396,ppl,1900,106,1,1
-558,Lagos,NG,AF,6.453,3.396,ppl,1901,120,0,1
-558,Lagos,NG,AF,6.453,3.396,ppl,1901,120,1,2
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1846,120,0,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1881,120,0,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1899,120,0,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1901,120,0,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1901,120,1,6
-573,Borneo,ID,AS,1.000,114.000,rgn,1910,120,0,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1846,120,0,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1856,120,0,2
-607,New South Wales,AU,OC,-33.000,146.000,civila,1865,120,0,1
-608,Gambia,GM,AF,13.500,-15.500,country,1901,120,0,7
-608,Gambia,GM,AF,13.500,-15.500,country,1901,120,1,16
-608,Gambia,GM,AF,13.500,-15.500,country,1913,120,0,1
-608,Gambia,GM,AF,13.500,-15.500,country,1913,120,1,1
-618,British Honduras,BZ,NA,17.250,-88.750,country,1901,120,0,6
-618,British Honduras,BZ,NA,17.250,-88.750,country,1901,120,1,12
-618,British Honduras,BZ,NA,17.250,-88.750,country,1910,120,0,1
-653,Honduras,HN,NA,15.000,-86.500,country,1856,120,0,2
-653,Honduras,HN,NA,15.000,-86.500,country,1858,120,0,2
+558,Lagos,NG,AF,6.453,3.396,ppl,1900,106,0,1
+558,Lagos,NG,AF,6.453,3.396,ppl,1901,120,1,3
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1846,120,1,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1881,120,1,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1899,120,1,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1901,120,1,7
+573,Borneo,ID,AS,1.000,114.000,rgn,1910,120,1,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1846,120,1,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1856,120,1,2
+607,New South Wales,AU,OC,-33.000,146.000,civila,1865,120,1,1
+608,Gambia,GM,AF,13.500,-15.500,country,1901,120,1,23
+608,Gambia,GM,AF,13.500,-15.500,country,1913,120,1,2
+618,British Honduras,BZ,NA,17.250,-88.750,country,1901,120,1,18
+618,British Honduras,BZ,NA,17.250,-88.750,country,1910,120,1,1
+653,Honduras,HN,NA,15.000,-86.500,country,1856,120,1,2
+653,Honduras,HN,NA,15.000,-86.500,country,1858,120,1,2
 653,Honduras,HN,NA,15.000,-86.500,country,1859,120,1,2
-653,Honduras,HN,NA,15.000,-86.500,country,1899,120,0,7
-653,Honduras,HN,NA,15.000,-86.500,country,1899,120,1,2
-653,Honduras,HN,NA,15.000,-86.500,country,1900,106,1,1
-653,Honduras,HN,NA,15.000,-86.500,country,1916,120,0,1
-654,Barbados,BB,NA,13.167,-59.533,country,1890,120,0,1
-654,Barbados,BB,NA,13.167,-59.533,country,1890,120,1,1
-654,Barbados,BB,NA,13.167,-59.533,country,1892,120,0,1
-654,Barbados,BB,NA,13.167,-59.533,country,1899,120,0,2
-654,Barbados,BB,NA,13.167,-59.533,country,1901,120,0,4
-654,Barbados,BB,NA,13.167,-59.533,country,1901,120,1,6
+653,Honduras,HN,NA,15.000,-86.500,country,1899,120,1,9
+653,Honduras,HN,NA,15.000,-86.500,country,1900,106,0,1
+653,Honduras,HN,NA,15.000,-86.500,country,1916,120,1,1
+654,Barbados,BB,NA,13.167,-59.533,country,1890,120,1,2
+654,Barbados,BB,NA,13.167,-59.533,country,1892,120,1,1
+654,Barbados,BB,NA,13.167,-59.533,country,1899,120,1,2
+654,Barbados,BB,NA,13.167,-59.533,country,1901,120,1,10
 654,Barbados,BB,NA,13.167,-59.533,country,1913,120,1,1
-655,British Guiana,GY,SA,5.000,-59.000,country,1901,120,0,2
-655,British Guiana,GY,SA,5.000,-59.000,country,1901,120,1,9
+655,British Guiana,GY,SA,5.000,-59.000,country,1901,120,1,11
 655,British Guiana,GY,SA,5.000,-59.000,country,1913,120,1,1
 687,Guiana,GY,SA,5.000,-59.000,country,1901,120,1,1
-687,Guiana,GY,SA,5.000,-59.000,country,1910,120,0,1
-687,Guiana,GY,SA,5.000,-59.000,country,1916,120,0,1
-804,Nigeria,NG,AF,10.000,8.000,country,1901,120,0,4
-804,Nigeria,NG,AF,10.000,8.000,country,1901,120,1,9
-804,Nigeria,NG,AF,10.000,8.000,country,1910,120,0,3
+687,Guiana,GY,SA,5.000,-59.000,country,1910,120,1,1
+687,Guiana,GY,SA,5.000,-59.000,country,1916,120,1,1
+804,Nigeria,NG,AF,10.000,8.000,country,1901,120,1,13
+804,Nigeria,NG,AF,10.000,8.000,country,1910,120,1,3
 804,Nigeria,NG,AF,10.000,8.000,country,1913,120,1,2
 834,Hamburg,DE,EU,53.583,10.000,civila,1859,120,1,2
 840,Trinidad,TT,NA,11.000,-61.000,country,1859,120,1,2
-840,Trinidad,TT,NA,11.000,-61.000,country,1890,120,0,1
-840,Trinidad,TT,NA,11.000,-61.000,country,1890,120,1,1
-840,Trinidad,TT,NA,11.000,-61.000,country,1892,120,0,1
-840,Trinidad,TT,NA,11.000,-61.000,country,1899,120,0,2
-840,Trinidad,TT,NA,11.000,-61.000,country,1899,120,1,1
-840,Trinidad,TT,NA,11.000,-61.000,country,1900,106,1,1
+840,Trinidad,TT,NA,11.000,-61.000,country,1890,120,1,2
+840,Trinidad,TT,NA,11.000,-61.000,country,1892,120,1,1
+840,Trinidad,TT,NA,11.000,-61.000,country,1899,120,1,3
+840,Trinidad,TT,NA,11.000,-61.000,country,1900,106,0,1
 840,Trinidad,TT,NA,11.000,-61.000,country,1901,120,1,2
-840,Trinidad,TT,NA,11.000,-61.000,country,1910,120,0,1
+840,Trinidad,TT,NA,11.000,-61.000,country,1910,120,1,1
 840,Trinidad,TT,NA,11.000,-61.000,country,1913,120,1,1
-869,Ivory Coast,CI,AF,8.000,-5.500,country,1914,120,0,1
-929,Fiji,FJ,OC,-18.000,178.000,country,1899,120,0,9
-929,Fiji,FJ,OC,-18.000,178.000,country,1899,120,1,3
-929,Fiji,FJ,OC,-18.000,178.000,country,1901,120,0,4
-929,Fiji,FJ,OC,-18.000,178.000,country,1901,120,1,5
-929,Fiji,FJ,OC,-18.000,178.000,country,1910,120,0,1
-929,Fiji,FJ,OC,-18.000,178.000,country,1913,120,0,1
-929,Fiji,FJ,OC,-18.000,178.000,country,1913,120,1,1
-963,Queensland,AU,OC,-20.000,145.000,civila,1900,106,1,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,0,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1913,120,0,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1913,120,1,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1916,120,0,1
-982,Belgium,BE,EU,50.750,4.500,country,1914,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1846,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1856,120,0,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1865,120,0,1
+869,Ivory Coast,CI,AF,8.000,-5.500,country,1914,120,1,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1899,120,1,12
+929,Fiji,FJ,OC,-18.000,178.000,country,1901,120,1,9
+929,Fiji,FJ,OC,-18.000,178.000,country,1910,120,1,1
+929,Fiji,FJ,OC,-18.000,178.000,country,1913,120,1,2
+963,Queensland,AU,OC,-20.000,145.000,civila,1900,106,0,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,1,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1913,120,1,2
+965,East Africa,TN,AF,35.505,11.062,ppla,1916,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1914,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1846,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1856,120,1,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1865,120,1,1
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1901,120,1,1
-1059,Congo,CD,AF,-2.500,23.500,country,1914,120,0,1
+1059,Congo,CD,AF,-2.500,23.500,country,1914,120,1,1
 1109,Dominica,DM,NA,15.500,-61.333,country,1913,120,1,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1846,120,0,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1855,120,0,2
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1856,120,0,2
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1899,120,0,8
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1899,120,1,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1900,106,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1846,120,1,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1855,120,1,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1856,120,1,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1899,120,1,9
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1900,106,0,1
 1112,Newfoundland,CA,NA,52.000,-56.000,civila,1901,120,1,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1910,120,0,1
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1855,120,0,2
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1856,120,0,2
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1899,120,0,1
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1899,120,1,1
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1901,120,0,5
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1901,120,1,6
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1910,120,1,1
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1855,120,1,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1856,120,1,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1899,120,1,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1901,120,1,11
 1116,Bermuda,BM,NA,32.333,-64.750,civil,1913,120,1,1
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1914,120,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1846,120,0,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1856,120,0,2
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1865,120,0,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1855,120,0,2
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1856,120,0,2
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1899,120,0,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1901,120,0,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1910,120,0,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1846,120,0,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1900,106,1,1
-1396,South Australia,AU,OC,-25.000,135.000,country,1907,120,0,1
-1408,Denmark,DK,EU,56.000,10.000,country,1914,120,0,1
-1471,Solomon Islands,SB,OC,-8.000,159.000,country,1899,120,0,11
-1471,Solomon Islands,SB,OC,-8.000,159.000,country,1899,120,1,2
-1471,Solomon Islands,SB,OC,-8.000,159.000,country,1901,120,0,2
-1471,Solomon Islands,SB,OC,-8.000,159.000,country,1901,120,1,7
-1492,Selangor,MY,AS,3.350,101.250,ppl,1911,120,0,1
-1523,Burmah,MM,AS,21.000,96.000,country,1910,120,0,2
-1523,Burmah,MM,AS,21.000,96.000,country,1916,120,0,1
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1914,120,1,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1846,120,1,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1856,120,1,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1865,120,1,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1855,120,1,2
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1856,120,1,2
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1899,120,1,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1901,120,1,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1910,120,1,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1846,120,1,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1900,106,0,1
+1396,South Australia,AU,OC,-25.000,135.000,country,1907,120,1,1
+1408,Denmark,DK,EU,56.000,10.000,country,1914,120,1,1
+1471,Solomon Islands,SB,OC,-8.000,159.000,country,1899,120,1,13
+1471,Solomon Islands,SB,OC,-8.000,159.000,country,1901,120,1,9
+1492,Selangor,MY,AS,3.350,101.250,ppl,1911,120,1,1
+1523,Burmah,MM,AS,21.000,96.000,country,1910,120,1,2
+1523,Burmah,MM,AS,21.000,96.000,country,1916,120,1,1
 1653,Tripoli,LY,AF,32.875,13.187,pplc,1859,120,1,2
-1769,Malta,MT,EU,35.917,14.433,country,1856,120,0,2
+1769,Malta,MT,EU,35.917,14.433,country,1856,120,1,2
 1769,Malta,MT,EU,35.917,14.433,country,1890,120,1,1
-1769,Malta,MT,EU,35.917,14.433,country,1892,120,0,1
-1769,Malta,MT,EU,35.917,14.433,country,1899,120,0,7
-1769,Malta,MT,EU,35.917,14.433,country,1899,120,1,2
-1769,Malta,MT,EU,35.917,14.433,country,1900,106,1,1
-1769,Malta,MT,EU,35.917,14.433,country,1901,120,0,4
-1769,Malta,MT,EU,35.917,14.433,country,1901,120,1,6
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1881,120,0,1
+1769,Malta,MT,EU,35.917,14.433,country,1892,120,1,1
+1769,Malta,MT,EU,35.917,14.433,country,1899,120,1,9
+1769,Malta,MT,EU,35.917,14.433,country,1900,106,0,1
+1769,Malta,MT,EU,35.917,14.433,country,1901,120,1,10
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1881,120,1,1
 1814,St. Helena,SH,AF,-15.950,-5.700,civil,1888,120,1,1
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1899,120,0,2
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1901,120,0,2
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1910,120,0,1
-1949,Assam,IN,AS,26.000,93.000,civila,1910,120,0,2
-1949,Assam,IN,AS,26.000,93.000,civila,1916,120,0,2
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1910,120,0,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1916,120,0,1
-2076,Zealand,DK,EU,55.417,11.833,civila,1900,106,1,1
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1846,120,0,1
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1855,120,0,2
-2150,Ionian Islands,GR,EU,38.976,20.373,civila,1856,120,0,2
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1899,120,1,2
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1901,120,1,2
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1910,120,1,1
+1949,Assam,IN,AS,26.000,93.000,civila,1910,120,1,2
+1949,Assam,IN,AS,26.000,93.000,civila,1916,120,1,2
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1910,120,1,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1916,120,1,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1900,106,0,1
+2150,Ionian Islands,GR,EU,38.976,20.373,civila,1846,120,1,1
+2150,Ionian Islands,GR,EU,38.976,20.373,civila,1855,120,1,2
+2150,Ionian Islands,GR,EU,38.976,20.373,civila,1856,120,1,2
 2150,Ionian Islands,GR,EU,38.976,20.373,civila,1859,120,1,2
-2152,Bahamas,BS,NA,25.041,-77.371,country,1846,120,0,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1855,120,0,2
-2152,Bahamas,BS,NA,25.041,-77.371,country,1856,120,0,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1846,120,1,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1855,120,1,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1856,120,1,2
 2152,Bahamas,BS,NA,25.041,-77.371,country,1899,118,0,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1899,120,0,6
-2152,Bahamas,BS,NA,25.041,-77.371,country,1899,120,1,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1901,120,0,6
-2152,Bahamas,BS,NA,25.041,-77.371,country,1901,120,1,9
+2152,Bahamas,BS,NA,25.041,-77.371,country,1899,120,1,7
+2152,Bahamas,BS,NA,25.041,-77.371,country,1901,120,1,15
 2152,Bahamas,BS,NA,25.041,-77.371,country,1913,120,1,1
-2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1899,120,0,6
-2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1899,120,1,2
-2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1900,106,1,1
-2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1901,120,0,1
-2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1901,120,1,2
+2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1899,120,1,8
+2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1900,106,0,1
+2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1901,120,1,3
 2153,Leeward Islands,PF,OC,-16.667,-151.500,civila,1913,120,1,1
-2355,Negri,RO,EU,46.700,26.967,ppl,1911,120,0,1
-2434,Montserrat,MS,NA,16.750,-62.200,civil,1910,120,0,1
+2355,Negri,RO,EU,46.700,26.967,ppl,1911,120,1,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1910,120,1,1
 2444,Rio De Janeiro,BR,SA,-22.903,-43.208,ppla,1859,120,1,2
-2448,Demerara,GY,SA,6.804,-58.155,pplc,1890,120,0,1
+2448,Demerara,GY,SA,6.804,-58.155,pplc,1890,120,1,1
 2538,Antigua,AG,NA,17.050,-61.800,rgn,1913,120,1,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1899,120,0,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1900,106,1,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1901,120,0,3
-2546,Grenada,GD,NA,12.117,-61.667,country,1901,120,1,7
-2546,Grenada,GD,NA,12.117,-61.667,country,1913,120,0,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1913,120,1,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1910,120,0,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1913,120,0,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1913,120,1,1
-2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1916,120,0,1
-2590,Argentina,AR,SA,-34.000,-64.000,country,1914,120,0,1
+2546,Grenada,GD,NA,12.117,-61.667,country,1899,120,1,1
+2546,Grenada,GD,NA,12.117,-61.667,country,1900,106,0,1
+2546,Grenada,GD,NA,12.117,-61.667,country,1901,120,1,10
+2546,Grenada,GD,NA,12.117,-61.667,country,1913,120,1,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1910,120,1,1
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1913,120,1,2
+2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1916,120,1,1
+2590,Argentina,AR,SA,-34.000,-64.000,country,1914,120,1,1
 2909,Windward Islands,PF,OC,-17.500,-149.500,civila,1913,120,1,1
-2911,Bermudas,BM,NA,32.333,-64.750,civil,1910,120,0,1
-2911,Bermudas,BM,NA,32.333,-64.750,civil,1916,120,0,1
-2981,Leone,AS,OC,-14.344,-170.785,ppl,1899,120,0,4
-2981,Leone,AS,OC,-14.344,-170.785,ppl,1899,120,1,1
-2981,Leone,AS,OC,-14.344,-170.785,ppl,1901,120,0,6
-2981,Leone,AS,OC,-14.344,-170.785,ppl,1901,120,1,11
+2911,Bermudas,BM,NA,32.333,-64.750,civil,1910,120,1,1
+2911,Bermudas,BM,NA,32.333,-64.750,civil,1916,120,1,1
+2981,Leone,AS,OC,-14.344,-170.785,ppl,1899,120,1,5
+2981,Leone,AS,OC,-14.344,-170.785,ppl,1901,120,1,17
 3118,Iceland,IS,EU,65.000,-18.000,country,1913,120,1,1
-3294,Hong,DK,EU,55.512,11.290,ppl,1858,120,0,2
+3294,Hong,DK,EU,55.512,11.290,ppl,1858,120,1,2
 3294,Hong,DK,EU,55.512,11.290,ppl,1890,120,1,1
-3294,Hong,DK,EU,55.512,11.290,ppl,1899,120,0,8
-3294,Hong,DK,EU,55.512,11.290,ppl,1899,120,1,2
-3294,Hong,DK,EU,55.512,11.290,ppl,1900,106,1,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1899,120,1,10
+3294,Hong,DK,EU,55.512,11.290,ppl,1900,106,0,1
 3294,Hong,DK,EU,55.512,11.290,ppl,1901,120,1,4
-3294,Hong,DK,EU,55.512,11.290,ppl,1913,120,0,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1913,120,1,1
 3347,Cyprus,CY,EU,35.000,33.000,country,1890,120,1,1
-3347,Cyprus,CY,EU,35.000,33.000,country,1892,120,0,1
-3388,Colombia,CO,SA,4.000,-73.250,country,1914,120,0,1
-4482,British Solomon Islands,SB,OC,-8.000,159.000,country,1899,120,0,2
+3347,Cyprus,CY,EU,35.000,33.000,country,1892,120,1,1
+3388,Colombia,CO,SA,4.000,-73.250,country,1914,120,1,1
+4482,British Solomon Islands,SB,OC,-8.000,159.000,country,1899,120,1,2
 4482,British Solomon Islands,SB,OC,-8.000,159.000,country,1901,120,1,1
-6713,Uganda,UG,AF,1.250,32.500,country,1910,120,0,1
-6977,Kelantan,MY,AS,5.333,102.000,civila,1911,120,0,1
-7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1899,120,0,5
-7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1899,120,1,1
-7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1901,120,0,6
-7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1901,120,1,11
+6713,Uganda,UG,AF,1.250,32.500,country,1910,120,1,1
+6977,Kelantan,MY,AS,5.333,102.000,civila,1911,120,1,1
+7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1899,120,1,6
+7039,Trinidad And Tobago,TT,NA,11.000,-61.000,country,1901,120,1,17
 7057,Rhodesia,ZW,AF,-19.000,29.750,country,1913,120,1,2
-7517,Bihar,IN,AS,25.750,85.750,civila,1916,120,0,3
-12910,Brunei,BN,AS,4.500,114.667,country,1910,120,0,2
-12910,Brunei,BN,AS,4.500,114.667,country,1916,120,0,2
+7517,Bihar,IN,AS,25.750,85.750,civila,1916,120,1,3
+12910,Brunei,BN,AS,4.500,114.667,country,1910,120,1,2
+12910,Brunei,BN,AS,4.500,114.667,country,1916,120,1,2
 13696,Rodrigues,MU,AF,-19.700,63.417,civila,1901,120,1,1
-29855,North Borneo,ID,AS,1.000,114.000,rgn,1910,120,0,1
-31014,Falkland,GB,EU,56.251,-3.206,ppl,1899,120,0,1
+29855,North Borneo,ID,AS,1.000,114.000,rgn,1910,120,1,1
+31014,Falkland,GB,EU,56.251,-3.206,ppl,1899,120,1,1
 31014,Falkland,GB,EU,56.251,-3.206,ppl,1901,120,1,1
 31952,Turks And Caicos Islands,TC,NA,21.733,-71.583,civil,1901,120,1,1

@@ -1,6 +1,6 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
 48,Mexico,MX,NA,23.000,-102.000,country,1876,120,0,2
-48,Mexico,MX,NA,23.000,-102.000,country,1914,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1914,120,1,1
 51,India,IN,AS,22.000,79.000,country,1895,120,0,1
 52,Africa,,,7.188,21.094,continent,1846,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1873,120,0,1
@@ -8,42 +8,43 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 56,England,GB,EU,52.160,-0.703,civila,1914,120,0,1
 61,Egypt,EG,AF,27.000,30.000,country,1919,120,0,1
 69,Europe,,,48.691,9.141,continent,1862,120,0,1
-69,Europe,,,48.691,9.141,continent,1863,120,0,1
-69,Europe,,,48.691,9.141,continent,1864,120,0,1
+69,Europe,,,48.691,9.141,continent,1863,120,1,1
+69,Europe,,,48.691,9.141,continent,1864,120,1,1
 69,Europe,,,48.691,9.141,continent,1876,120,0,1
 69,Europe,,,48.691,9.141,continent,1887,120,0,1
-69,Europe,,,48.691,9.141,continent,1918,120,0,1
+69,Europe,,,48.691,9.141,continent,1918,120,1,1
 109,London,GB,EU,51.509,-0.126,pplc,1905,120,0,1
 109,London,GB,EU,51.509,-0.126,pplc,1919,120,0,1
 110,China,CN,AS,35.000,105.000,country,1877,120,0,1
-110,China,CN,AS,35.000,105.000,country,1903,120,0,2
+110,China,CN,AS,35.000,105.000,country,1903,120,1,2
 188,Liverpool,GB,EU,53.411,-2.978,ppl,1866,120,0,1
 340,Good Hope,US,NA,34.116,-86.864,ppl,1846,120,0,1
 340,Good Hope,US,NA,34.116,-86.864,ppl,1853,120,0,2
 340,Good Hope,US,NA,34.116,-86.864,ppl,1887,120,0,1
-340,Good Hope,US,NA,34.116,-86.864,ppl,1890,109,0,1
+340,Good Hope,US,NA,34.116,-86.864,ppl,1890,109,1,1
 340,Good Hope,US,NA,34.116,-86.864,ppl,1903,120,0,2
 340,Good Hope,US,NA,34.116,-86.864,ppl,1914,120,0,1
 344,Great Britain,GB,EU,54.758,-2.695,country,1849,120,0,1
-346,Canada,CA,NA,60.109,-113.643,country,1918,120,0,1
-347,United States,US,NA,39.760,-98.500,country,1863,120,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1918,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1863,120,1,2
 347,United States,US,NA,39.760,-98.500,country,1873,120,0,1
-372,North America,,,46.073,-100.547,continent,1863,120,0,2
+372,North America,,,46.073,-100.547,continent,1863,120,1,2
 373,Australia,AU,OC,-25.000,135.000,country,1877,120,0,1
-373,Australia,AU,OC,-25.000,135.000,country,1887,120,0,2
+373,Australia,AU,OC,-25.000,135.000,country,1887,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1887,120,1,1
 373,Australia,AU,OC,-25.000,135.000,country,1907,120,0,5
-373,Australia,AU,OC,-25.000,135.000,country,1910,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1910,120,1,1
 377,South America,US,NA,39.760,-98.500,country,1846,120,1,1
 377,South America,US,NA,39.760,-98.500,country,1887,120,0,1
 377,South America,US,NA,39.760,-98.500,country,1888,120,0,1
 377,South America,US,NA,39.760,-98.500,country,1902,120,0,1
 377,South America,US,NA,39.760,-98.500,country,1904,120,0,1
-377,South America,US,NA,39.760,-98.500,country,1908,120,0,1
+377,South America,US,NA,39.760,-98.500,country,1908,120,1,1
 377,South America,US,NA,39.760,-98.500,country,1913,120,0,1
-383,Peru,PE,SA,-10.000,-75.250,country,1864,120,0,1
+383,Peru,PE,SA,-10.000,-75.250,country,1864,120,1,1
 383,Peru,PE,SA,-10.000,-75.250,country,1873,120,0,1
-433,New Orleans,US,NA,29.955,-90.075,ppl,1907,120,0,16
-448,United Kingdom,GB,EU,54.758,-2.695,country,1863,120,0,2
+433,New Orleans,US,NA,29.955,-90.075,ppl,1907,120,1,16
+448,United Kingdom,GB,EU,54.758,-2.695,country,1863,120,1,2
 448,United Kingdom,GB,EU,54.758,-2.695,country,1873,120,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1890,120,0,1
 448,United Kingdom,GB,EU,54.758,-2.695,country,1897,120,0,2
@@ -51,50 +52,52 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 455,California,US,NA,37.250,-119.751,civila,1873,120,0,1
 455,California,US,NA,37.250,-119.751,civila,1876,120,0,2
 455,California,US,NA,37.250,-119.751,civila,1895,120,0,1
-533,U.S.,US,NA,39.760,-98.500,country,1900,120,0,1
+533,U.S.,US,NA,39.760,-98.500,country,1900,120,1,1
 834,Hamburg,DE,EU,53.583,10.000,civila,1858,120,0,2
-891,Portland,GB,EU,50.567,-2.445,ppl,1900,120,0,1
+891,Portland,GB,EU,50.567,-2.445,ppl,1900,120,1,1
 909,San Francisco,US,NA,37.775,-122.419,ppl,1873,120,0,2
 909,San Francisco,US,NA,37.775,-122.419,ppl,1876,120,0,3
 909,San Francisco,US,NA,37.775,-122.419,ppl,1896,120,0,2
-909,San Francisco,US,NA,37.775,-122.419,ppl,1907,120,0,16
+909,San Francisco,US,NA,37.775,-122.419,ppl,1907,120,1,16
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1849,120,0,1
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1853,120,0,4
 1014,New Zealand,NZ,OC,-42.000,174.000,country,1905,120,0,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1907,120,0,10
-1398,Sydney,AU,OC,-33.868,151.207,ppla,1900,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1907,120,0,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1907,120,1,8
+1398,Sydney,AU,OC,-33.868,151.207,ppla,1900,120,1,1
 1401,Port Said,EG,AF,31.257,32.284,ppla,1919,120,0,1
 1509,Tahiti,PF,OC,-17.500,-149.500,civila,1914,120,0,1
-1551,Melbourne,AU,OC,-37.814,144.963,ppla,1907,120,0,14
-1551,Melbourne,AU,OC,-37.814,144.963,ppla,1914,120,0,2
-2076,Zealand,DK,EU,55.417,11.833,civila,1887,120,0,1
+1551,Melbourne,AU,OC,-37.814,144.963,ppla,1907,120,1,14
+1551,Melbourne,AU,OC,-37.814,144.963,ppla,1914,120,1,2
+2076,Zealand,DK,EU,55.417,11.833,civila,1887,120,1,1
 2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1849,120,0,1
 2589,Falkland Islands,FK,SA,-51.750,-59.167,civil,1886,120,0,1
 2730,Hawaii,US,NA,20.750,-156.500,civila,1907,120,0,2
 3044,Suez,EG,AF,29.974,32.526,ppla,1907,120,0,1
-3044,Suez,EG,AF,29.974,32.526,ppla,1910,120,0,1
+3044,Suez,EG,AF,29.974,32.526,ppla,1910,120,1,1
 3507,Callao,PE,SA,-12.057,-77.118,ppla,1866,120,0,1
 3507,Callao,PE,SA,-12.057,-77.118,ppla,1873,120,0,1
-4274,Yokohama,JP,AS,35.448,139.643,ppla,1907,120,0,22
-4276,Auckland,NZ,OC,-36.850,174.783,civila,1907,120,0,11
-4385,Honolulu,US,NA,21.307,-157.858,ppla,1900,120,0,1
-4385,Honolulu,US,NA,21.307,-157.858,ppla,1907,120,0,14
-7447,Tehuantepec,MX,NA,16.318,-95.248,ppl,1907,120,0,16
-7836,Panama,PA,NA,9.000,-80.000,country,1907,120,0,82
+4274,Yokohama,JP,AS,35.448,139.643,ppla,1907,120,1,22
+4276,Auckland,NZ,OC,-36.850,174.783,civila,1907,120,1,11
+4385,Honolulu,US,NA,21.307,-157.858,ppla,1900,120,1,1
+4385,Honolulu,US,NA,21.307,-157.858,ppla,1907,120,1,14
+7447,Tehuantepec,MX,NA,16.318,-95.248,ppl,1907,120,1,16
+7836,Panama,PA,NA,9.000,-80.000,country,1907,120,1,82
 7836,Panama,PA,NA,9.000,-80.000,country,1914,120,0,2
-8015,Suva,FJ,OC,-18.142,178.441,pplc,1900,120,0,1
-10346,Auckland,NZ,OC,-36.867,174.767,ppla,1907,120,0,11
+8015,Suva,FJ,OC,-18.142,178.441,pplc,1900,120,1,1
+10346,Auckland,NZ,OC,-36.867,174.767,ppla,1907,120,1,11
 10346,Auckland,NZ,OC,-36.867,174.767,ppla,1914,120,0,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1905,120,0,1
 10998,N.S.,CA,NA,45.000,-62.999,civila,1866,120,0,1
-12155,East Point,US,NA,33.680,-84.439,ppl,1903,120,0,1
-14695,Wellington,NZ,OC,-41.287,174.776,pplc,1914,120,0,4
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1898,120,0,1
-15941,Good Hope,US,NA,33.765,-117.267,ppl,1903,120,0,1
+12155,East Point,US,NA,33.680,-84.439,ppl,1903,120,1,1
+14695,Wellington,NZ,OC,-41.287,174.776,pplc,1914,120,0,2
+14695,Wellington,NZ,OC,-41.287,174.776,pplc,1914,120,1,2
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1898,120,1,1
+15941,Good Hope,US,NA,33.765,-117.267,ppl,1903,120,1,1
 15941,Good Hope,US,NA,33.765,-117.267,ppl,1907,120,0,1
-19840,Staten Island,US,NA,40.562,-74.140,ppl,1883,120,0,1
+19840,Staten Island,US,NA,40.562,-74.140,ppl,1883,120,1,1
 22465,New York,US,NA,43.000,-75.500,civila,1873,120,0,2
-22465,New York,US,NA,43.000,-75.500,civila,1907,120,0,28
+22465,New York,US,NA,43.000,-75.500,civila,1907,120,1,28
 33592,Stockton,GB,EU,54.568,-1.319,ppl,1885,120,0,1
 104263,Picton,CA,NA,44.000,-77.133,ppl,1866,120,0,1
 182924,Lima,PE,SA,-12.000,-76.833,civila,1847,120,1,1

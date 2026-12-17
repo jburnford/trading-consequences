@@ -1,17 +1,18 @@
 loID,location,country,continent,lat,lon,feature,year,collection,table,count
-51,India,IN,AS,22.000,79.000,country,1833,120,0,1
+51,India,IN,AS,22.000,79.000,country,1833,120,1,1
 52,Africa,,,7.188,21.094,continent,1856,118,0,1
-56,England,GB,EU,52.160,-0.703,civila,1820,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1825,120,0,2
-56,England,GB,EU,52.160,-0.703,civila,1831,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1832,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1833,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1834,120,0,4
-56,England,GB,EU,52.160,-0.703,civila,1837,118,0,1
+56,England,GB,EU,52.160,-0.703,civila,1820,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1825,120,1,2
+56,England,GB,EU,52.160,-0.703,civila,1831,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1832,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1833,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1834,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1837,118,1,1
 56,England,GB,EU,52.160,-0.703,civila,1838,120,0,2
 56,England,GB,EU,52.160,-0.703,civila,1843,120,0,1
-56,England,GB,EU,52.160,-0.703,civila,1860,120,0,3
-56,England,GB,EU,52.160,-0.703,civila,1865,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1860,120,1,3
+56,England,GB,EU,52.160,-0.703,civila,1865,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1865,120,1,1
 56,England,GB,EU,52.160,-0.703,civila,1868,120,0,6
 56,England,GB,EU,52.160,-0.703,civila,1905,120,0,1
 69,Europe,,,48.691,9.141,continent,1806,120,0,1
@@ -21,46 +22,48 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 69,Europe,,,48.691,9.141,continent,1859,118,0,1
 72,Britain,GB,EU,54.758,-2.695,country,1866,116,0,1
 72,Britain,GB,EU,54.758,-2.695,country,1867,120,0,1
-97,France,FR,EU,46.000,2.000,country,1831,120,0,1
-97,France,FR,EU,46.000,2.000,country,1832,120,0,1
+97,France,FR,EU,46.000,2.000,country,1831,120,1,1
+97,France,FR,EU,46.000,2.000,country,1832,120,1,1
 97,France,FR,EU,46.000,2.000,country,1902,120,0,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1808,120,0,3
-103,Scotland,GB,EU,56.000,-4.000,civila,1809,120,0,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1832,120,0,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1837,118,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1809,120,1,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1831,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1832,120,1,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1837,118,1,1
 103,Scotland,GB,EU,56.000,-4.000,civila,1846,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1810,120,0,1
-109,London,GB,EU,51.509,-0.126,pplc,1831,120,0,2
-109,London,GB,EU,51.509,-0.126,pplc,1855,120,0,4
-112,Ireland,IE,EU,53.000,-8.000,country,1831,120,0,8
-112,Ireland,IE,EU,53.000,-8.000,country,1832,120,0,7
-112,Ireland,IE,EU,53.000,-8.000,country,1833,120,0,1
-112,Ireland,IE,EU,53.000,-8.000,country,1855,120,0,8
-112,Ireland,IE,EU,53.000,-8.000,country,1860,120,0,4
+109,London,GB,EU,51.509,-0.126,pplc,1810,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1831,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1855,120,1,4
+112,Ireland,IE,EU,53.000,-8.000,country,1831,120,1,8
+112,Ireland,IE,EU,53.000,-8.000,country,1832,120,1,7
+112,Ireland,IE,EU,53.000,-8.000,country,1833,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1855,120,1,8
+112,Ireland,IE,EU,53.000,-8.000,country,1860,120,1,4
 128,Rome,IT,EU,41.895,12.484,pplc,1899,118,0,1
 231,Paris,FR,EU,48.853,2.349,pplc,1831,120,0,1
 231,Paris,FR,EU,48.853,2.349,pplc,1882,118,0,1
 267,Doddington,GB,EU,52.497,0.060,ppl,1838,120,0,1
 318,Greece,GR,EU,39.000,22.000,country,1899,118,0,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1810,120,0,5
-344,Great Britain,GB,EU,54.758,-2.695,country,1831,120,0,11
-344,Great Britain,GB,EU,54.758,-2.695,country,1832,120,0,12
+344,Great Britain,GB,EU,54.758,-2.695,country,1810,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1810,120,1,4
+344,Great Britain,GB,EU,54.758,-2.695,country,1831,120,1,11
+344,Great Britain,GB,EU,54.758,-2.695,country,1832,120,1,12
 344,Great Britain,GB,EU,54.758,-2.695,country,1851,120,0,6
-344,Great Britain,GB,EU,54.758,-2.695,country,1855,120,0,12
-344,Great Britain,GB,EU,54.758,-2.695,country,1860,120,0,5
-344,Great Britain,GB,EU,54.758,-2.695,country,1900,118,0,3
+344,Great Britain,GB,EU,54.758,-2.695,country,1855,120,0,4
+344,Great Britain,GB,EU,54.758,-2.695,country,1855,120,1,8
+344,Great Britain,GB,EU,54.758,-2.695,country,1860,120,1,5
+344,Great Britain,GB,EU,54.758,-2.695,country,1900,118,1,3
 344,Great Britain,GB,EU,54.758,-2.695,country,1902,120,0,2
 371,Spain,ES,EU,40.000,-4.000,country,1866,116,0,1
 394,Lowestoft,GB,EU,52.475,1.752,ppl,1830,120,0,2
 394,Lowestoft,GB,EU,52.475,1.752,ppl,1865,120,0,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1831,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1832,120,0,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1855,120,0,8
-448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1831,120,1,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1832,120,1,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1855,120,1,8
+448,United Kingdom,GB,EU,54.758,-2.695,country,1860,120,1,3
 448,United Kingdom,GB,EU,54.758,-2.695,country,1902,120,0,4
-494,Walton,GB,EU,51.385,-0.421,ppl,1833,120,0,2
-728,Cambridge,US,NA,42.375,-71.106,ppl,1819,120,0,1
+494,Walton,GB,EU,51.385,-0.421,ppl,1833,120,1,2
+728,Cambridge,US,NA,42.375,-71.106,ppl,1819,120,1,1
 728,Cambridge,US,NA,42.375,-71.106,ppl,1824,120,0,1
 728,Cambridge,US,NA,42.375,-71.106,ppl,1828,120,0,1
 728,Cambridge,US,NA,42.375,-71.106,ppl,1833,120,0,1
@@ -71,32 +74,33 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 728,Cambridge,US,NA,42.375,-71.106,ppl,1910,120,0,1
 793,Bologna,IT,EU,44.494,11.339,ppla,1831,120,0,1
 1331,Eton,GB,EU,51.488,-0.609,ppl,1882,118,0,2
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1810,120,0,2
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1824,120,0,1
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1831,120,0,3
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1832,120,0,3
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1843,120,0,1
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1810,120,1,2
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1824,120,1,1
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1831,120,1,3
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1832,120,1,3
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1843,120,1,1
 1812,City Of London,GB,EU,51.509,-0.126,pplc,1851,120,0,2
-1812,City Of London,GB,EU,51.509,-0.126,pplc,1860,120,0,2
+1812,City Of London,GB,EU,51.509,-0.126,pplc,1860,120,1,2
 1841,Seneca,US,NA,34.686,-82.953,ppl,1880,118,0,1
-2023,Oxford,GB,EU,51.752,-1.256,ppl,1819,120,0,1
-2023,Oxford,GB,EU,51.752,-1.256,ppl,1824,120,0,2
+2023,Oxford,GB,EU,51.752,-1.256,ppl,1819,120,1,1
+2023,Oxford,GB,EU,51.752,-1.256,ppl,1824,120,0,1
+2023,Oxford,GB,EU,51.752,-1.256,ppl,1824,120,1,1
 2023,Oxford,GB,EU,51.752,-1.256,ppl,1833,120,0,1
 2023,Oxford,GB,EU,51.752,-1.256,ppl,1847,120,0,1
 2023,Oxford,GB,EU,51.752,-1.256,ppl,1908,120,0,1
 2023,Oxford,GB,EU,51.752,-1.256,ppl,1919,120,0,1
-2031,Westminster,GB,EU,51.500,-0.167,civil,1810,120,0,2
-2031,Westminster,GB,EU,51.500,-0.167,civil,1831,120,0,4
-2031,Westminster,GB,EU,51.500,-0.167,civil,1832,120,0,4
-2031,Westminster,GB,EU,51.500,-0.167,civil,1860,120,0,1
-2192,Lis,PT,EU,38.717,-9.133,pplc,1839,120,0,1
+2031,Westminster,GB,EU,51.500,-0.167,civil,1810,120,1,2
+2031,Westminster,GB,EU,51.500,-0.167,civil,1831,120,1,4
+2031,Westminster,GB,EU,51.500,-0.167,civil,1832,120,1,4
+2031,Westminster,GB,EU,51.500,-0.167,civil,1860,120,1,1
+2192,Lis,PT,EU,38.717,-9.133,pplc,1839,120,1,1
 2335,Richardson,US,NA,32.948,-96.730,ppl,1882,118,0,1
-2447,Moscow,RU,EU,55.752,37.616,pplc,1837,118,0,1
+2447,Moscow,RU,EU,55.752,37.616,pplc,1837,118,1,1
 2447,Moscow,RU,EU,55.752,37.616,pplc,1909,120,0,1
-3150,Monmouth,GB,EU,51.813,-2.714,ppl,1824,120,0,3
+3150,Monmouth,GB,EU,51.813,-2.714,ppl,1824,120,1,3
 3170,Danube,US,NA,44.792,-95.097,ppl,1902,120,0,2
 3282,Horace,US,NA,46.759,-96.904,ppl,1840,109,0,1
-3282,Horace,US,NA,46.759,-96.904,ppl,1841,120,0,1
+3282,Horace,US,NA,46.759,-96.904,ppl,1841,120,1,1
 3282,Horace,US,NA,46.759,-96.904,ppl,1842,116,0,1
 3282,Horace,US,NA,46.759,-96.904,ppl,1843,116,0,1
 3282,Horace,US,NA,46.759,-96.904,ppl,1843,120,0,1
@@ -116,99 +120,102 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 9329,Cicero,US,NA,41.846,-87.754,ppl,1842,116,0,1
 9329,Cicero,US,NA,41.846,-87.754,ppl,1843,116,0,1
 9329,Cicero,US,NA,41.846,-87.754,ppl,1843,120,0,1
-9483,Sig,DZ,AF,35.528,-0.194,ppl,1809,120,0,1
+9483,Sig,DZ,AF,35.528,-0.194,ppl,1809,120,1,1
 9523,Launceston,AU,OC,-41.439,147.135,ppl,1868,120,0,1
 10706,Edmonton,CA,NA,53.550,-113.469,ppla,1865,120,0,1
-11087,New York City,US,NA,40.714,-74.006,ppl,1893,118,0,1
-11352,Saint John,AG,NA,17.117,-61.846,pplc,1825,120,0,1
-11397,Loughborough,GB,EU,52.767,-1.200,ppl,1839,120,0,1
-11807,Chester,US,NA,39.850,-75.356,ppl,1833,120,0,1
+11087,New York City,US,NA,40.714,-74.006,ppl,1893,118,1,1
+11352,Saint John,AG,NA,17.117,-61.846,pplc,1825,120,1,1
+11397,Loughborough,GB,EU,52.767,-1.200,ppl,1839,120,1,1
+11807,Chester,US,NA,39.850,-75.356,ppl,1833,120,1,1
 12162,Hampton,US,NA,37.030,-76.345,ppl,1868,120,0,4
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1865,120,0,1
 12507,Hertford,GB,EU,51.796,-0.079,ppl,1869,120,0,1
 13319,County Of Somerset,BM,NA,32.293,-64.868,civila,1822,120,0,1
 13540,Romney Marsh,GB,EU,51.023,0.915,ppl,1908,120,0,1
 13839,Trent,IT,EU,46.068,11.121,ppla,1865,120,0,1
-14569,Sav,US,NA,32.084,-81.100,ppl,1842,118,0,1
+14569,Sav,US,NA,32.084,-81.100,ppl,1842,118,1,1
 15530,Saint Michael,BB,NA,13.117,-59.600,civila,1820,120,0,1
 16065,Folkestone,GB,EU,51.083,1.183,ppl,1819,120,0,1
-16065,Folkestone,GB,EU,51.083,1.183,ppl,1858,120,0,10
-17298,Appleton,US,NA,44.262,-88.415,ppl,1833,120,0,2
-17360,Our City,CM,AF,4.433,14.367,ppl,1810,120,0,1
-17360,Our City,CM,AF,4.433,14.367,ppl,1831,120,0,2
-17360,Our City,CM,AF,4.433,14.367,ppl,1832,120,0,2
-17360,Our City,CM,AF,4.433,14.367,ppl,1855,120,0,4
-17360,Our City,CM,AF,4.433,14.367,ppl,1860,120,0,1
+16065,Folkestone,GB,EU,51.083,1.183,ppl,1858,120,1,10
+17298,Appleton,US,NA,44.262,-88.415,ppl,1833,120,1,2
+17360,Our City,CM,AF,4.433,14.367,ppl,1810,120,1,1
+17360,Our City,CM,AF,4.433,14.367,ppl,1831,120,1,2
+17360,Our City,CM,AF,4.433,14.367,ppl,1832,120,1,2
+17360,Our City,CM,AF,4.433,14.367,ppl,1855,120,1,4
+17360,Our City,CM,AF,4.433,14.367,ppl,1860,120,1,1
 17411,Greene,US,NA,44.190,-70.140,ppl,1897,120,0,1
-17437,North Walsham,GB,EU,52.821,1.387,ppl,1833,120,0,3
+17437,North Walsham,GB,EU,52.821,1.387,ppl,1833,120,0,1
+17437,North Walsham,GB,EU,52.821,1.387,ppl,1833,120,1,2
 17465,Yeovil,GB,EU,50.942,-2.632,ppl,1868,120,0,1
 17527,Hastings,US,NA,44.743,-92.852,ppl,1819,120,0,2
-18342,Bul,PG,OC,-7.207,146.636,ppl,1893,118,0,1
-18581,Aylesbury,GB,EU,51.817,-0.815,ppl,1833,120,0,2
-19061,Stokesley,GB,EU,54.470,-1.193,ppl,1865,120,0,1
-19575,Bolton,GB,EU,53.583,-2.433,ppl,1865,120,0,1
-19890,North Shields,GB,EU,55.016,-1.449,ppl,1815,120,0,1
+18342,Bul,PG,OC,-7.207,146.636,ppl,1893,118,1,1
+18581,Aylesbury,GB,EU,51.817,-0.815,ppl,1833,120,1,2
+19061,Stokesley,GB,EU,54.470,-1.193,ppl,1865,120,1,1
+19575,Bolton,GB,EU,53.583,-2.433,ppl,1865,120,1,1
+19890,North Shields,GB,EU,55.016,-1.449,ppl,1815,120,1,1
 22404,Erasmus,ZA,AF,-25.810,28.742,ppl,1868,120,0,2
 22928,Parish Of Rochdale,GB,EU,53.583,-2.167,civil,1865,120,0,1
 22996,Colne,GB,EU,53.857,-2.169,ppl,1838,120,0,1
 22996,Colne,GB,EU,53.857,-2.169,ppl,1869,120,0,1
-23058,City Of York,GB,EU,54.000,-1.500,civil,1899,120,0,1
+23058,City Of York,GB,EU,54.000,-1.500,civil,1899,120,1,1
 23383,Wigan,GB,EU,53.533,-2.617,ppl,1838,120,0,1
 23676,St. Bees,GB,EU,54.492,-3.590,ppl,1868,120,0,1
-23830,Virgil,US,NA,41.956,-88.537,ppl,1841,120,0,1
+23830,Virgil,US,NA,41.956,-88.537,ppl,1841,120,1,1
 23830,Virgil,US,NA,41.956,-88.537,ppl,1868,120,0,2
-24135,Gray,US,NA,33.010,-83.534,ppl,1838,120,0,2
-24462,County Of Hants,GB,EU,51.000,-1.250,civil,1831,120,0,1
-24462,County Of Hants,GB,EU,51.000,-1.250,civil,1832,120,0,1
+24135,Gray,US,NA,33.010,-83.534,ppl,1838,120,1,2
+24462,County Of Hants,GB,EU,51.000,-1.250,civil,1831,120,1,1
+24462,County Of Hants,GB,EU,51.000,-1.250,civil,1832,120,1,1
 25095,Stanford,US,NA,37.424,-122.166,ppl,1829,120,0,1
-25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1830,120,0,3
+25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1830,120,0,1
+25257,Wellingborough,GB,EU,52.303,-0.694,ppl,1830,120,1,2
 26589,Hungerford,GB,EU,51.415,-1.516,ppl,1819,120,0,4
 26596,New Romney,GB,EU,50.986,0.941,ppl,1908,120,0,1
-26786,South Molton,GB,EU,51.017,-3.833,ppl,1824,120,0,1
-27183,Chipping Norton,GB,EU,51.941,-1.545,ppl,1825,120,0,3
-27506,Lyndhurst,GB,EU,50.873,-1.577,ppl,1831,120,0,1
+26786,South Molton,GB,EU,51.017,-3.833,ppl,1824,120,1,1
+27183,Chipping Norton,GB,EU,51.941,-1.545,ppl,1825,120,1,3
+27506,Lyndhurst,GB,EU,50.873,-1.577,ppl,1831,120,1,1
 27518,Stratford,US,NA,41.185,-73.133,ppl,1868,120,0,3
 27518,Stratford,US,NA,41.185,-73.133,ppl,1884,120,0,1
-28043,Ringwood,GB,EU,50.847,-1.792,ppl,1865,120,0,1
-32565,Waddington,GB,EU,53.167,-0.533,ppl,1839,120,0,1
+28043,Ringwood,GB,EU,50.847,-1.792,ppl,1865,120,1,1
+32565,Waddington,GB,EU,53.167,-0.533,ppl,1839,120,1,1
 33110,County Of Lincoln,US,NA,40.800,-96.667,ppla,1839,120,0,1
-33238,County Of York,GB,EU,54.000,-1.500,civil,1815,120,0,3
+33238,County Of York,GB,EU,54.000,-1.500,civil,1815,120,1,3
 33238,County Of York,GB,EU,54.000,-1.500,civil,1822,120,0,1
-33238,County Of York,GB,EU,54.000,-1.500,civil,1827,120,0,2
+33238,County Of York,GB,EU,54.000,-1.500,civil,1827,120,1,2
 33238,County Of York,GB,EU,54.000,-1.500,civil,1897,120,0,1
 33238,County Of York,GB,EU,54.000,-1.500,civil,1899,120,0,1
-33368,County Of Westmorland,JM,NA,18.233,-78.150,civila,1822,120,0,1
+33368,County Of Westmorland,JM,NA,18.233,-78.150,civila,1822,120,1,1
 34887,County Of Essex,GB,EU,51.833,0.583,civil,1815,120,0,1
-40351,Upton,GB,EU,52.063,-2.218,ppl,1839,120,0,3
+40351,Upton,GB,EU,52.063,-2.218,ppl,1839,120,1,3
 41082,Keynsham,GB,EU,51.414,-2.498,ppl,1865,120,0,1
 41082,Keynsham,GB,EU,51.414,-2.498,ppl,1868,120,0,1
 44220,Cicero,US,NA,40.124,-86.013,ppl,1840,109,0,1
 44791,Monmouth,US,NA,40.911,-90.647,ppl,1868,120,0,2
-45788,Dewsbury,GB,EU,53.691,-1.629,ppl,1815,120,0,2
+45788,Dewsbury,GB,EU,53.691,-1.629,ppl,1815,120,1,2
 46229,Haxey,GB,EU,53.489,-0.840,ppl,1839,120,0,2
-50520,Cleveland,GB,EU,54.525,-1.189,rgn,1827,120,0,2
-58807,Strick,CH,EU,47.341,8.947,ppl,1822,120,0,1
-93425,Haverfordwest,GB,EU,51.802,-4.969,ppl,1834,120,0,1
+50520,Cleveland,GB,EU,54.525,-1.189,rgn,1827,120,1,2
+58807,Strick,CH,EU,47.341,8.947,ppl,1822,120,1,1
+93425,Haverfordwest,GB,EU,51.802,-4.969,ppl,1834,120,1,1
 93425,Haverfordwest,GB,EU,51.802,-4.969,ppl,1869,120,0,1
 100800,Calne,GB,EU,51.439,-2.006,ppl,1868,120,0,1
-108172,Garn,GB,EU,52.974,-4.240,ppl,1834,120,0,1
+108172,Garn,GB,EU,52.974,-4.240,ppl,1834,120,1,1
 115999,County Of Suffolk,GB,EU,52.167,1.000,civil,1865,120,0,1
-119378,Our County,CM,AF,4.433,14.367,ppl,1810,120,0,1
-119378,Our County,CM,AF,4.433,14.367,ppl,1831,120,0,1
-119378,Our County,CM,AF,4.433,14.367,ppl,1832,120,0,1
-119378,Our County,CM,AF,4.433,14.367,ppl,1855,120,0,2
-119378,Our County,CM,AF,4.433,14.367,ppl,1860,120,0,1
-136710,County Of Bucks,GB,EU,51.750,-0.750,civil,1833,120,0,2
-137854,County Of Hertford,GB,EU,51.796,-0.079,ppl,1835,120,0,3
+119378,Our County,CM,AF,4.433,14.367,ppl,1810,120,1,1
+119378,Our County,CM,AF,4.433,14.367,ppl,1831,120,1,1
+119378,Our County,CM,AF,4.433,14.367,ppl,1832,120,1,1
+119378,Our County,CM,AF,4.433,14.367,ppl,1855,120,1,2
+119378,Our County,CM,AF,4.433,14.367,ppl,1860,120,1,1
+136710,County Of Bucks,GB,EU,51.750,-0.750,civil,1833,120,1,2
+137854,County Of Hertford,GB,EU,51.796,-0.079,ppl,1835,120,1,3
 141066,Parish Of Ludlow,US,NA,42.160,-72.476,ppl,1820,120,0,1
-145780,Charterhouse,GB,EU,51.299,-2.716,ppl,1824,120,0,1
+145780,Charterhouse,GB,EU,51.299,-2.716,ppl,1824,120,1,1
 149818,County Of Surrey,CA,NA,49.106,-122.825,ppl,1815,120,0,1
-153466,Presteign,GB,EU,52.272,-3.006,ppl,1838,120,0,1
-154455,Norland,US,NA,25.949,-80.212,ppl,1815,120,0,1
-167016,City Of Bath,GB,EU,51.378,-2.359,ppl,1823,120,0,2
+153466,Presteign,GB,EU,52.272,-3.006,ppl,1838,120,1,1
+154455,Norland,US,NA,25.949,-80.212,ppl,1815,120,1,1
+167016,City Of Bath,GB,EU,51.378,-2.359,ppl,1823,120,1,2
 206979,Fordyce,US,NA,33.814,-92.413,ppl,1875,120,0,1
-222386,Cheshunt,GB,EU,51.708,-0.037,ppl,1835,120,0,1
-261943,Heighington,GB,EU,53.212,-0.459,ppl,1839,120,0,4
+222386,Cheshunt,GB,EU,51.708,-0.037,ppl,1835,120,1,1
+261943,Heighington,GB,EU,53.212,-0.459,ppl,1839,120,0,1
+261943,Heighington,GB,EU,53.212,-0.459,ppl,1839,120,1,3
 285039,Parish Of Hampton,US,NA,37.030,-76.345,ppl,1868,120,0,2
 324440,Wickwar,GB,EU,51.594,-2.400,ppl,1835,120,0,2
 329783,Parish Of Lambeth,GB,EU,51.417,-0.133,civil,1815,120,0,1
@@ -219,21 +226,21 @@ loID,location,country,continent,lat,lon,feature,year,collection,table,count
 439085,County Of Monmouth,US,NA,40.911,-90.647,ppl,1868,120,0,2
 542277,Hemsworth,GB,EU,53.613,-1.354,ppl,1868,120,0,2
 556312,Normanton,GB,EU,53.213,-0.817,ppl,1897,120,0,1
-723234,Parish Of Shotts,GB,EU,55.820,-3.797,ppl,1837,120,0,1
-823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1824,120,0,1
+723234,Parish Of Shotts,GB,EU,55.820,-3.797,ppl,1837,120,1,1
+823481,County Of Monmouth,GB,EU,51.813,-2.714,ppl,1824,120,1,1
 828418,South Kirkby,GB,EU,53.483,-2.900,ppl,1868,120,0,1
 840710,Diocese Of Norwich,GB,EU,52.628,1.298,ppl,1830,120,0,1
 842619,Wootton Bassett,GB,EU,51.542,-1.905,ppl,1904,120,0,2
-848762,County Of Haverfordwest,GB,EU,51.802,-4.969,ppl,1834,120,0,2
-848996,Parish Of Wellingborough,GB,EU,52.303,-0.694,ppl,1830,120,0,1
+848762,County Of Haverfordwest,GB,EU,51.802,-4.969,ppl,1834,120,1,2
+848996,Parish Of Wellingborough,GB,EU,52.303,-0.694,ppl,1830,120,1,1
 854183,Royston,GB,EU,53.600,-1.450,ppl,1868,120,0,1
 854453,Parish Of Catterick,GB,EU,54.375,-1.633,ppl,1822,120,0,1
-861477,Parish Of Wath,GB,EU,53.503,-1.346,ppl,1865,120,0,1
+861477,Parish Of Wath,GB,EU,53.503,-1.346,ppl,1865,120,1,1
 866318,Hathern,GB,EU,52.795,-1.256,ppl,1829,120,0,1
-868157,Brewton,US,NA,31.105,-87.072,ppl,1824,120,0,7
-891319,Parish Of Keynsham,GB,EU,51.414,-2.498,ppl,1825,120,0,2
+868157,Brewton,US,NA,31.105,-87.072,ppl,1824,120,1,7
+891319,Parish Of Keynsham,GB,EU,51.414,-2.498,ppl,1825,120,1,2
 901955,Parish Of Keighley,GB,EU,53.868,-1.907,ppl,1827,120,0,2
 901955,Parish Of Keighley,GB,EU,53.868,-1.907,ppl,1894,120,0,1
 909510,Sutton Bonington,GB,EU,52.821,-1.250,ppl,1829,120,0,4
-981438,Parish Of Carluke,GB,EU,55.736,-3.830,ppl,1837,120,0,1
+981438,Parish Of Carluke,GB,EU,55.736,-3.830,ppl,1837,120,1,1
 1120951,Corpus,HN,NA,13.289,-87.035,ppl,1852,120,0,2
