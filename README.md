@@ -5,22 +5,33 @@ about 200,000 nineteenth-century documents for mentions of commodities and the p
 The original site is offline. This version runs from static files: open the page, enter a commodity, and
 it shows the fifty places most often mentioned with that commodity in each decade from 1800 to 1919.
 
-**Site:** https://jburnford.github.io/trading-consequences/?com=Coffee
+**Site:** https://jimclifford.ca/trading-consequences/?com=Coffee
 
-Background: Clifford, Alex, Coates, Klein, Watson, "Geoparsing history: Locating commodities in ten million
-pages of nineteenth-century sources", *Historical Methods* 49:3 (2016).
+## Credits
+
+The Location Cloud was designed and developed by **Uta Hinrichs** (SACHI Group, School of Computer Science,
+University of St Andrews), the main developer of the Trading Consequences visualizations. The design and
+the reasoning behind it are described in:
+
+> Uta Hinrichs, Beatrice Alex, Jim Clifford, Andrew Watson, Aaron Quigley, Ewan Klein and Colin M. Coates,
+> "Trading Consequences: A Case Study of Combining Text Mining and Visualization to Facilitate Document
+> Exploration", *Digital Scholarship in the Humanities* 30, suppl. 1 (2015), i50–i75.
+> https://doi.org/10.1093/llc/fqv046
+
+On the text mining and the database: Clifford, Alex, Coates, Klein, Watson, "Geoparsing history: Locating
+commodities in ten million pages of nineteenth-century sources", *Historical Methods* 49:3 (2016).
 
 ## What is original and what is new
 
-Recovered from the Wayback Machine capture of the 2017 site, written by the original project team
-(credits are under ABOUT on the page; no licence was published with them):
+Recovered from the Wayback Machine capture of the 2017 site, Uta Hinrichs's original work
+(no licence was published with it):
 
 - the page layout and About text in `index.html`
 - `css/styleFile.css`, `icons/`
 - `scripts/about.js` (lightly changed so that it no longer needs jQuery)
 
 The Wayback Machine never archived the scripts that drew the cloud, or its data. These were written new
-in December 2026 against the project database:
+in December 2026 against the project database, following her design as the recovered page and the 2015 paper describe it:
 
 - every other file in `scripts/`, and `css/rebuild.css`
 - everything in `data/` and `build/`
