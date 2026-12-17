@@ -29,6 +29,7 @@ function computeTotalCounts() {
 	totalCountData_decade = {};
 	totalCountRows.forEach(function(d) {
 		if (activeCollections && !activeCollections[d.collection]) { return; }
+		if (!includeTables && +d.table) { return; }
 		var y = +d.year, n = +d.count;
 		totalCountData[y] = (totalCountData[y] || 0) + n;
 		var dec = Math.floor(y / 10) * 10;
@@ -54,7 +55,7 @@ function filterData_byTimeBounds(rows) {
 		if (y >= timeBounds[0] && y < timeBounds[1]) {
 			out.push({loID: d.loID, key: nameKey(d.location), location: d.location, country: d.country,
 			          continent: d.continent || "", lat: +d.lat, lon: +d.lon, feature: d.feature,
-			          collection: d.collection,
+			          collection: d.collection, table: +d.table || 0,
 			          year: y, decade: decadeOf(y), count: +d.count});
 		}
 	});

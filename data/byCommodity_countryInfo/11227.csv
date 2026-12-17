@@ -1,144 +1,145 @@
-loID,location,country,continent,lat,lon,feature,year,collection,count
-51,India,IN,AS,22.000,79.000,country,1885,120,1
-51,India,IN,AS,22.000,79.000,country,1894,120,3
-51,India,IN,AS,22.000,79.000,country,1897,120,2
-51,India,IN,AS,22.000,79.000,country,1908,120,1
-51,India,IN,AS,22.000,79.000,country,1913,120,2
-51,India,IN,AS,22.000,79.000,country,1914,120,1
-51,India,IN,AS,22.000,79.000,country,1918,120,1
-51,India,IN,AS,22.000,79.000,country,1920,120,5
-52,Africa,,,7.188,21.094,continent,1881,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1900,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1904,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1918,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1919,120,1
-69,Europe,,,48.691,9.141,continent,1881,120,1
-69,Europe,,,48.691,9.141,continent,1894,120,2
-69,Europe,,,48.691,9.141,continent,1902,120,1
-69,Europe,,,48.691,9.141,continent,1904,120,1
-69,Europe,,,48.691,9.141,continent,1909,120,1
-69,Europe,,,48.691,9.141,continent,1916,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1881,120,3
-90,America,US,NA,39.760,-98.500,country,1920,120,1
-97,France,FR,EU,46.000,2.000,country,1913,120,1
-97,France,FR,EU,46.000,2.000,country,1919,120,1
-110,China,CN,AS,35.000,105.000,country,1881,120,2
-110,China,CN,AS,35.000,105.000,country,1894,120,1
-110,China,CN,AS,35.000,105.000,country,1900,120,1
-110,China,CN,AS,35.000,105.000,country,1906,120,2
-110,China,CN,AS,35.000,105.000,country,1908,120,1
-110,China,CN,AS,35.000,105.000,country,1909,120,2
-110,China,CN,AS,35.000,105.000,country,1913,120,1
-110,China,CN,AS,35.000,105.000,country,1916,120,3
-110,China,CN,AS,35.000,105.000,country,1918,120,2
-110,China,CN,AS,35.000,105.000,country,1919,120,1
-129,Italy,IT,EU,42.833,12.833,country,1881,120,3
-129,Italy,IT,EU,42.833,12.833,country,1909,120,2
-129,Italy,IT,EU,42.833,12.833,country,1910,120,1
-129,Italy,IT,EU,42.833,12.833,country,1913,120,1
-129,Italy,IT,EU,42.833,12.833,country,1914,120,1
-129,Italy,IT,EU,42.833,12.833,country,1916,120,1
-129,Italy,IT,EU,42.833,12.833,country,1918,120,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1881,120,5
-177,Asia,,,29.841,89.297,continent,1881,120,2
-177,Asia,,,29.841,89.297,continent,1909,120,1
-235,Bengal,IN,AS,24.000,88.000,civila,1881,120,4
-235,Bengal,IN,AS,24.000,88.000,civila,1897,120,2
-283,Austria,AT,EU,47.333,13.333,country,1881,120,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1878,120,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1894,120,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1913,120,2
-341,Mauritius,MU,AF,-20.300,57.583,country,1881,120,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1885,120,1
-347,United States,US,NA,39.760,-98.500,country,1881,120,1
-347,United States,US,NA,39.760,-98.500,country,1894,120,1
-347,United States,US,NA,39.760,-98.500,country,1900,120,2
-347,United States,US,NA,39.760,-98.500,country,1909,120,3
-347,United States,US,NA,39.760,-98.500,country,1913,120,1
-347,United States,US,NA,39.760,-98.500,country,1914,120,2
-347,United States,US,NA,39.760,-98.500,country,1916,120,1
-347,United States,US,NA,39.760,-98.500,country,1918,120,1
-347,United States,US,NA,39.760,-98.500,country,1919,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1909,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1910,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1913,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1916,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1918,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1919,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1881,120,3
-373,Australia,AU,OC,-25.000,135.000,country,1900,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1909,120,2
-373,Australia,AU,OC,-25.000,135.000,country,1913,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1914,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1916,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1918,120,1
-377,South America,US,NA,39.760,-98.500,country,1881,120,2
-378,Siam,TH,AS,15.500,101.000,country,1881,120,1
-380,Germany,DE,EU,51.500,10.500,country,1897,120,2
-380,Germany,DE,EU,51.500,10.500,country,1900,120,2
-380,Germany,DE,EU,51.500,10.500,country,1906,120,2
-380,Germany,DE,EU,51.500,10.500,country,1909,120,2
-380,Germany,DE,EU,51.500,10.500,country,1910,120,4
-380,Germany,DE,EU,51.500,10.500,country,1913,120,2
-380,Germany,DE,EU,51.500,10.500,country,1914,120,1
-380,Germany,DE,EU,51.500,10.500,country,1916,120,2
-380,Germany,DE,EU,51.500,10.500,country,1918,120,1
-380,Germany,DE,EU,51.500,10.500,country,1919,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1881,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1902,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1909,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1913,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1916,120,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1919,120,1
-408,Uruguay,UY,SA,-33.000,-56.000,country,1916,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1900,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,7
-448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1918,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1919,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1920,120,4
-455,California,US,NA,37.250,-119.751,civila,1903,120,4
-476,Russia,RU,EU,60.000,100.000,country,1904,120,1
-476,Russia,RU,EU,60.000,100.000,country,1909,120,3
-476,Russia,RU,EU,60.000,100.000,country,1916,120,1
-476,Russia,RU,EU,60.000,100.000,country,1918,120,2
-476,Russia,RU,EU,60.000,100.000,country,1919,120,2
-481,Burma,MM,AS,21.000,96.000,country,1894,120,1
-694,Berlin,US,NA,39.791,-74.929,ppl,1913,120,6
-777,East India,IN,AS,22.000,79.000,country,1920,120,1
-834,Hamburg,DE,EU,53.583,10.000,civila,1913,120,18
-960,Mozambique,MZ,AF,-18.250,35.000,country,1881,120,1
-965,East Africa,TN,AF,35.505,11.062,ppla,1916,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1881,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1909,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1910,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1913,120,2
-982,Belgium,BE,EU,50.750,4.500,country,1914,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1916,120,2
-982,Belgium,BE,EU,50.750,4.500,country,1918,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1919,120,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1916,120,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1920,120,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1900,120,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1909,120,1
-1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1881,120,1
-1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1902,120,2
-1408,Denmark,DK,EU,56.000,10.000,country,1911,120,2
-1644,Persia,IR,AS,32.000,53.000,country,1881,120,1
-1769,Malta,MT,EU,35.917,14.433,country,1881,120,1
-2337,Washington,US,NA,38.895,-77.036,pplc,1903,120,1
-2459,Madras,IN,AS,13.000,80.250,civil,1897,120,1
-2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1916,120,1
-2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1918,120,1
-4629,Chile,CL,SA,-30.000,-71.000,country,1919,120,1
-5675,Bremen,DE,EU,53.083,8.833,civila,1913,120,4
-6957,U.S.A.,US,NA,39.760,-98.500,country,1920,120,1
-9159,Leipzig,DE,EU,51.340,12.371,ppl,1913,120,2
-10551,Commonwealth Of Australia,AU,OC,-25.000,135.000,country,1920,120,1
-11146,Washington,US,NA,47.500,-120.501,civila,1903,120,1
-34865,Walla Walla,US,NA,46.065,-118.343,ppl,1903,120,2
-43057,Dominion Of New Zealand,NZ,OC,-42.000,174.000,country,1920,120,1
+loID,location,country,continent,lat,lon,feature,year,collection,table,count
+51,India,IN,AS,22.000,79.000,country,1885,120,0,1
+51,India,IN,AS,22.000,79.000,country,1894,120,0,3
+51,India,IN,AS,22.000,79.000,country,1897,120,0,2
+51,India,IN,AS,22.000,79.000,country,1908,120,0,1
+51,India,IN,AS,22.000,79.000,country,1913,120,0,1
+51,India,IN,AS,22.000,79.000,country,1913,120,1,1
+51,India,IN,AS,22.000,79.000,country,1914,120,0,1
+51,India,IN,AS,22.000,79.000,country,1918,120,0,1
+51,India,IN,AS,22.000,79.000,country,1920,120,0,5
+52,Africa,,,7.188,21.094,continent,1881,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1900,120,0,1
+61,Egypt,EG,AF,27.000,30.000,country,1904,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1918,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1919,120,0,1
+69,Europe,,,48.691,9.141,continent,1881,120,1,1
+69,Europe,,,48.691,9.141,continent,1894,120,0,2
+69,Europe,,,48.691,9.141,continent,1902,120,0,1
+69,Europe,,,48.691,9.141,continent,1904,120,1,1
+69,Europe,,,48.691,9.141,continent,1909,120,0,1
+69,Europe,,,48.691,9.141,continent,1916,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1881,120,1,3
+90,America,US,NA,39.760,-98.500,country,1920,120,1,1
+97,France,FR,EU,46.000,2.000,country,1913,120,0,1
+97,France,FR,EU,46.000,2.000,country,1919,120,0,1
+110,China,CN,AS,35.000,105.000,country,1881,120,1,2
+110,China,CN,AS,35.000,105.000,country,1894,120,0,1
+110,China,CN,AS,35.000,105.000,country,1900,120,0,1
+110,China,CN,AS,35.000,105.000,country,1906,120,0,2
+110,China,CN,AS,35.000,105.000,country,1908,120,0,1
+110,China,CN,AS,35.000,105.000,country,1909,120,0,2
+110,China,CN,AS,35.000,105.000,country,1913,120,0,1
+110,China,CN,AS,35.000,105.000,country,1916,120,0,3
+110,China,CN,AS,35.000,105.000,country,1918,120,1,2
+110,China,CN,AS,35.000,105.000,country,1919,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1881,120,1,3
+129,Italy,IT,EU,42.833,12.833,country,1909,120,0,2
+129,Italy,IT,EU,42.833,12.833,country,1910,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1913,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1914,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1916,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1918,120,1,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1881,120,0,5
+177,Asia,,,29.841,89.297,continent,1881,120,1,2
+177,Asia,,,29.841,89.297,continent,1909,120,0,1
+235,Bengal,IN,AS,24.000,88.000,civila,1881,120,0,4
+235,Bengal,IN,AS,24.000,88.000,civila,1897,120,0,2
+283,Austria,AT,EU,47.333,13.333,country,1881,120,1,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1878,120,0,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1894,120,0,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1913,120,0,2
+341,Mauritius,MU,AF,-20.300,57.583,country,1881,120,1,2
+344,Great Britain,GB,EU,54.758,-2.695,country,1885,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1881,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1894,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1900,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1909,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1913,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1914,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1916,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1918,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1919,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1909,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1910,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1913,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1916,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1918,120,1,1
+371,Spain,ES,EU,40.000,-4.000,country,1919,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1881,120,1,3
+373,Australia,AU,OC,-25.000,135.000,country,1900,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1909,120,0,2
+373,Australia,AU,OC,-25.000,135.000,country,1913,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1914,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1916,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1918,120,1,1
+377,South America,US,NA,39.760,-98.500,country,1881,120,1,2
+378,Siam,TH,AS,15.500,101.000,country,1881,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1897,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1900,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1906,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1909,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1910,120,0,4
+380,Germany,DE,EU,51.500,10.500,country,1913,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1914,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1916,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1918,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1919,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1881,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1902,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1909,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1913,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1916,120,0,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1919,120,0,1
+408,Uruguay,UY,SA,-33.000,-56.000,country,1916,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1900,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,0,7
+448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1918,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1919,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1920,120,0,4
+455,California,US,NA,37.250,-119.751,civila,1903,120,0,4
+476,Russia,RU,EU,60.000,100.000,country,1904,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1909,120,0,3
+476,Russia,RU,EU,60.000,100.000,country,1916,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1918,120,1,2
+476,Russia,RU,EU,60.000,100.000,country,1919,120,0,2
+481,Burma,MM,AS,21.000,96.000,country,1894,120,0,1
+694,Berlin,US,NA,39.791,-74.929,ppl,1913,120,0,6
+777,East India,IN,AS,22.000,79.000,country,1920,120,0,1
+834,Hamburg,DE,EU,53.583,10.000,civila,1913,120,0,18
+960,Mozambique,MZ,AF,-18.250,35.000,country,1881,120,1,1
+965,East Africa,TN,AF,35.505,11.062,ppla,1916,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1881,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1909,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1910,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1913,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1914,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1916,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1918,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1919,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1916,120,0,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1920,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1900,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1909,120,0,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1881,120,1,1
+1399,Gibraltar,GI,EU,36.145,-5.353,pplc,1902,120,0,2
+1408,Denmark,DK,EU,56.000,10.000,country,1911,120,0,2
+1644,Persia,IR,AS,32.000,53.000,country,1881,120,1,1
+1769,Malta,MT,EU,35.917,14.433,country,1881,120,1,1
+2337,Washington,US,NA,38.895,-77.036,pplc,1903,120,0,1
+2459,Madras,IN,AS,13.000,80.250,civil,1897,120,0,1
+2493,Argentine Republic,AR,SA,-34.000,-64.000,country,1916,120,0,1
+2742,Portuguese East Africa,MZ,AF,-18.250,35.000,country,1918,120,1,1
+4629,Chile,CL,SA,-30.000,-71.000,country,1919,120,0,1
+5675,Bremen,DE,EU,53.083,8.833,civila,1913,120,0,4
+6957,U.S.A.,US,NA,39.760,-98.500,country,1920,120,1,1
+9159,Leipzig,DE,EU,51.340,12.371,ppl,1913,120,0,2
+10551,Commonwealth Of Australia,AU,OC,-25.000,135.000,country,1920,120,0,1
+11146,Washington,US,NA,47.500,-120.501,civila,1903,120,0,1
+34865,Walla Walla,US,NA,46.065,-118.343,ppl,1903,120,0,2
+43057,Dominion Of New Zealand,NZ,OC,-42.000,174.000,country,1920,120,0,1

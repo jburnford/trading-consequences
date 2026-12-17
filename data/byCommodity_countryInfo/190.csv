@@ -1,1275 +1,1321 @@
-loID,location,country,continent,lat,lon,feature,year,collection,count
-48,Mexico,MX,NA,23.000,-102.000,country,1858,120,6
-48,Mexico,MX,NA,23.000,-102.000,country,1862,120,2
-48,Mexico,MX,NA,23.000,-102.000,country,1863,120,2
-48,Mexico,MX,NA,23.000,-102.000,country,1864,120,2
-48,Mexico,MX,NA,23.000,-102.000,country,1865,120,1
-48,Mexico,MX,NA,23.000,-102.000,country,1867,120,1
-48,Mexico,MX,NA,23.000,-102.000,country,1886,118,1
-48,Mexico,MX,NA,23.000,-102.000,country,1893,118,3
-48,Mexico,MX,NA,23.000,-102.000,country,1894,118,1
-48,Mexico,MX,NA,23.000,-102.000,country,1901,120,2
-49,Cuba,CU,NA,22.000,-79.500,country,1856,120,8
-49,Cuba,CU,NA,22.000,-79.500,country,1858,120,6
-49,Cuba,CU,NA,22.000,-79.500,country,1862,120,2
-49,Cuba,CU,NA,22.000,-79.500,country,1863,120,2
-49,Cuba,CU,NA,22.000,-79.500,country,1864,120,2
-49,Cuba,CU,NA,22.000,-79.500,country,1865,120,2
-49,Cuba,CU,NA,22.000,-79.500,country,1866,120,1
-49,Cuba,CU,NA,22.000,-79.500,country,1867,120,1
-49,Cuba,CU,NA,22.000,-79.500,country,1868,120,1
-49,Cuba,CU,NA,22.000,-79.500,country,1886,118,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1836,120,15
-50,Jamaica,JM,NA,18.167,-77.250,country,1846,120,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1878,120,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1882,120,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1884,106,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1885,120,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1907,120,1
-50,Jamaica,JM,NA,18.167,-77.250,country,1908,120,2
-51,India,IN,AS,22.000,79.000,country,1824,120,1
-51,India,IN,AS,22.000,79.000,country,1854,120,2
-51,India,IN,AS,22.000,79.000,country,1862,120,1
-51,India,IN,AS,22.000,79.000,country,1864,120,1
-51,India,IN,AS,22.000,79.000,country,1869,106,1
-51,India,IN,AS,22.000,79.000,country,1874,120,1
-51,India,IN,AS,22.000,79.000,country,1879,120,1
-51,India,IN,AS,22.000,79.000,country,1883,120,1
-51,India,IN,AS,22.000,79.000,country,1885,118,1
-51,India,IN,AS,22.000,79.000,country,1888,118,1
-51,India,IN,AS,22.000,79.000,country,1903,120,2
-51,India,IN,AS,22.000,79.000,country,1913,120,28
-51,India,IN,AS,22.000,79.000,country,1914,120,1
-51,India,IN,AS,22.000,79.000,country,1916,120,1
-51,India,IN,AS,22.000,79.000,country,1919,118,1
-52,Africa,,,7.188,21.094,continent,1803,120,1
-52,Africa,,,7.188,21.094,continent,1804,120,1
-52,Africa,,,7.188,21.094,continent,1814,120,2
-52,Africa,,,7.188,21.094,continent,1824,111,1
-52,Africa,,,7.188,21.094,continent,1824,120,1
-52,Africa,,,7.188,21.094,continent,1825,120,1
-52,Africa,,,7.188,21.094,continent,1833,111,1
-52,Africa,,,7.188,21.094,continent,1838,120,1
-52,Africa,,,7.188,21.094,continent,1840,120,2
-52,Africa,,,7.188,21.094,continent,1843,120,3
-52,Africa,,,7.188,21.094,continent,1854,118,1
-52,Africa,,,7.188,21.094,continent,1856,120,2
-52,Africa,,,7.188,21.094,continent,1858,120,2
-52,Africa,,,7.188,21.094,continent,1862,120,2
-52,Africa,,,7.188,21.094,continent,1863,120,1
-52,Africa,,,7.188,21.094,continent,1864,120,1
-52,Africa,,,7.188,21.094,continent,1865,120,5
-52,Africa,,,7.188,21.094,continent,1866,120,2
-52,Africa,,,7.188,21.094,continent,1867,120,2
-52,Africa,,,7.188,21.094,continent,1875,120,1
-52,Africa,,,7.188,21.094,continent,1878,120,1
-52,Africa,,,7.188,21.094,continent,1881,120,3
-52,Africa,,,7.188,21.094,continent,1893,118,3
-52,Africa,,,7.188,21.094,continent,1899,118,1
-52,Africa,,,7.188,21.094,continent,1900,120,2
-52,Africa,,,7.188,21.094,continent,1906,120,1
-52,Africa,,,7.188,21.094,continent,1907,120,1
-52,Africa,,,7.188,21.094,continent,1909,120,1
-52,Africa,,,7.188,21.094,continent,1914,120,3
-56,England,GB,EU,52.160,-0.703,civila,1815,120,1
-56,England,GB,EU,52.160,-0.703,civila,1821,120,1
-56,England,GB,EU,52.160,-0.703,civila,1824,120,1
-56,England,GB,EU,52.160,-0.703,civila,1832,120,1
-56,England,GB,EU,52.160,-0.703,civila,1854,120,4
-56,England,GB,EU,52.160,-0.703,civila,1856,110,1
-56,England,GB,EU,52.160,-0.703,civila,1856,116,1
-56,England,GB,EU,52.160,-0.703,civila,1856,120,2
-56,England,GB,EU,52.160,-0.703,civila,1868,120,1
-56,England,GB,EU,52.160,-0.703,civila,1877,116,1
-56,England,GB,EU,52.160,-0.703,civila,1878,118,1
-56,England,GB,EU,52.160,-0.703,civila,1880,120,1
-56,England,GB,EU,52.160,-0.703,civila,1881,118,1
-56,England,GB,EU,52.160,-0.703,civila,1885,118,4
-56,England,GB,EU,52.160,-0.703,civila,1888,107,1
-56,England,GB,EU,52.160,-0.703,civila,1891,118,3
-61,Egypt,EG,AF,27.000,30.000,country,1824,111,1
-61,Egypt,EG,AF,27.000,30.000,country,1856,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1906,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1907,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1908,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1911,120,1
-61,Egypt,EG,AF,27.000,30.000,country,1913,120,1
-69,Europe,,,48.691,9.141,continent,1832,120,8
-69,Europe,,,48.691,9.141,continent,1835,120,1
-69,Europe,,,48.691,9.141,continent,1842,120,2
-69,Europe,,,48.691,9.141,continent,1843,120,1
-69,Europe,,,48.691,9.141,continent,1844,120,1
-69,Europe,,,48.691,9.141,continent,1848,120,2
-69,Europe,,,48.691,9.141,continent,1858,120,2
-69,Europe,,,48.691,9.141,continent,1868,120,1
-69,Europe,,,48.691,9.141,continent,1879,120,1
-69,Europe,,,48.691,9.141,continent,1890,120,2
-69,Europe,,,48.691,9.141,continent,1894,118,1
-69,Europe,,,48.691,9.141,continent,1899,118,1
-69,Europe,,,48.691,9.141,continent,1902,107,1
-69,Europe,,,48.691,9.141,continent,1903,120,1
-69,Europe,,,48.691,9.141,continent,1905,120,1
-69,Europe,,,48.691,9.141,continent,1906,120,1
-69,Europe,,,48.691,9.141,continent,1907,120,1
-69,Europe,,,48.691,9.141,continent,1916,120,2
-72,Britain,GB,EU,54.758,-2.695,country,1890,116,1
-75,Ceylon,LK,AS,7.750,80.750,country,1814,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1824,111,1
-75,Ceylon,LK,AS,7.750,80.750,country,1831,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1832,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1836,120,3
-75,Ceylon,LK,AS,7.750,80.750,country,1848,120,2
-75,Ceylon,LK,AS,7.750,80.750,country,1862,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1864,120,2
-75,Ceylon,LK,AS,7.750,80.750,country,1865,120,2
-75,Ceylon,LK,AS,7.750,80.750,country,1866,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1867,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1869,106,1
-75,Ceylon,LK,AS,7.750,80.750,country,1874,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1881,120,3
-75,Ceylon,LK,AS,7.750,80.750,country,1906,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1907,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1911,120,2
-75,Ceylon,LK,AS,7.750,80.750,country,1913,120,8
-75,Ceylon,LK,AS,7.750,80.750,country,1916,120,1
-77,Colombo,LK,AS,6.932,79.848,pplc,1868,107,1
-77,Colombo,LK,AS,6.932,79.848,pplc,1894,120,1
-82,Dover,GB,EU,51.133,1.300,ppl,1858,120,2
-82,Dover,GB,EU,51.133,1.300,ppl,1862,120,2
-82,Dover,GB,EU,51.133,1.300,ppl,1894,120,2
-85,Galle,LK,AS,6.037,80.217,ppla,1868,118,1
-90,America,US,NA,39.760,-98.500,country,1803,120,2
-90,America,US,NA,39.760,-98.500,country,1804,120,2
-90,America,US,NA,39.760,-98.500,country,1807,120,1
-90,America,US,NA,39.760,-98.500,country,1856,120,2
-90,America,US,NA,39.760,-98.500,country,1858,120,4
-90,America,US,NA,39.760,-98.500,country,1862,120,1
-90,America,US,NA,39.760,-98.500,country,1863,120,2
-90,America,US,NA,39.760,-98.500,country,1864,120,1
-90,America,US,NA,39.760,-98.500,country,1865,120,6
-90,America,US,NA,39.760,-98.500,country,1867,120,1
-90,America,US,NA,39.760,-98.500,country,1879,118,1
-90,America,US,NA,39.760,-98.500,country,1880,120,1
-90,America,US,NA,39.760,-98.500,country,1887,120,4
-90,America,US,NA,39.760,-98.500,country,1901,120,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,116,1
-97,France,FR,EU,46.000,2.000,country,1814,120,2
-97,France,FR,EU,46.000,2.000,country,1854,120,4
-97,France,FR,EU,46.000,2.000,country,1856,120,2
-97,France,FR,EU,46.000,2.000,country,1868,120,1
-97,France,FR,EU,46.000,2.000,country,1876,118,1
-97,France,FR,EU,46.000,2.000,country,1876,120,1
-97,France,FR,EU,46.000,2.000,country,1878,118,1
-97,France,FR,EU,46.000,2.000,country,1879,120,1
-97,France,FR,EU,46.000,2.000,country,1880,120,1
-97,France,FR,EU,46.000,2.000,country,1893,118,3
-97,France,FR,EU,46.000,2.000,country,1901,120,1
-97,France,FR,EU,46.000,2.000,country,1911,120,1
-97,France,FR,EU,46.000,2.000,country,1916,120,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1824,120,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1891,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1849,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1853,120,4
-109,London,GB,EU,51.509,-0.126,pplc,1854,120,2
-109,London,GB,EU,51.509,-0.126,pplc,1856,120,2
-109,London,GB,EU,51.509,-0.126,pplc,1859,118,2
-109,London,GB,EU,51.509,-0.126,pplc,1871,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1872,106,1
-109,London,GB,EU,51.509,-0.126,pplc,1874,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1877,106,1
-109,London,GB,EU,51.509,-0.126,pplc,1878,120,1
-109,London,GB,EU,51.509,-0.126,pplc,1880,120,2
-109,London,GB,EU,51.509,-0.126,pplc,1882,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1886,120,1
-109,London,GB,EU,51.509,-0.126,pplc,1888,118,1
-109,London,GB,EU,51.509,-0.126,pplc,1891,118,2
-110,China,CN,AS,35.000,105.000,country,1813,120,1
-110,China,CN,AS,35.000,105.000,country,1814,120,1
-110,China,CN,AS,35.000,105.000,country,1820,120,1
-110,China,CN,AS,35.000,105.000,country,1821,120,1
-110,China,CN,AS,35.000,105.000,country,1823,120,2
-110,China,CN,AS,35.000,105.000,country,1824,111,2
-110,China,CN,AS,35.000,105.000,country,1831,120,1
-110,China,CN,AS,35.000,105.000,country,1832,120,2
-110,China,CN,AS,35.000,105.000,country,1856,120,2
-110,China,CN,AS,35.000,105.000,country,1862,120,1
-110,China,CN,AS,35.000,105.000,country,1866,120,1
-110,China,CN,AS,35.000,105.000,country,1879,120,1
-110,China,CN,AS,35.000,105.000,country,1881,120,1
-110,China,CN,AS,35.000,105.000,country,1889,116,1
-110,China,CN,AS,35.000,105.000,country,1892,120,2
-110,China,CN,AS,35.000,105.000,country,1893,118,1
-110,China,CN,AS,35.000,105.000,country,1894,120,1
-110,China,CN,AS,35.000,105.000,country,1895,120,4
-110,China,CN,AS,35.000,105.000,country,1906,120,2
-110,China,CN,AS,35.000,105.000,country,1911,120,1
-110,China,CN,AS,35.000,105.000,country,1913,120,1
-110,China,CN,AS,35.000,105.000,country,1916,120,2
-112,Ireland,IE,EU,53.000,-8.000,country,1887,118,1
-128,Rome,IT,EU,41.895,12.484,pplc,1850,120,28
-128,Rome,IT,EU,41.895,12.484,pplc,1874,118,1
-129,Italy,IT,EU,42.833,12.833,country,1867,120,1
-129,Italy,IT,EU,42.833,12.833,country,1868,120,7
-129,Italy,IT,EU,42.833,12.833,country,1886,118,1
-129,Italy,IT,EU,42.833,12.833,country,1900,118,1
-129,Italy,IT,EU,42.833,12.833,country,1906,120,1
-129,Italy,IT,EU,42.833,12.833,country,1907,120,1
-129,Italy,IT,EU,42.833,12.833,country,1911,120,1
-129,Italy,IT,EU,42.833,12.833,country,1914,120,2
-140,Uk,GB,EU,54.758,-2.695,country,1916,120,1
-141,Malabar,IN,AS,9.940,76.260,ppl,1824,111,1
-141,Malabar,IN,AS,9.940,76.260,ppl,1874,120,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1831,120,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1849,120,2
-150,Bombay,IN,AS,19.073,72.883,ppla,1856,120,2
-150,Bombay,IN,AS,19.073,72.883,ppla,1865,120,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1874,120,1
-150,Bombay,IN,AS,19.073,72.883,ppla,1880,120,2
-168,Jaffna,LK,AS,9.668,80.007,ppla,1851,120,2
-177,Asia,,,29.841,89.297,continent,1881,120,2
-177,Asia,,,29.841,89.297,continent,1906,120,1
-177,Asia,,,29.841,89.297,continent,1907,120,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1830,120,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1875,120,1
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1881,120,2
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1889,120,1
-196,Essex,GB,EU,51.833,0.583,civil,1863,120,1
-198,Belfast,GB,EU,54.583,-5.933,ppla,1881,120,1
-201,Bristol,GB,EU,51.455,-2.597,ppl,1842,120,1
-201,Bristol,GB,EU,51.455,-2.597,ppl,1854,120,2
-201,Bristol,GB,EU,51.455,-2.597,ppl,1862,120,1
-201,Bristol,GB,EU,51.455,-2.597,ppl,1895,116,1
-210,Us,US,NA,39.760,-98.500,country,1836,120,2
-210,Us,US,NA,39.760,-98.500,country,1895,120,1
-218,Sal,SV,NA,13.689,-89.187,pplc,1856,120,2
-231,Paris,FR,EU,48.853,2.349,pplc,1832,120,1
-231,Paris,FR,EU,48.853,2.349,pplc,1854,120,2
-231,Paris,FR,EU,48.853,2.349,pplc,1859,118,2
-231,Paris,FR,EU,48.853,2.349,pplc,1863,120,1
-231,Paris,FR,EU,48.853,2.349,pplc,1877,106,1
-231,Paris,FR,EU,48.853,2.349,pplc,1880,120,1
-231,Paris,FR,EU,48.853,2.349,pplc,1890,110,1
-235,Bengal,IN,AS,24.000,88.000,civila,1813,107,1
-235,Bengal,IN,AS,24.000,88.000,civila,1823,120,1
-235,Bengal,IN,AS,24.000,88.000,civila,1831,120,2
-235,Bengal,IN,AS,24.000,88.000,civila,1849,120,1
-235,Bengal,IN,AS,24.000,88.000,civila,1869,106,3
-235,Bengal,IN,AS,24.000,88.000,civila,1874,120,1
-240,Mo,US,NA,38.250,-92.500,civila,1887,118,1
-255,Baltic,US,NA,41.617,-72.085,ppl,1883,120,1
-255,Baltic,US,NA,41.617,-72.085,ppl,1889,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1862,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1864,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1865,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1866,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1868,120,1
-267,Doddington,GB,EU,52.497,0.060,ppl,1908,120,1
-274,Oldham,GB,EU,53.541,-2.118,ppl,1836,120,1
-283,Austria,AT,EU,47.333,13.333,country,1856,116,1
-283,Austria,AT,EU,47.333,13.333,country,1876,120,1
-283,Austria,AT,EU,47.333,13.333,country,1879,118,1
-311,Calcutta,IN,AS,22.563,88.363,ppla,1813,120,2
-315,Switzerland,CH,EU,47.000,8.014,country,1854,120,2
-315,Switzerland,CH,EU,47.000,8.014,country,1876,120,1
-315,Switzerland,CH,EU,47.000,8.014,country,1895,118,1
-317,Syria,SY,AS,35.000,38.000,country,1824,111,1
-318,Greece,GR,EU,39.000,22.000,country,1824,111,1
-318,Greece,GR,EU,39.000,22.000,country,1856,120,2
-318,Greece,GR,EU,39.000,22.000,country,1876,120,1
-318,Greece,GR,EU,39.000,22.000,country,1916,120,2
-323,Malay,FR,EU,48.176,3.342,ppl,1832,120,6
-324,Sumatra,ID,AS,0.000,102.000,rgn,1831,120,1
-324,Sumatra,ID,AS,0.000,102.000,rgn,1857,108,1
-327,Madagascar,MG,AF,-20.000,47.000,country,1840,120,4
-327,Madagascar,MG,AF,-20.000,47.000,country,1844,120,1
-327,Madagascar,MG,AF,-20.000,47.000,country,1873,120,1
-327,Madagascar,MG,AF,-20.000,47.000,country,1880,120,1
-327,Madagascar,MG,AF,-20.000,47.000,country,1887,120,4
-327,Madagascar,MG,AF,-20.000,47.000,country,1890,120,2
-327,Madagascar,MG,AF,-20.000,47.000,country,1891,120,6
-327,Madagascar,MG,AF,-20.000,47.000,country,1914,120,2
-328,Chelsea,GB,EU,51.488,-0.169,ppl,1872,106,2
-332,Amsterdam,NL,EU,52.374,4.890,pplc,1836,120,1
-340,Good Hope,US,NA,34.116,-86.864,ppl,1847,120,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1814,120,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1824,111,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1826,120,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1844,120,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1881,120,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1817,120,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1820,120,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1823,120,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1839,120,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1876,118,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1883,118,3
-344,Great Britain,GB,EU,54.758,-2.695,country,1886,116,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1886,118,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1887,116,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1891,116,1
-344,Great Britain,GB,EU,54.758,-2.695,country,1895,116,2
-345,Upper Canada,CA,NA,49.250,-84.500,civila,1833,111,1
-346,Canada,CA,NA,60.109,-113.643,country,1859,118,2
-346,Canada,CA,NA,60.109,-113.643,country,1882,118,1
-346,Canada,CA,NA,60.109,-113.643,country,1883,118,1
-346,Canada,CA,NA,60.109,-113.643,country,1885,118,5
-346,Canada,CA,NA,60.109,-113.643,country,1888,118,6
-346,Canada,CA,NA,60.109,-113.643,country,1889,118,2
-346,Canada,CA,NA,60.109,-113.643,country,1890,118,1
-346,Canada,CA,NA,60.109,-113.643,country,1891,116,2
-346,Canada,CA,NA,60.109,-113.643,country,1895,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1897,118,1
-346,Canada,CA,NA,60.109,-113.643,country,1899,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1899,118,1
-346,Canada,CA,NA,60.109,-113.643,country,1900,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1902,118,1
-347,United States,US,NA,39.760,-98.500,country,1856,116,2
-347,United States,US,NA,39.760,-98.500,country,1856,120,6
-347,United States,US,NA,39.760,-98.500,country,1858,120,10
-347,United States,US,NA,39.760,-98.500,country,1862,120,1
-347,United States,US,NA,39.760,-98.500,country,1863,120,3
-347,United States,US,NA,39.760,-98.500,country,1864,120,3
-347,United States,US,NA,39.760,-98.500,country,1865,120,1
-347,United States,US,NA,39.760,-98.500,country,1866,120,1
-347,United States,US,NA,39.760,-98.500,country,1867,120,1
-347,United States,US,NA,39.760,-98.500,country,1876,120,1
-347,United States,US,NA,39.760,-98.500,country,1880,120,1
-347,United States,US,NA,39.760,-98.500,country,1884,116,4
-347,United States,US,NA,39.760,-98.500,country,1886,116,1
-347,United States,US,NA,39.760,-98.500,country,1887,116,1
-347,United States,US,NA,39.760,-98.500,country,1888,116,4
-347,United States,US,NA,39.760,-98.500,country,1888,118,13
-347,United States,US,NA,39.760,-98.500,country,1889,116,3
-347,United States,US,NA,39.760,-98.500,country,1889,118,4
-347,United States,US,NA,39.760,-98.500,country,1890,116,1
-347,United States,US,NA,39.760,-98.500,country,1890,120,2
-347,United States,US,NA,39.760,-98.500,country,1891,116,4
-347,United States,US,NA,39.760,-98.500,country,1891,120,3
-347,United States,US,NA,39.760,-98.500,country,1893,116,4
-347,United States,US,NA,39.760,-98.500,country,1895,116,1
-347,United States,US,NA,39.760,-98.500,country,1896,116,3
-347,United States,US,NA,39.760,-98.500,country,1897,116,4
-347,United States,US,NA,39.760,-98.500,country,1899,116,3
-347,United States,US,NA,39.760,-98.500,country,1906,120,2
-347,United States,US,NA,39.760,-98.500,country,1907,120,2
-347,United States,US,NA,39.760,-98.500,country,1909,120,1
-347,United States,US,NA,39.760,-98.500,country,1911,120,1
-347,United States,US,NA,39.760,-98.500,country,1913,120,3
-347,United States,US,NA,39.760,-98.500,country,1914,120,2
-351,Red Sea,EG,AF,27.186,33.788,civila,1911,120,1
-355,Sa,ZA,AF,-29.000,24.000,country,1864,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1876,120,1
-371,Spain,ES,EU,40.000,-4.000,country,1916,120,2
-373,Australia,AU,OC,-25.000,135.000,country,1863,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1864,120,2
-373,Australia,AU,OC,-25.000,135.000,country,1865,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1866,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1879,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1893,118,3
-373,Australia,AU,OC,-25.000,135.000,country,1911,120,1
-377,South America,US,NA,39.760,-98.500,country,1882,110,1
-378,Siam,TH,AS,15.500,101.000,country,1848,120,1
-378,Siam,TH,AS,15.500,101.000,country,1849,120,2
-378,Siam,TH,AS,15.500,101.000,country,1893,118,3
-378,Siam,TH,AS,15.500,101.000,country,1914,120,1
-380,Germany,DE,EU,51.500,10.500,country,1887,120,4
-380,Germany,DE,EU,51.500,10.500,country,1904,120,6
-380,Germany,DE,EU,51.500,10.500,country,1906,120,4
-380,Germany,DE,EU,51.500,10.500,country,1907,120,5
-380,Germany,DE,EU,51.500,10.500,country,1908,120,3
-380,Germany,DE,EU,51.500,10.500,country,1909,120,3
-380,Germany,DE,EU,51.500,10.500,country,1910,120,3
-380,Germany,DE,EU,51.500,10.500,country,1911,120,1
-380,Germany,DE,EU,51.500,10.500,country,1914,120,4
-383,Peru,PE,SA,-10.000,-75.250,country,1856,120,2
-383,Peru,PE,SA,-10.000,-75.250,country,1878,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1849,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1863,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1864,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1865,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1866,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1867,120,2
-388,Turkey,TR,AS,39.000,35.000,country,1906,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1907,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1910,120,1
-388,Turkey,TR,AS,39.000,35.000,country,1911,120,1
-394,Lowestoft,GB,EU,52.475,1.752,ppl,1881,120,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1822,120,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1846,120,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1856,120,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1858,120,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,2
-401,Brazil,BR,SA,-10.000,-55.000,country,1867,120,1
-401,Brazil,BR,SA,-10.000,-55.000,country,1893,118,3
-401,Brazil,BR,SA,-10.000,-55.000,country,1914,120,2
-402,Chili,CL,SA,-30.000,-71.000,country,1856,120,2
-402,Chili,CL,SA,-30.000,-71.000,country,1863,120,1
-406,New York,US,NA,40.714,-74.006,ppl,1879,118,1
-406,New York,US,NA,40.714,-74.006,ppl,1888,118,1
-406,New York,US,NA,40.714,-74.006,ppl,1891,118,1
-406,New York,US,NA,40.714,-74.006,ppl,1900,118,2
-413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1865,120,3
-433,New Orleans,US,NA,29.955,-90.075,ppl,1838,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1803,120,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1819,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1826,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1904,120,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1906,120,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,2
-449,Swansea,GB,EU,51.621,-3.943,ppl,1883,118,1
-461,Savona,IT,EU,44.309,8.477,ppl,1854,120,2
-462,Genoa,IT,EU,44.406,8.934,ppla,1850,120,4
-463,Marseilles,FR,EU,43.297,5.381,ppla,1907,120,2
-474,Hastings,GB,EU,50.855,0.573,ppl,1853,120,2
-476,Russia,RU,EU,60.000,100.000,country,1893,118,3
-476,Russia,RU,EU,60.000,100.000,country,1911,120,2
-477,Lima,PE,SA,-12.043,-77.028,pplc,1904,118,1
-481,Burma,MM,AS,21.000,96.000,country,1900,120,2
-481,Burma,MM,AS,21.000,96.000,country,1903,120,1
-481,Burma,MM,AS,21.000,96.000,country,1913,120,2
-501,Canterbury,AU,OC,-37.825,145.085,ppl,1819,120,1
-501,Canterbury,AU,OC,-37.825,145.085,ppl,1845,120,1
-501,Canterbury,AU,OC,-37.825,145.085,ppl,1853,120,4
-501,Canterbury,AU,OC,-37.825,145.085,ppl,1862,120,2
-501,Canterbury,AU,OC,-37.825,145.085,ppl,1908,120,2
-504,Florence,US,NA,39.734,-74.918,ppl,1850,120,12
-504,Florence,US,NA,39.734,-74.918,ppl,1870,120,1
-504,Florence,US,NA,39.734,-74.918,ppl,1881,120,1
-505,Manchester,GB,EU,53.481,-2.237,ppl,1872,106,2
-505,Manchester,GB,EU,53.481,-2.237,ppl,1900,118,1
-514,Horton,US,NA,39.661,-95.526,ppl,1818,120,1
-514,Horton,US,NA,39.661,-95.526,ppl,1831,120,1
-514,Horton,US,NA,39.661,-95.526,ppl,1835,120,1
-514,Horton,US,NA,39.661,-95.526,ppl,1844,120,1
-525,Venice,IT,EU,45.439,12.327,ppla,1856,120,2
-525,Venice,IT,EU,45.439,12.327,ppla,1873,120,1
-525,Venice,IT,EU,45.439,12.327,ppla,1874,119,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1865,120,1
-560,Sierra Leone,SL,AF,8.500,-11.500,country,1899,118,1
-573,Borneo,ID,AS,1.000,114.000,rgn,1914,120,1
-574,Cape Coast,GH,AF,5.105,-1.247,ppla,1841,120,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1868,120,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1877,120,1
-608,Gambia,GM,AF,13.500,-15.500,country,1836,120,2
-608,Gambia,GM,AF,13.500,-15.500,country,1842,120,1
-608,Gambia,GM,AF,13.500,-15.500,country,1843,120,1
-608,Gambia,GM,AF,13.500,-15.500,country,1886,120,1
-608,Gambia,GM,AF,13.500,-15.500,country,1901,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1825,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1865,120,3
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1881,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1901,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1902,120,4
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1903,120,2
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1904,120,2
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1906,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1907,120,2
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1910,120,2
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1911,120,1
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1913,120,2
-615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1916,120,1
-618,British Honduras,BZ,NA,17.250,-88.750,country,1885,106,1
-628,Brighton,GB,EU,50.828,-0.139,ppl,1853,120,2
-647,Belize,BZ,NA,17.250,-88.750,country,1863,120,2
-647,Belize,BZ,NA,17.250,-88.750,country,1864,120,1
-647,Belize,BZ,NA,17.250,-88.750,country,1865,120,2
-647,Belize,BZ,NA,17.250,-88.750,country,1866,120,1
-647,Belize,BZ,NA,17.250,-88.750,country,1867,120,2
-653,Honduras,HN,NA,15.000,-86.500,country,1836,120,5
-653,Honduras,HN,NA,15.000,-86.500,country,1856,120,4
-653,Honduras,HN,NA,15.000,-86.500,country,1858,120,4
-653,Honduras,HN,NA,15.000,-86.500,country,1863,120,2
-653,Honduras,HN,NA,15.000,-86.500,country,1864,120,1
-653,Honduras,HN,NA,15.000,-86.500,country,1865,120,2
-653,Honduras,HN,NA,15.000,-86.500,country,1866,120,1
-653,Honduras,HN,NA,15.000,-86.500,country,1867,120,2
-653,Honduras,HN,NA,15.000,-86.500,country,1891,118,1
-653,Honduras,HN,NA,15.000,-86.500,country,1893,118,3
-653,Honduras,HN,NA,15.000,-86.500,country,1898,120,1
-654,Barbados,BB,NA,13.167,-59.533,country,1838,120,1
-655,British Guiana,GY,SA,5.000,-59.000,country,1860,120,1
-655,British Guiana,GY,SA,5.000,-59.000,country,1864,120,1
-655,British Guiana,GY,SA,5.000,-59.000,country,1893,118,3
-658,Singapore,SG,AS,1.367,103.800,country,1836,120,2
-658,Singapore,SG,AS,1.367,103.800,country,1848,120,1
-658,Singapore,SG,AS,1.367,103.800,country,1849,120,2
-658,Singapore,SG,AS,1.367,103.800,country,1862,120,1
-658,Singapore,SG,AS,1.367,103.800,country,1864,120,2
-670,Penang,MY,AS,5.411,100.335,ppla,1874,120,1
-694,Berlin,US,NA,39.791,-74.929,ppl,1856,120,2
-694,Berlin,US,NA,39.791,-74.929,ppl,1872,106,1
-709,Naples,IT,EU,40.883,14.417,civil,1849,119,2
-709,Naples,IT,EU,40.883,14.417,civil,1850,120,10
-709,Naples,IT,EU,40.883,14.417,civil,1859,118,1
-709,Naples,IT,EU,40.883,14.417,civil,1870,118,1
-709,Naples,IT,EU,40.883,14.417,civil,1873,120,1
-718,Hamburg,DE,EU,53.575,10.015,ppla,1907,120,2
-718,Hamburg,DE,EU,53.575,10.015,ppla,1909,120,1
-726,Ipswich,GB,EU,52.059,1.155,ppl,1881,120,1
-730,Cromwell,US,NA,41.595,-72.645,ppl,1877,106,1
-740,Niger,NE,AF,18.000,9.000,country,1843,120,1
-777,East India,IN,AS,22.000,79.000,country,1840,120,2
-777,East India,IN,AS,22.000,79.000,country,1901,120,1
-804,Nigeria,NG,AF,10.000,8.000,country,1908,120,1
-804,Nigeria,NG,AF,10.000,8.000,country,1910,120,1
-804,Nigeria,NG,AF,10.000,8.000,country,1911,120,1
-825,Calabar,NG,AF,4.952,8.322,ppla,1875,120,1
-825,Calabar,NG,AF,4.952,8.322,ppla,1910,120,1
-827,Benin,BJ,AF,9.500,2.250,country,1908,120,1
-834,Hamburg,DE,EU,53.583,10.000,civila,1889,120,1
-834,Hamburg,DE,EU,53.583,10.000,civila,1899,120,2
-869,Ivory Coast,CI,AF,8.000,-5.500,country,1899,118,1
-880,Lisbon,PT,EU,38.717,-9.133,pplc,1876,120,1
-880,Lisbon,PT,EU,38.717,-9.133,pplc,1881,120,1
-900,Barnstaple,GB,EU,51.080,-4.058,ppl,1853,120,2
-907,Portland,US,NA,45.523,-122.676,ppl,1900,119,1
-908,Oregon,US,NA,44.000,-120.501,civila,1900,119,1
-921,Sudan,SD,AF,16.000,30.000,country,1874,118,1
-943,Kismayu,SO,AF,-0.358,42.545,ppla,1900,120,1
-943,Kismayu,SO,AF,-0.358,42.545,ppla,1901,120,1
-943,Kismayu,SO,AF,-0.358,42.545,ppla,1902,120,1
-943,Kismayu,SO,AF,-0.358,42.545,ppla,1904,120,1
-943,Kismayu,SO,AF,-0.358,42.545,ppla,1905,120,1
-952,Pa,US,NA,40.272,-76.906,civila,1835,118,1
-952,Pa,US,NA,40.272,-76.906,civila,1895,120,1
-958,Erith,GB,EU,51.483,0.175,ppl,1862,120,1
-959,Portugal,PT,EU,39.695,-8.131,country,1868,120,2
-959,Portugal,PT,EU,39.695,-8.131,country,1876,120,1
-960,Mozambique,MZ,AF,-18.250,35.000,country,1865,120,6
-960,Mozambique,MZ,AF,-18.250,35.000,country,1876,120,1
-960,Mozambique,MZ,AF,-18.250,35.000,country,1881,120,1
-960,Mozambique,MZ,AF,-18.250,35.000,country,1890,120,2
-960,Mozambique,MZ,AF,-18.250,35.000,country,1908,120,2
-964,Senegal,SN,AF,14.500,-14.250,country,1836,120,2
-964,Senegal,SN,AF,14.500,-14.250,country,1843,120,1
-964,Senegal,SN,AF,14.500,-14.250,country,1911,120,2
-965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,2
-965,East Africa,TN,AF,35.505,11.062,ppla,1913,120,1
-980,Vienna,AT,EU,48.208,16.372,pplc,1872,106,5
-982,Belgium,BE,EU,50.750,4.500,country,1874,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1876,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1880,120,1
-982,Belgium,BE,EU,50.750,4.500,country,1911,120,2
-982,Belgium,BE,EU,50.750,4.500,country,1914,120,3
-982,Belgium,BE,EU,50.750,4.500,country,1916,120,1
-1013,Norway,NO,EU,62.000,10.000,country,1876,120,1
-1013,Norway,NO,EU,62.000,10.000,country,1893,118,3
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1856,120,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1860,120,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1866,120,1
-1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1895,116,1
-1030,Birmingham,GB,EU,52.481,-1.900,ppl,1862,120,3
-1054,Manilla,PH,AS,14.604,120.982,pplc,1832,120,1
-1059,Congo,CD,AF,-2.500,23.500,country,1870,120,1
-1059,Congo,CD,AF,-2.500,23.500,country,1899,118,1
-1091,Porto,PT,EU,41.150,-8.611,ppla,1858,120,2
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1854,120,2
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1887,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1890,116,2
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1891,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,2
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1897,116,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1861,118,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1883,118,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1887,116,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1890,116,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1891,116,2
-1187,Co,US,NA,39.000,-105.501,civila,1803,120,1
-1187,Co,US,NA,39.000,-105.501,civila,1880,120,1
-1224,Vere,NL,EU,51.548,3.667,ppl,1833,120,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1866,120,2
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1879,120,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1911,120,1
-1245,Hong Kong,HK,AS,22.286,114.158,pplc,1913,120,1
-1334,Capel,GB,EU,52.004,1.045,ppl,1862,120,1
-1334,Capel,GB,EU,52.004,1.045,ppl,1913,120,1
-1402,Antwerp,BE,EU,51.266,4.371,civil,1836,120,2
-1407,Sweden,SE,EU,62.000,15.000,country,1893,118,3
-1407,Sweden,SE,EU,62.000,15.000,country,1914,120,1
-1408,Denmark,DK,EU,56.000,10.000,country,1908,120,1
-1468,Boston,US,NA,42.358,-71.060,ppla,1847,120,1
-1468,Boston,US,NA,42.358,-71.060,ppla,1862,120,1
-1468,Boston,US,NA,42.358,-71.060,ppla,1876,118,1
-1477,Philippines,PH,AS,13.000,122.000,country,1868,120,1
-1477,Philippines,PH,AS,13.000,122.000,country,1911,120,1
-1477,Philippines,PH,AS,13.000,122.000,country,1913,120,1
-1505,Philadelphia,US,NA,39.952,-75.164,ppl,1838,120,1
-1523,Burmah,MM,AS,21.000,96.000,country,1877,120,1
-1523,Burmah,MM,AS,21.000,96.000,country,1893,118,3
-1529,Venezuela,VE,SA,8.000,-66.000,country,1856,120,2
-1529,Venezuela,VE,SA,8.000,-66.000,country,1858,120,4
-1529,Venezuela,VE,SA,8.000,-66.000,country,1897,120,2
-1532,Milan,IT,EU,45.464,9.190,ppla,1850,120,6
-1532,Milan,IT,EU,45.464,9.190,ppla,1863,120,1
-1532,Milan,IT,EU,45.464,9.190,ppla,1870,120,1
-1532,Milan,IT,EU,45.464,9.190,ppla,1881,120,2
-1555,Newcastle,GB,EU,54.973,-1.614,ppl,1885,118,1
-1564,Hayes,GB,EU,51.516,-0.423,ppl,1868,120,1
-1564,Hayes,GB,EU,51.516,-0.423,ppl,1872,106,2
-1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1885,118,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1836,120,6
-1596,Quebec,CA,NA,52.000,-71.999,civila,1880,118,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1887,116,2
-1596,Quebec,CA,NA,52.000,-71.999,civila,1889,116,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1890,116,2
-1596,Quebec,CA,NA,52.000,-71.999,civila,1891,116,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1884,116,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1886,116,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1888,116,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1889,116,2
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,116,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1891,116,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1893,116,4
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,118,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,116,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1897,116,1
-1605,Montreal,CA,NA,45.509,-73.588,ppl,1887,118,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1887,116,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1889,118,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1890,116,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1896,116,3
-1606,Ontario,CA,NA,49.250,-84.500,civila,1897,116,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1898,118,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1898,119,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,4
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1881,118,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1885,118,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1898,118,2
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1906,118,1
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1910,118,4
-1607,Toronto,CA,NA,43.700,-79.416,ppla,1911,118,1
-1644,Persia,IR,AS,32.000,53.000,country,1824,111,1
-1644,Persia,IR,AS,32.000,53.000,country,1881,120,2
-1644,Persia,IR,AS,32.000,53.000,country,1906,120,1
-1644,Persia,IR,AS,32.000,53.000,country,1907,120,1
-1644,Persia,IR,AS,32.000,53.000,country,1908,120,1
-1644,Persia,IR,AS,32.000,53.000,country,1911,120,1
-1644,Persia,IR,AS,32.000,53.000,country,1913,120,1
-1653,Tripoli,LY,AF,32.875,13.187,pplc,1865,120,1
-1762,Koran,BA,EU,43.810,18.570,ppl,1883,107,1
-1785,Azores,PT,EU,37.741,-25.673,rgn,1858,120,2
-1792,West India,IN,AS,22.000,79.000,country,1856,120,10
-1792,West India,IN,AS,22.000,79.000,country,1858,120,6
-1792,West India,IN,AS,22.000,79.000,country,1886,118,1
-1802,Venus,US,NA,32.433,-97.103,ppl,1869,120,1
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1868,118,1
-1814,St. Helena,SH,AF,-15.950,-5.700,civil,1908,120,1
-1817,Amboyna,ID,AS,-3.695,128.181,ppla,1874,120,3
-1836,St. George,AU,OC,-33.960,151.121,rgn,1840,118,1
-1836,St. George,AU,OC,-33.960,151.121,rgn,1887,120,1
-1836,St. George,AU,OC,-33.960,151.121,rgn,1908,120,1
-1860,Sardinia,IT,EU,40.000,9.000,civila,1854,120,4
-1860,Sardinia,IT,EU,40.000,9.000,civila,1884,118,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1867,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1868,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1869,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1871,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1875,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1877,120,1
-1918,Patna,IN,AS,25.602,85.119,ppla,1880,120,1
-1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1867,120,1
-2015,Greenwich,GB,EU,51.450,0.050,civil,1846,120,1
-2015,Greenwich,GB,EU,51.450,0.050,civil,1853,120,4
-2015,Greenwich,GB,EU,51.450,0.050,civil,1862,120,1
-2038,Cape Breton,CA,NA,46.000,-60.315,civil,1898,118,1
-2141,Kingston,JM,NA,17.997,-76.794,pplc,1842,120,1
-2141,Kingston,JM,NA,17.997,-76.794,pplc,1883,120,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1875,120,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1908,120,1
-2162,Tamil,FM,OC,9.544,138.169,rgn,1853,120,2
-2169,North America,US,NA,39.760,-98.500,country,1865,120,1
-2169,North America,US,NA,39.760,-98.500,country,1866,120,1
-2169,North America,US,NA,39.760,-98.500,country,1867,120,1
-2264,Cheshire,GB,EU,53.167,-2.583,civil,1877,106,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1886,118,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1887,116,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1890,116,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1893,116,3
-2278,Columbia,CO,SA,4.000,-73.250,country,1896,116,2
-2278,Columbia,CO,SA,4.000,-73.250,country,1897,116,1
-2310,Notts,GB,EU,53.167,-1.000,civil,1863,120,1
-2337,Washington,US,NA,38.895,-77.036,pplc,1852,118,1
-2337,Washington,US,NA,38.895,-77.036,pplc,1872,106,1
-2342,Coc,AR,SA,-31.393,-58.021,ppl,1891,118,1
-2410,St. James,US,NA,40.879,-73.157,ppl,1848,120,1
-2426,South Kensington,AU,OC,-33.917,151.217,ppl,1883,120,1
-2427,Bethnal Green,GB,EU,51.527,-0.061,ppl,1862,120,1
-2434,Montserrat,MS,NA,16.750,-62.200,civil,1908,120,1
-2441,Chatham,GB,EU,51.379,0.528,ppl,1862,120,1
-2441,Chatham,GB,EU,51.379,0.528,ppl,1880,120,3
-2441,Chatham,GB,EU,51.379,0.528,ppl,1908,120,1
-2459,Madras,IN,AS,13.000,80.250,civil,1831,120,1
-2459,Madras,IN,AS,13.000,80.250,civil,1849,120,1
-2468,Zambesi,ZM,AF,-13.543,23.105,ppl,1889,106,3
-2473,Liberia,LR,AF,6.500,-9.500,country,1833,111,1
-2480,French Guiana,GF,SA,4.000,-53.000,civil,1848,120,1
-2480,French Guiana,GF,SA,4.000,-53.000,civil,1849,120,1
-2506,Holland,NL,EU,52.250,5.750,country,1908,120,1
-2538,Antigua,AG,NA,17.050,-61.800,rgn,1838,120,1
-2538,Antigua,AG,NA,17.050,-61.800,rgn,1891,108,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1836,120,2
-2546,Grenada,GD,NA,12.117,-61.667,country,1882,120,1
-2546,Grenada,GD,NA,12.117,-61.667,country,1908,120,1
-2559,Cardiff,GB,EU,51.480,-3.180,ppla,1881,120,1
-2570,Inhambane,MZ,AF,-23.264,35.083,rgn,1865,120,1
-2581,Bradford,GB,EU,53.794,-1.752,ppl,1862,120,1
-2583,Breslau,PL,EU,51.100,17.033,ppla,1868,120,1
-2584,Dundee,GB,EU,56.469,-2.975,ppl,1855,120,8
-2719,Dutch Guiana,SR,SA,4.000,-56.000,country,1856,120,2
-2733,Bordeaux,FR,EU,44.840,-0.581,ppla,1868,120,1
-2750,Havana,CU,NA,23.133,-82.383,pplc,1874,120,1
-2825,Havre,FR,EU,49.494,0.108,ppl,1881,120,1
-2825,Havre,FR,EU,49.494,0.108,ppl,1901,120,1
-2833,Amoy,CN,AS,24.480,118.082,ppl,1868,120,1
-2846,Swatow,CN,AS,23.368,116.715,ppl,1874,120,1
-2882,Bagdad,IQ,AS,33.341,44.401,pplc,1867,120,1
-2906,Domingo,DO,NA,19.000,-70.667,country,1836,120,2
-2919,Dunkirk,FR,EU,51.033,2.377,ppl,1908,120,1
-2926,Scotia,US,NA,42.826,-73.964,ppl,1893,116,1
-2930,Hayti,HT,NA,19.000,-72.417,country,1856,120,2
-2930,Hayti,HT,NA,19.000,-72.417,country,1858,120,4
-2930,Hayti,HT,NA,19.000,-72.417,country,1863,120,1
-2930,Hayti,HT,NA,19.000,-72.417,country,1864,120,1
-2930,Hayti,HT,NA,19.000,-72.417,country,1881,120,1
-3035,Kennington,GB,EU,51.488,-0.106,ppl,1842,120,1
-3086,Constantinople,TR,AS,41.014,28.950,ppla,1873,118,1
-3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1840,120,2
-3115,Tuscany,IT,EU,43.417,11.000,civila,1850,120,6
-3115,Tuscany,IT,EU,43.417,11.000,civila,1867,120,1
-3238,Ger,CU,NA,21.883,-82.800,ppla,1868,120,2
-3246,Boulogne,FR,EU,50.717,1.617,ppl,1836,120,2
-3247,Galway,IE,EU,53.272,-9.049,ppla,1914,120,1
-3294,Hong,DK,EU,55.512,11.290,ppl,1866,120,2
-3309,Formosa,TW,AS,24.000,121.000,country,1849,120,1
-3309,Formosa,TW,AS,24.000,121.000,country,1866,120,2
-3314,Hesse,DE,EU,50.550,9.000,civila,1854,120,2
-3317,Bavaria,DE,EU,49.000,11.500,civila,1854,120,2
-3317,Bavaria,DE,EU,49.000,11.500,civila,1856,116,1
-3324,San,US,NA,32.715,-117.157,ppl,1890,118,1
-3328,Province Of Mysore,IN,AS,13.500,76.000,civila,1874,120,1
-3366,Saint Thomas,BB,NA,13.183,-59.583,civila,1863,120,2
-3417,Shanghai,CN,AS,31.233,121.467,civila,1888,120,1
-3449,Montana,US,NA,47.000,-109.751,civila,1847,120,1
-3449,Montana,US,NA,47.000,-109.751,civila,1848,120,1
-3530,Salem,IL,AS,31.769,35.216,ppla,1857,108,1
-3530,Salem,IL,AS,31.769,35.216,ppla,1874,120,1
-3756,Colorado,US,NA,39.000,-105.501,civila,1891,118,1
-3756,Colorado,US,NA,39.000,-105.501,civila,1898,118,1
-3999,Adams,US,NA,42.624,-73.118,ppl,1881,120,1
-4181,East,NP,AS,27.240,87.148,civila,1855,120,2
-4185,Ma,US,NA,42.366,-71.108,civila,1833,120,1
-4261,M.B.,CA,NA,55.000,-97.000,civila,1913,120,1
-4276,Auckland,NZ,OC,-36.850,174.783,civila,1862,120,1
-4315,Odessa,UA,EU,46.477,30.733,ppla,1874,120,1
-4475,Darmstadt,DE,EU,49.871,8.649,ppl,1854,120,4
-4574,Turin,IT,EU,45.070,7.687,ppla,1850,120,2
-4574,Turin,IT,EU,45.070,7.687,ppla,1854,120,2
-4574,Turin,IT,EU,45.070,7.687,ppla,1881,120,1
-4575,Finland,FI,EU,64.000,26.000,country,1870,120,1
-4575,Finland,FI,EU,64.000,26.000,country,1893,118,3
-4600,Bangkok,TH,AS,13.754,100.501,pplc,1875,120,1
-4605,Alabama,US,NA,32.750,-86.750,civila,1862,118,1
-4715,Lombardy,IT,EU,45.667,9.500,civila,1850,120,8
-4726,Massachusetts,US,NA,42.366,-71.108,civila,1854,120,2
-4763,Surat,IN,AS,20.949,72.898,ppl,1814,120,1
-4915,Aurangabad,IN,AS,19.883,75.333,ppl,1857,108,1
-4956,Hi,DE,EU,52.127,9.965,civil,1905,120,1
-5292,Man,GB,EU,53.481,-2.237,ppl,1868,120,2
-5542,Oodeypore,IN,AS,24.571,73.692,ppl,1869,106,1
-5575,Poland,PL,EU,52.000,20.000,country,1850,120,6
-5675,Bremen,DE,EU,53.083,8.833,civila,1876,120,1
-5868,Elgin,US,NA,42.037,-88.281,ppl,1900,118,2
-5879,Cuddapah,IN,AS,14.478,78.824,ppl,1874,120,1
-6165,Bijnor,IN,AS,29.135,78.269,ppl,1883,120,1
-6681,Damascus,SY,AS,33.510,36.291,pplc,1824,111,1
-6700,Petersburg,RU,EU,59.939,30.314,ppla,1836,120,2
-6700,Petersburg,RU,EU,59.939,30.314,ppla,1874,120,1
-6704,Hurst,US,NA,32.823,-97.171,ppl,1835,120,1
-6704,Hurst,US,NA,32.823,-97.171,ppl,1839,120,1
-6704,Hurst,US,NA,32.823,-97.171,ppl,1889,120,1
-6704,Hurst,US,NA,32.823,-97.171,ppl,1891,120,1
-6704,Hurst,US,NA,32.823,-97.171,ppl,1892,120,1
-6713,Uganda,UG,AF,1.250,32.500,country,1913,120,1
-6713,Uganda,UG,AF,1.250,32.500,country,1916,120,1
-6904,Wye,GB,EU,51.182,0.937,ppl,1863,120,1
-6904,Wye,GB,EU,51.182,0.937,ppl,1864,120,1
-6904,Wye,GB,EU,51.182,0.937,ppl,1908,120,1
-6905,Kent,GB,EU,51.167,0.667,civil,1840,120,1
-6905,Kent,GB,EU,51.167,0.667,civil,1854,120,2
-6905,Kent,GB,EU,51.167,0.667,civil,1863,120,3
-6905,Kent,GB,EU,51.167,0.667,civil,1868,120,1
-6905,Kent,GB,EU,51.167,0.667,civil,1873,120,1
-6905,Kent,GB,EU,51.167,0.667,civil,1880,118,1
-6905,Kent,GB,EU,51.167,0.667,civil,1894,120,1
-7045,Salford,GB,EU,53.488,-2.290,ppl,1855,120,2
-7058,Japan,JP,AS,35.685,139.753,country,1906,120,1
-7058,Japan,JP,AS,35.685,139.753,country,1911,120,1
-7058,Japan,JP,AS,35.685,139.753,country,1913,120,1
-7058,Japan,JP,AS,35.685,139.753,country,1916,120,1
-7060,Kano,NG,AF,11.500,8.500,civila,1865,120,1
-7092,Oporto,PT,EU,41.150,-8.611,ppla,1836,120,2
-7094,Riga,LV,EU,56.946,24.106,pplc,1859,120,2
-7098,Clyde,US,NA,41.304,-82.975,ppl,1895,116,1
-7116,Pennsylvania,US,NA,40.272,-76.906,civila,1879,118,1
-7131,Alexandria,EG,AF,31.216,29.955,ppla,1824,111,1
-7154,Aden,YE,AS,12.779,45.037,ppla,1880,120,1
-7154,Aden,YE,AS,12.779,45.037,ppla,1906,120,1
-7154,Aden,YE,AS,12.779,45.037,ppla,1907,120,1
-7231,Cherbourg,FR,EU,49.640,-1.616,ppl,1881,120,1
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1885,118,3
-7286,Porto Rico,PR,NA,18.248,-66.500,civil,1859,120,2
-7377,Isle De France,MU,AF,-20.300,57.583,country,1911,120,1
-7541,Connecticut,US,NA,41.667,-72.666,civila,1854,120,2
-7762,Lin,GB,EU,53.167,-0.250,civil,1881,118,1
-8026,Baden,CH,EU,47.473,8.306,ppl,1868,120,1
-8040,Ca,US,NA,37.250,-119.751,civila,1898,118,1
-8134,Fra,DE,EU,50.116,8.684,ppl,1856,116,1
-8147,Saxony,DE,EU,51.000,13.250,civila,1856,116,1
-8147,Saxony,DE,EU,51.000,13.250,civila,1868,120,1
-8275,Vinci,IT,EU,43.779,10.922,ppl,1889,118,1
-8300,Mi,US,NA,44.250,-85.500,civila,1856,120,2
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1894,116,2
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1896,116,1
-8609,Brunswick,AU,OC,-37.767,144.967,ppl,1897,116,1
-8650,Hoo,GB,EU,51.418,0.565,ppl,1913,120,1
-8650,Hoo,GB,EU,51.418,0.565,ppl,1914,120,1
-8687,Bal,TR,AS,37.887,41.132,ppla,1881,120,1
-8726,Que,MX,NA,21.000,-99.917,civila,1898,118,1
-8833,Uni,RU,EU,57.751,51.491,ppl,1873,120,2
-9154,Or,US,NA,44.000,-120.501,civila,1862,120,1
-9239,Li,NO,EU,60.305,5.128,ppl,1885,120,1
-9429,Catania,IT,EU,37.502,15.087,ppl,1838,120,1
-9449,Venetia,IT,EU,45.500,11.750,civila,1867,120,1
-9479,Cadiz,PH,AS,10.947,123.288,ppl,1865,120,6
-9893,Worcester,US,NA,42.263,-71.802,ppl,1872,106,1
-9954,N. B,CA,NA,46.500,-65.999,civila,1888,116,1
-10127,Victoria,CA,NA,48.433,-123.369,ppla,1900,116,1
-10262,Barranquilla,CO,SA,10.969,-74.781,ppla,1896,120,1
-10323,Solomons,US,NA,38.318,-76.454,ppl,1897,120,1
-10353,Vancouver,CA,NA,49.250,-123.119,ppl,1893,118,1
-10452,Nassau,BS,NA,25.058,-77.343,pplc,1838,120,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1885,118,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1888,118,1
-10576,Halifax,CA,NA,44.645,-63.572,ppla,1890,116,1
-10666,Monte,PT,EU,32.667,-16.900,ppl,1872,106,1
-10878,N. S,CA,NA,45.000,-62.999,civila,1888,118,1
-10998,N.S.,CA,NA,45.000,-62.999,civila,1885,118,1
-11006,Ont.,CA,NA,49.250,-84.500,civila,1898,118,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1885,118,2
-11012,Ont,CA,NA,49.250,-84.500,civila,1889,118,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1892,118,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1894,118,1
-11012,Ont,CA,NA,49.250,-84.500,civila,1898,118,4
-11016,N.B.,CA,NA,46.500,-65.999,civila,1874,120,1
-11016,N.B.,CA,NA,46.500,-65.999,civila,1885,118,1
-11023,N.S,CA,NA,45.000,-62.999,civila,1888,116,1
-11057,Kast,FR,EU,48.157,-4.139,ppl,1853,120,36
-11087,New York City,US,NA,40.714,-74.006,ppl,1854,120,2
-11124,Broadway,US,NA,40.732,-75.052,ppl,1854,120,2
-11127,N. Y.,US,NA,43.000,-75.500,civila,1888,118,1
-11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1885,118,1
-11592,N.B,CA,NA,46.500,-65.999,civila,1885,118,1
-11592,N.B,CA,NA,46.500,-65.999,civila,1898,118,1
-11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1888,116,1
-11647,Calgary,CA,NA,51.050,-114.085,ppl,1890,116,1
-11659,Pembroke,BM,NA,32.299,-64.793,civila,1863,120,1
-11830,Aylesford,GB,EU,51.304,0.479,ppl,1862,120,1
-11830,Aylesford,GB,EU,51.304,0.479,ppl,1863,120,1
-11830,Aylesford,GB,EU,51.304,0.479,ppl,1869,120,1
-11830,Aylesford,GB,EU,51.304,0.479,ppl,1871,120,1
-11830,Aylesford,GB,EU,51.304,0.479,ppl,1887,120,1
-11846,Hants,GB,EU,51.000,-1.250,civil,1853,120,2
-11934,Co.,US,NA,39.000,-105.501,civila,1881,120,2
-11934,Co.,US,NA,39.000,-105.501,civila,1888,120,1
-11934,Co.,US,NA,39.000,-105.501,civila,1901,118,1
-11934,Co.,US,NA,39.000,-105.501,civila,1910,118,1
-12076,Fontainebleau,FR,EU,48.400,2.700,ppl,1911,120,1
-12147,Moncton,CA,NA,46.116,-64.802,ppl,1885,118,1
-12440,Yukon,CA,NA,63.000,-135.004,civila,1908,120,1
-12566,Tunbridge Wells,GB,EU,51.132,0.263,ppl,1854,120,2
-12566,Tunbridge Wells,GB,EU,51.132,0.263,ppl,1888,120,1
-12661,Mombasa,KE,AF,-4.055,39.664,ppla,1903,120,1
-12789,County Of Kent,GB,EU,51.167,0.667,civil,1833,120,1
-12789,County Of Kent,GB,EU,51.167,0.667,civil,1863,120,2
-12789,County Of Kent,GB,EU,51.167,0.667,civil,1911,120,1
-13014,York,US,NA,39.963,-76.728,ppl,1850,120,2
-13126,Newport,GB,EU,50.701,-1.291,ppl,1881,120,1
-13401,Charlton,US,NA,42.136,-71.970,ppl,1862,120,1
-13533,Loire,FR,EU,45.472,4.433,civil,1854,120,2
-13619,Modena,IT,EU,44.648,10.925,ppl,1850,120,6
-13639,Surrey,CA,NA,49.106,-122.825,ppl,1863,120,2
-13724,Stornoway,GB,EU,58.209,-6.386,ppl,1914,120,1
-13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1814,120,1
-13849,Georgiana,US,NA,31.637,-86.742,ppl,1813,120,1
-13865,Granada,GD,NA,12.117,-61.667,country,1856,120,2
-13865,Granada,GD,NA,12.117,-61.667,country,1858,120,2
-13879,Massowah,ER,AF,15.608,39.475,ppla,1894,120,2
-14006,Dresden,DE,EU,51.051,13.738,ppla,1856,120,2
-14006,Dresden,DE,EU,51.051,13.738,ppla,1868,120,1
-14006,Dresden,DE,EU,51.051,13.738,ppla,1872,106,26
-14289,Sorel,CA,NA,46.033,-73.116,ppl,1863,118,1
-14728,Pembury,GB,EU,51.143,0.322,ppl,1914,120,1
-14926,Grums,SE,EU,59.347,13.109,ppl,1889,106,1
-15061,Otavi,NA,AF,-19.650,17.333,ppl,1889,106,6
-15061,Otavi,NA,AF,-19.650,17.333,ppl,1913,120,2
-15068,Omaruru,NA,AF,-21.433,15.933,ppl,1913,120,1
-15074,Grootfontein,NA,AF,-19.567,18.117,ppl,1913,120,1
-15239,Zambezi,MZ,AF,-17.000,37.000,civila,1861,108,1
-15464,Bende,NG,AF,5.557,7.637,ppl,1910,120,1
-15511,St. Clement,JE,EU,49.166,-2.077,civila,1853,120,2
-15511,St. Clement,JE,EU,49.166,-2.077,civila,1862,120,1
-15511,St. Clement,JE,EU,49.166,-2.077,civila,1865,120,1
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1818,120,1
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1844,120,1
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1862,120,2
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1881,120,1
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1883,120,1
-15516,All Saints,AG,NA,17.067,-61.793,ppl,1885,120,1
-15517,St. Agnes,GB,EU,49.891,-6.344,ppl,1881,120,1
-15567,Pierre,US,NA,44.368,-100.351,ppla,1842,118,1
-15883,Ville,FR,EU,48.121,4.790,ppl,1857,120,2
-15944,Bon,DE,EU,50.734,7.095,ppl,1895,120,1
-16065,Folkestone,GB,EU,51.083,1.183,ppl,1862,120,1
-16436,Bourne,US,NA,41.741,-70.599,ppl,1833,120,1
-16451,Nyborg,DK,EU,55.313,10.790,ppl,1836,120,2
-16516,Ancona,IT,EU,43.598,13.510,ppla,1850,120,4
-16516,Ancona,IT,EU,43.598,13.510,ppla,1867,120,1
-16516,Ancona,IT,EU,43.598,13.510,ppla,1873,120,1
-16788,Algeria,DZ,AF,36.753,3.042,pplc,1874,118,1
-16988,Canaan,US,NA,42.027,-73.329,ppl,1857,106,1
-17132,Mali,ML,AF,18.000,-2.000,country,1824,111,1
-17428,Tralee,IE,EU,52.270,-9.703,ppl,1914,120,1
-17595,Lancaster,US,NA,40.038,-76.306,ppl,1863,120,1
-17724,Palermo,IT,EU,38.116,13.360,ppla,1838,120,1
-17760,Brescia,IT,EU,45.525,10.227,ppl,1850,120,4
-18157,Ardrossan,GB,EU,55.650,-4.807,ppl,1881,120,1
-18262,Luxemburg,LU,EU,49.750,6.167,country,1906,120,2
-18331,Chu,KZ,AS,43.598,73.761,ppl,1881,118,1
-18755,Baga,ES,EU,42.253,1.861,ppl,1885,118,2
-19319,Chislehurst,GB,EU,51.417,0.069,ppl,1862,120,1
-19625,Kerbela,IQ,AS,32.616,44.025,ppla,1885,118,2
-19731,La Guaira,VE,SA,10.599,-66.935,ppla,1891,120,2
-20013,Faversham,GB,EU,51.315,0.889,ppl,1839,120,2
-20013,Faversham,GB,EU,51.315,0.889,ppl,1845,120,1
-20013,Faversham,GB,EU,51.315,0.889,ppl,1862,120,3
-20338,Farnborough,GB,EU,51.359,0.075,ppl,1862,120,1
-20368,Cremona,IT,EU,45.136,10.028,ppl,1850,120,2
-20368,Cremona,IT,EU,45.136,10.028,ppl,1911,120,1
-20370,Perugia,IT,EU,43.112,12.389,ppla,1850,120,12
-20641,Tongo,TO,OC,-20.000,-175.000,country,1902,120,1
-21070,Div,CI,AF,5.837,-5.357,ppla,1833,120,1
-21125,Albany,US,NA,42.653,-73.756,ppla,1888,118,1
-21207,Mani,CO,SA,4.817,-72.289,ppl,1893,116,1
-21390,Ashford,GB,EU,51.146,0.873,ppl,1877,120,1
-21390,Ashford,GB,EU,51.146,0.873,ppl,1901,120,3
-21450,Fairfield,US,NA,41.141,-73.264,ppl,1862,120,1
-21450,Fairfield,US,NA,41.141,-73.264,ppl,1865,120,1
-21450,Fairfield,US,NA,41.141,-73.264,ppl,1885,120,1
-21450,Fairfield,US,NA,41.141,-73.264,ppl,1911,120,1
-21505,Accrington,GB,EU,53.754,-2.359,ppl,1913,120,1
-21555,Majunga,MG,AF,-15.717,46.317,ppla,1877,120,1
-21844,Bergamo,IT,EU,45.698,9.669,ppl,1850,120,2
-22304,Cranbrook,GB,EU,51.097,0.536,ppl,1857,120,2
-22304,Cranbrook,GB,EU,51.097,0.536,ppl,1864,120,1
-22465,New York,US,NA,43.000,-75.500,civila,1836,120,2
-22465,New York,US,NA,43.000,-75.500,civila,1847,120,1
-22465,New York,US,NA,43.000,-75.500,civila,1850,120,2
-22465,New York,US,NA,43.000,-75.500,civila,1854,120,8
-22465,New York,US,NA,43.000,-75.500,civila,1874,120,1
-22465,New York,US,NA,43.000,-75.500,civila,1889,120,1
-22721,Derby,GB,EU,52.923,-1.477,ppl,1872,106,1
-22952,Vitre,FR,EU,48.118,-1.206,ppl,1858,120,2
-22964,Arnheim,NL,EU,51.980,5.911,ppla,1854,120,2
-23024,Sylvester,US,NA,31.531,-83.835,ppl,1898,118,1
-23070,Eccles,GB,EU,53.483,-2.333,ppl,1862,120,3
-23070,Eccles,GB,EU,53.483,-2.333,ppl,1881,120,1
-23070,Eccles,GB,EU,53.483,-2.333,ppl,1887,120,1
-23131,Cameroon,CM,AF,6.000,12.500,country,1842,120,1
-23188,Port Louis,MU,AF,-20.167,57.525,civila,1849,120,2
-23257,Denton,GB,EU,53.457,-2.118,ppl,1837,120,1
-23257,Denton,GB,EU,53.457,-2.118,ppl,1846,120,1
-23257,Denton,GB,EU,53.457,-2.118,ppl,1862,120,2
-23439,Norton,US,NA,41.967,-71.187,ppl,1837,120,1
-23439,Norton,US,NA,41.967,-71.187,ppl,1842,120,1
-23484,Bootle,GB,EU,53.467,-3.017,ppl,1900,118,1
-23621,Sevres,FR,EU,48.823,2.218,ppl,1872,106,21
-23621,Sevres,FR,EU,48.823,2.218,ppl,1883,120,1
-23841,Matlock,GB,EU,53.138,-1.556,ppl,1877,106,1
-24410,Thurston,US,NA,39.840,-82.546,ppl,1877,106,1
-24585,Forli,IT,EU,44.224,12.053,ppl,1850,120,2
-24641,Carrara,IT,EU,44.078,10.100,ppl,1850,120,2
-25033,Kumasi,GH,AF,6.688,-1.624,ppla,1890,120,1
-25360,Berbera,SO,AF,10.440,45.014,ppl,1907,120,1
-25922,Bridport,GB,EU,50.734,-2.758,ppl,1862,120,1
-26049,Swakopmund,NA,AF,-22.683,14.533,ppla,1913,120,1
-26339,Norton,ZW,AF,-17.883,30.700,ppl,1838,120,1
-26477,Azores,PT,EU,38.500,-28.000,civila,1867,120,1
-26560,Usakos,NA,AF,-22.000,15.600,ppl,1913,120,1
-26596,New Romney,GB,EU,50.986,0.941,ppl,1812,120,1
-26596,New Romney,GB,EU,50.986,0.941,ppl,1911,120,1
-26775,Barham,GB,EU,51.206,1.157,ppl,1892,120,1
-26856,Edenbridge,GB,EU,51.192,0.067,ppl,1844,120,1
-27239,Gokak,IN,AS,16.169,74.824,ppl,1874,120,1
-27272,Preston,GB,EU,53.767,-2.717,ppl,1839,120,1
-27318,Kelat,PK,AS,29.023,66.592,ppl,1889,120,1
-27355,Ile,US,NA,31.117,-97.728,ppl,1866,118,1
-27707,Jericho,PS,AS,31.867,35.450,ppla,1881,118,1
-28044,Lac,TD,AF,13.500,14.500,civila,1889,120,1
-28044,Lac,TD,AF,13.500,14.500,civila,1890,120,1
-28044,Lac,TD,AF,13.500,14.500,civila,1895,120,1
-28061,Fawkham,GB,EU,51.363,0.280,ppl,1831,120,1
-28061,Fawkham,GB,EU,51.363,0.280,ppl,1862,120,1
-28949,Niu,US,NA,43.000,-75.500,civila,1883,120,1
-29762,Lowes,US,NA,36.886,-88.774,ppl,1881,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1860,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1862,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1868,120,2
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1872,120,2
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1880,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1885,120,2
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1889,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1894,120,1
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1898,120,3
-29981,Tenterden,GB,EU,51.068,0.688,ppl,1911,120,1
-30058,Farnborough,GB,EU,51.533,-1.367,ppl,1868,120,1
-30549,Santa Martha,MX,NA,22.343,-98.706,ppl,1839,120,1
-31298,Brewood,GB,EU,52.677,-2.174,ppl,1862,120,1
-31589,Cranbrook,CA,NA,49.500,-115.769,ppl,1862,120,1
-31589,Cranbrook,CA,NA,49.500,-115.769,ppl,1914,120,1
-31728,Dartford,GB,EU,51.444,0.220,ppl,1862,120,1
-31728,Dartford,GB,EU,51.444,0.220,ppl,1868,120,1
-31737,Botley,GB,EU,50.914,-1.270,ppl,1862,120,1
-31888,Shirley,GB,EU,52.411,-1.820,ppl,1861,120,1
-32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1837,120,1
-32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1839,120,1
-32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1842,120,1
-32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1868,120,1
-32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1914,120,1
-33887,Tierce,FR,EU,47.616,-0.466,ppl,1878,120,1
-33887,Tierce,FR,EU,47.616,-0.466,ppl,1885,120,1
-33887,Tierce,FR,EU,47.616,-0.466,ppl,1888,120,1
-33887,Tierce,FR,EU,47.616,-0.466,ppl,1891,120,1
-36050,Saint Paul,AG,NA,17.033,-61.767,civila,1863,120,1
-36543,Tay,EE,EU,58.381,26.725,ppla,1855,120,4
-38529,Yolo,US,NA,38.732,-121.808,ppl,1895,120,1
-38735,Marden,GB,EU,51.175,0.489,ppl,1833,120,1
-38735,Marden,GB,EU,51.175,0.489,ppl,1837,120,1
-38735,Marden,GB,EU,51.175,0.489,ppl,1839,120,1
-38765,West Coas,RO,EU,47.540,23.586,ppl,1899,118,1
-40499,Berne,CH,EU,47.000,7.583,civila,1854,120,4
-41606,Vita,IN,AS,17.273,74.538,ppl,1898,120,1
-42624,Mont,US,NA,47.000,-109.751,civila,1888,118,1
-44526,Boughton,GB,EU,53.200,-0.983,ppl,1846,120,2
-44526,Boughton,GB,EU,53.200,-0.983,ppl,1865,120,1
-44526,Boughton,GB,EU,53.200,-0.983,ppl,1908,120,4
-46255,Ist,TR,AS,41.014,28.950,ppla,1881,118,1
-46608,Toul,FR,EU,48.683,5.900,ppl,1821,120,1
-47257,Il,US,NA,40.000,-89.250,civila,1865,118,2
-47257,Il,US,NA,40.000,-89.250,civila,1879,118,1
-47257,Il,US,NA,40.000,-89.250,civila,1885,118,1
-48236,City Of Seattle,US,NA,47.606,-122.332,ppl,1895,118,1
-49156,Eastry,GB,EU,51.246,1.308,ppl,1835,120,1
-49156,Eastry,GB,EU,51.246,1.308,ppl,1839,120,1
-49156,Eastry,GB,EU,51.246,1.308,ppl,1846,120,1
-49156,Eastry,GB,EU,51.246,1.308,ppl,1853,120,2
-49156,Eastry,GB,EU,51.246,1.308,ppl,1862,120,1
-49156,Eastry,GB,EU,51.246,1.308,ppl,1863,120,1
-51281,Que.,CA,NA,52.000,-71.999,civila,1897,116,1
-51615,Stone,GB,EU,51.450,0.265,ppl,1884,120,1
-51615,Stone,GB,EU,51.450,0.265,ppl,1885,120,1
-51615,Stone,GB,EU,51.450,0.265,ppl,1911,120,1
-54992,Waltham,GB,EU,53.517,-0.100,ppl,1900,118,1
-55156,Bu,FR,EU,48.797,1.497,ppl,1893,118,1
-55320,Beckley,US,NA,37.778,-81.188,ppl,1860,120,2
-55320,Beckley,US,NA,37.778,-81.188,ppl,1868,120,1
-57745,Al,US,NA,32.750,-86.750,civila,1903,120,1
-58527,Barnham,GB,EU,50.831,-0.638,ppl,1868,120,1
-62531,Ville,FR,EU,48.343,7.306,ppl,1838,120,1
-62531,Ville,FR,EU,48.343,7.306,ppl,1913,120,1
-62546,Ca.,US,NA,37.250,-119.751,civila,1898,118,3
-62970,Sti,DO,NA,19.452,-70.697,ppla,1855,120,2
-64074,Bata,GQ,AF,1.864,9.766,ppla,1916,120,2
-67148,South,BJ,AF,6.667,2.250,civila,1862,120,1
-72997,Sox,CO,SA,5.714,-72.934,ppl,1854,120,2
-74147,Ne,US,NA,41.500,-99.751,civila,1819,120,1
-76213,East Kent,GB,EU,51.167,0.667,civil,1873,120,2
-76213,East Kent,GB,EU,51.167,0.667,civil,1908,120,2
-78023,Arabie,YE,AS,15.500,47.500,country,1833,111,1
-81048,Ne.,US,NA,41.500,-99.751,civila,1882,118,1
-86311,Wa,US,NA,38.895,-77.036,pplc,1883,120,1
-91304,Sba,US,NA,34.421,-119.698,ppl,1907,120,1
-98991,Pavia,IT,EU,45.184,9.161,ppl,1850,120,4
-104145,Ill,US,NA,40.000,-89.250,civila,1853,118,1
-106072,Lyman,US,NA,34.948,-82.127,ppl,1898,119,2
-107325,Cati,ES,EU,40.472,0.023,ppl,1900,118,1
-107350,Ille,FR,EU,42.671,2.622,ppl,1853,118,1
-108031,Saint Mary'S,US,NA,40.542,-84.389,ppl,1863,120,1
-108545,Wingham,CA,NA,43.888,-81.311,ppl,1868,120,1
-109102,Buckland,US,NA,42.592,-72.792,ppl,1908,120,1
-111545,Gant,BE,EU,51.050,3.717,ppl,1900,118,1
-114396,Bly,IE,EU,54.225,-9.991,ppl,1891,118,1
-116012,St. Kilda,AU,OC,-37.868,144.981,ppl,1856,120,2
-118377,Blackville,US,NA,33.358,-81.271,ppl,1883,118,1
-122051,Ore,US,NA,44.000,-120.501,civila,1902,120,1
-122571,Cliffe,GB,EU,51.462,0.498,ppl,1862,120,1
-124310,P.E,CA,NA,46.500,-62.999,civila,1885,118,1
-128518,Bodiam,GB,EU,51.006,0.538,ppl,1845,120,1
-128518,Bodiam,GB,EU,51.006,0.538,ppl,1868,120,1
-128518,Bodiam,GB,EU,51.006,0.538,ppl,1911,120,1
-129680,Bood,PH,AS,9.745,123.828,ppl,1885,118,1
-130313,Kingwood,US,NA,39.472,-79.683,ppl,1858,120,2
-130677,Genevra,CH,EU,46.167,6.167,civila,1867,120,1
-131892,Milton,US,NA,42.250,-71.066,ppl,1839,120,1
-134140,Canara,RO,EU,44.267,28.567,ppl,1874,120,1
-134284,Gillingham,GB,EU,51.389,0.549,ppl,1862,120,1
-134468,Herne,DE,EU,51.708,7.143,ppl,1839,120,1
-138797,Lydd,GB,EU,50.952,0.907,ppl,1911,120,1
-141542,Northiam,GB,EU,50.994,0.600,ppl,1860,120,2
-141542,Northiam,GB,EU,50.994,0.600,ppl,1868,120,1
-141542,Northiam,GB,EU,50.994,0.600,ppl,1911,120,1
-141586,Teynham,GB,EU,51.330,0.805,ppl,1833,120,1
-141586,Teynham,GB,EU,51.330,0.805,ppl,1865,120,1
-142004,Moreton,GB,EU,53.400,-3.117,ppl,1873,120,1
-144399,Columbia,US,NA,39.240,-76.839,ppl,1891,116,2
-149872,Lyminge,GB,EU,51.130,1.089,ppl,1837,120,1
-149872,Lyminge,GB,EU,51.130,1.089,ppl,1839,120,1
-150540,Oberammergau,DE,EU,47.598,11.067,ppl,1854,120,2
-151325,Tarbert,GB,EU,55.863,-5.416,ppl,1914,120,1
-156721,Butternut,US,NA,46.013,-90.490,ppl,1876,116,1
-163508,Halden,NO,EU,59.125,11.388,ppl,1837,120,1
-163508,Halden,NO,EU,59.125,11.388,ppl,1838,120,1
-163508,Halden,NO,EU,59.125,11.388,ppl,1839,120,1
-163508,Halden,NO,EU,59.125,11.388,ppl,1842,120,1
-163508,Halden,NO,EU,59.125,11.388,ppl,1868,120,1
-166635,Central Bridge,US,NA,42.711,-74.339,ppl,1898,118,1
-168460,Neya,RU,EU,58.297,43.868,ppl,1900,118,1
-171554,Halstead,GB,EU,51.328,0.133,ppl,1868,120,1
-186949,Seaham,GB,EU,54.839,-1.346,ppl,1881,120,1
-188114,Caso,ES,EU,43.183,-5.345,ppl,1869,120,1
-190622,Cities Of Germany,DE,EU,51.500,10.500,country,1856,120,2
-199309,Eccleston,GB,EU,53.853,-2.870,ppl,1881,120,1
-215879,Borna,DE,EU,50.857,12.880,ppl,1899,118,1
-218703,Strood,GB,EU,51.396,0.494,ppl,1914,120,1
-257137,Dublin,US,NA,40.099,-83.114,ppl,1854,120,4
-267125,North Kent,GB,EU,51.167,0.667,civil,1853,120,12
-275391,Cork Co,IE,EU,51.898,-8.471,ppl,1803,120,1
-281338,Annatto Bay,JM,NA,18.272,-76.765,ppl,1840,118,1
-289827,East Retford,GB,EU,53.322,-0.943,ppl,1863,120,1
-319272,Argovie,CH,EU,47.333,8.167,civila,1854,120,4
-326050,Sussex,US,NA,41.210,-74.608,ppl,1863,120,1
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1837,120,1
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1838,120,1
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1846,120,1
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1853,120,2
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1857,120,2
-353125,Dunkirk,GB,EU,51.292,0.979,ppl,1913,120,1
-370464,Blean,GB,EU,51.307,1.043,ppl,1853,120,6
-370464,Blean,GB,EU,51.307,1.043,ppl,1862,120,1
-370464,Blean,GB,EU,51.307,1.043,ppl,1865,120,1
-394635,And Provinces,US,NA,34.503,-82.650,ppl,1897,116,1
-398615,Broomfield,US,NA,39.921,-105.087,ppl,1862,120,1
-442607,Lenham,GB,EU,51.237,0.719,ppl,1837,120,1
-464508,County Or Kent,GB,EU,51.167,0.667,civil,1854,120,2
-480439,Elderton,US,NA,40.695,-79.341,ppl,1911,120,1
-503506,Headcorn,GB,EU,51.170,0.624,ppl,1837,120,1
-503506,Headcorn,GB,EU,51.170,0.624,ppl,1838,120,1
-503506,Headcorn,GB,EU,51.170,0.624,ppl,1839,120,1
-503506,Headcorn,GB,EU,51.170,0.624,ppl,1842,120,1
-523152,Westerham,GB,EU,51.266,0.069,ppl,1914,120,1
-528580,Brookland,US,NA,35.900,-90.582,ppl,1862,120,1
-528580,Brookland,US,NA,35.900,-90.582,ppl,1911,120,1
-528580,Brookland,US,NA,35.900,-90.582,ppl,1913,120,2
-539672,Berthoud,US,NA,40.308,-105.081,ppl,1890,110,1
-554683,Sindu,BF,AF,10.667,-5.167,ppl,1824,111,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1863,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1868,120,2
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1869,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1871,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1880,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1881,120,2
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1882,120,2
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1884,120,3
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1885,120,2
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1887,120,2
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1888,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1890,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1891,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1898,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1906,120,1
-556377,Appledore,GB,EU,51.050,-4.200,ppl,1911,120,2
-556391,Bollington,GB,EU,53.294,-2.110,ppl,1862,120,1
-556432,Dymchurch,GB,EU,51.025,0.994,ppl,1819,120,1
-556432,Dymchurch,GB,EU,51.025,0.994,ppl,1848,120,1
-560730,Calcutta,US,NA,40.673,-80.576,ppl,1836,120,2
-572473,East Molesey,GB,EU,51.399,-0.349,ppl,1863,120,1
-580621,St.,US,NA,44.501,-75.116,civil,1855,120,10
-580621,St.,US,NA,44.501,-75.116,civil,1864,120,1
-620772,East Tisbury,GB,EU,51.063,-2.081,ppl,1881,120,1
-622179,Westgate,US,NA,42.770,-91.996,ppl,1862,120,3
-638610,Casale,IT,EU,45.133,8.457,ppl,1850,120,2
-705654,City Of Aquilla,US,NA,31.852,-97.218,ppl,1849,119,1
-714482,Dunbar,US,NA,40.668,-96.030,ppl,1887,118,1
-823733,Eaton Socon,GB,EU,52.218,-0.289,ppl,1862,120,1
-827007,Warden Parish,US,NA,46.968,-119.040,ppl,1833,120,1
-843107,Parish Of Stone,GB,EU,51.450,0.265,ppl,1895,120,1
-847924,Bredbury,GB,EU,53.417,-2.117,ppl,1862,120,1
-848219,Parish Of Tenterden,GB,EU,51.068,0.688,ppl,1835,120,1
-851761,East Sutton,GB,EU,51.350,-0.200,ppl,1908,120,1
-856793,Cuxton,GB,EU,51.374,0.457,ppl,1914,120,1
-858393,Wittering,GB,EU,52.610,-0.442,ppl,1853,120,2
-858393,Wittering,GB,EU,52.610,-0.442,ppl,1868,120,1
-860479,Folkestone Parish,GB,EU,51.083,1.183,ppl,1853,120,2
-860479,Folkestone Parish,GB,EU,51.083,1.183,ppl,1862,120,1
-871260,East Wittering,GB,EU,50.770,-0.874,ppl,1881,120,1
-874464,Chartham,GB,EU,51.256,1.018,ppl,1845,120,1
-874464,Chartham,GB,EU,51.256,1.018,ppl,1857,120,2
-881470,East Peckham,GB,EU,51.212,0.386,ppl,1908,120,1
-927210,South Stoneham,US,NA,42.480,-71.100,ppl,1883,120,1
-952776,High Halstow,GB,EU,51.449,0.561,ppl,1913,120,1
-965311,Licata,IT,EU,37.107,13.946,ppl,1838,120,1
-1003723,Folkestone Borough,GB,EU,51.083,1.183,ppl,1862,120,1
-1022662,East Ruston,US,NA,32.523,-92.638,ppl,1881,120,1
-1074958,Ashford District,GB,EU,51.146,0.873,ppl,1888,120,2
-1098616,Mantova,IT,EU,45.160,10.798,ppl,1850,120,6
-1128951,Parishes Of Fairfield,US,NA,41.141,-73.264,ppl,1853,120,2
-1159694,Comity Ot Fife,US,NA,47.239,-122.357,ppl,1855,120,2
-1189144,Tenterden (Borough,GB,EU,51.068,0.688,ppl,1894,120,1
-1211099,Men,US,NA,45.500,-69.250,civila,1860,120,1
-1349264,Benito,GQ,AF,1.574,9.613,ppl,1871,120,1
-1349264,Benito,GQ,AF,1.574,9.613,ppl,1916,120,2
-1374375,Volta District,GH,AF,7.000,0.500,civila,1890,120,1
-1379319,V (Borough,MR,AF,17.631,-13.410,civila,1900,120,1
-1389163,Belgaum,IN,AS,16.333,74.750,civil,1874,120,2
-1546769,Nagina,IN,AS,29.444,78.435,ppl,1883,120,1
-1600871,Zacatlan,MX,NA,19.934,-97.961,ppl,1886,120,1
-1600872,Tetela,MX,NA,19.816,-97.808,ppl,1886,120,1
-1659873,Tsumeb,NA,AF,-19.233,17.717,ppl,1913,120,1
-1662082,Strood R.D.,GB,EU,51.396,0.494,ppl,1914,120,1
-1670584,Luangwa,ZM,AF,-15.617,30.417,ppl,1894,120,1
-1676734,Tenterden R.D.,GB,EU,51.068,0.688,ppl,1914,120,1
-1680153,Karibib,NA,AF,-21.933,15.833,ppl,1913,120,1
-1971005,Adlington U.D.,GB,EU,53.613,-2.607,ppl,1913,120,1
-2051898,Calabar Division,NG,AF,4.952,8.322,ppla,1906,120,1
-2092950,West Riverhead,US,NA,40.917,-72.662,ppl,1908,120,1
-2122763,Cranbrook R.D,CA,NA,49.500,-115.769,ppl,1914,120,1
-2138140,Ankpa District,NG,AF,7.371,7.625,ppl,1910,120,1
-2141653,Tonbridge R.D.,GB,EU,51.192,0.275,ppl,1913,120,1
-2178943,Arandis,NA,AF,-22.417,14.967,ppl,1913,120,1
-2179253,Angoche District,MZ,AF,-16.233,39.909,ppl,1913,120,2
-2192828,Sheppey R.D.,GB,EU,51.400,0.833,rgn,1914,120,1
-2227765,Rye R.D,US,NA,40.981,-73.684,ppl,1914,120,1
-2228240,Tenterden R.D,GB,EU,51.068,0.688,ppl,1914,120,1
+loID,location,country,continent,lat,lon,feature,year,collection,table,count
+48,Mexico,MX,NA,23.000,-102.000,country,1858,120,0,6
+48,Mexico,MX,NA,23.000,-102.000,country,1862,120,0,2
+48,Mexico,MX,NA,23.000,-102.000,country,1863,120,0,2
+48,Mexico,MX,NA,23.000,-102.000,country,1864,120,0,2
+48,Mexico,MX,NA,23.000,-102.000,country,1865,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1867,120,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1886,118,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1893,118,0,3
+48,Mexico,MX,NA,23.000,-102.000,country,1894,118,0,1
+48,Mexico,MX,NA,23.000,-102.000,country,1901,120,0,2
+49,Cuba,CU,NA,22.000,-79.500,country,1856,120,1,8
+49,Cuba,CU,NA,22.000,-79.500,country,1858,120,0,6
+49,Cuba,CU,NA,22.000,-79.500,country,1862,120,0,2
+49,Cuba,CU,NA,22.000,-79.500,country,1863,120,0,2
+49,Cuba,CU,NA,22.000,-79.500,country,1864,120,0,2
+49,Cuba,CU,NA,22.000,-79.500,country,1865,120,0,2
+49,Cuba,CU,NA,22.000,-79.500,country,1866,120,0,1
+49,Cuba,CU,NA,22.000,-79.500,country,1867,120,0,1
+49,Cuba,CU,NA,22.000,-79.500,country,1868,120,0,1
+49,Cuba,CU,NA,22.000,-79.500,country,1886,118,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1836,120,0,5
+50,Jamaica,JM,NA,18.167,-77.250,country,1836,120,1,10
+50,Jamaica,JM,NA,18.167,-77.250,country,1846,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1878,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1882,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1884,106,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1885,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1907,120,1,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1908,120,0,1
+50,Jamaica,JM,NA,18.167,-77.250,country,1908,120,1,1
+51,India,IN,AS,22.000,79.000,country,1824,120,0,1
+51,India,IN,AS,22.000,79.000,country,1854,120,1,2
+51,India,IN,AS,22.000,79.000,country,1862,120,0,1
+51,India,IN,AS,22.000,79.000,country,1864,120,0,1
+51,India,IN,AS,22.000,79.000,country,1869,106,0,1
+51,India,IN,AS,22.000,79.000,country,1874,120,0,1
+51,India,IN,AS,22.000,79.000,country,1879,120,0,1
+51,India,IN,AS,22.000,79.000,country,1883,120,0,1
+51,India,IN,AS,22.000,79.000,country,1885,118,0,1
+51,India,IN,AS,22.000,79.000,country,1888,118,0,1
+51,India,IN,AS,22.000,79.000,country,1903,120,0,2
+51,India,IN,AS,22.000,79.000,country,1913,120,0,28
+51,India,IN,AS,22.000,79.000,country,1914,120,0,1
+51,India,IN,AS,22.000,79.000,country,1916,120,0,1
+51,India,IN,AS,22.000,79.000,country,1919,118,0,1
+52,Africa,,,7.188,21.094,continent,1803,120,0,1
+52,Africa,,,7.188,21.094,continent,1804,120,0,1
+52,Africa,,,7.188,21.094,continent,1814,120,0,2
+52,Africa,,,7.188,21.094,continent,1824,111,0,1
+52,Africa,,,7.188,21.094,continent,1824,120,0,1
+52,Africa,,,7.188,21.094,continent,1825,120,0,1
+52,Africa,,,7.188,21.094,continent,1833,111,0,1
+52,Africa,,,7.188,21.094,continent,1838,120,1,1
+52,Africa,,,7.188,21.094,continent,1840,120,0,2
+52,Africa,,,7.188,21.094,continent,1843,120,0,3
+52,Africa,,,7.188,21.094,continent,1854,118,0,1
+52,Africa,,,7.188,21.094,continent,1856,120,1,2
+52,Africa,,,7.188,21.094,continent,1858,120,0,2
+52,Africa,,,7.188,21.094,continent,1862,120,0,2
+52,Africa,,,7.188,21.094,continent,1863,120,0,1
+52,Africa,,,7.188,21.094,continent,1864,120,0,1
+52,Africa,,,7.188,21.094,continent,1865,120,0,5
+52,Africa,,,7.188,21.094,continent,1866,120,0,2
+52,Africa,,,7.188,21.094,continent,1867,120,0,2
+52,Africa,,,7.188,21.094,continent,1875,120,0,1
+52,Africa,,,7.188,21.094,continent,1878,120,0,1
+52,Africa,,,7.188,21.094,continent,1881,120,0,3
+52,Africa,,,7.188,21.094,continent,1893,118,0,3
+52,Africa,,,7.188,21.094,continent,1899,118,0,1
+52,Africa,,,7.188,21.094,continent,1900,120,0,2
+52,Africa,,,7.188,21.094,continent,1906,120,0,1
+52,Africa,,,7.188,21.094,continent,1907,120,1,1
+52,Africa,,,7.188,21.094,continent,1909,120,0,1
+52,Africa,,,7.188,21.094,continent,1914,120,0,2
+52,Africa,,,7.188,21.094,continent,1914,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1815,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1821,120,1,1
+56,England,GB,EU,52.160,-0.703,civila,1824,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1832,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1854,120,1,4
+56,England,GB,EU,52.160,-0.703,civila,1856,110,0,1
+56,England,GB,EU,52.160,-0.703,civila,1856,116,0,1
+56,England,GB,EU,52.160,-0.703,civila,1856,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1868,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1877,116,0,1
+56,England,GB,EU,52.160,-0.703,civila,1878,118,0,1
+56,England,GB,EU,52.160,-0.703,civila,1880,120,0,1
+56,England,GB,EU,52.160,-0.703,civila,1881,118,0,1
+56,England,GB,EU,52.160,-0.703,civila,1885,118,0,4
+56,England,GB,EU,52.160,-0.703,civila,1888,107,0,1
+56,England,GB,EU,52.160,-0.703,civila,1891,118,0,3
+61,Egypt,EG,AF,27.000,30.000,country,1824,111,0,1
+61,Egypt,EG,AF,27.000,30.000,country,1856,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1906,120,0,2
+61,Egypt,EG,AF,27.000,30.000,country,1907,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1908,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1911,120,1,1
+61,Egypt,EG,AF,27.000,30.000,country,1913,120,1,1
+69,Europe,,,48.691,9.141,continent,1832,120,0,5
+69,Europe,,,48.691,9.141,continent,1832,120,1,3
+69,Europe,,,48.691,9.141,continent,1835,120,0,1
+69,Europe,,,48.691,9.141,continent,1842,120,0,2
+69,Europe,,,48.691,9.141,continent,1843,120,0,1
+69,Europe,,,48.691,9.141,continent,1844,120,0,1
+69,Europe,,,48.691,9.141,continent,1848,120,0,2
+69,Europe,,,48.691,9.141,continent,1858,120,0,2
+69,Europe,,,48.691,9.141,continent,1868,120,0,1
+69,Europe,,,48.691,9.141,continent,1879,120,1,1
+69,Europe,,,48.691,9.141,continent,1890,120,0,2
+69,Europe,,,48.691,9.141,continent,1894,118,1,1
+69,Europe,,,48.691,9.141,continent,1899,118,0,1
+69,Europe,,,48.691,9.141,continent,1902,107,0,1
+69,Europe,,,48.691,9.141,continent,1903,120,0,1
+69,Europe,,,48.691,9.141,continent,1905,120,0,1
+69,Europe,,,48.691,9.141,continent,1906,120,0,1
+69,Europe,,,48.691,9.141,continent,1907,120,1,1
+69,Europe,,,48.691,9.141,continent,1916,120,0,2
+72,Britain,GB,EU,54.758,-2.695,country,1890,116,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1814,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1824,111,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1831,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1832,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1836,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1836,120,1,2
+75,Ceylon,LK,AS,7.750,80.750,country,1848,120,0,2
+75,Ceylon,LK,AS,7.750,80.750,country,1862,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1864,120,0,2
+75,Ceylon,LK,AS,7.750,80.750,country,1865,120,0,2
+75,Ceylon,LK,AS,7.750,80.750,country,1866,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1867,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1869,106,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1874,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1881,120,0,3
+75,Ceylon,LK,AS,7.750,80.750,country,1906,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1907,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1911,120,0,2
+75,Ceylon,LK,AS,7.750,80.750,country,1913,120,0,8
+75,Ceylon,LK,AS,7.750,80.750,country,1916,120,0,1
+77,Colombo,LK,AS,6.932,79.848,pplc,1868,107,0,1
+77,Colombo,LK,AS,6.932,79.848,pplc,1894,120,0,1
+82,Dover,GB,EU,51.133,1.300,ppl,1858,120,0,2
+82,Dover,GB,EU,51.133,1.300,ppl,1862,120,1,2
+82,Dover,GB,EU,51.133,1.300,ppl,1894,120,1,2
+85,Galle,LK,AS,6.037,80.217,ppla,1868,118,0,1
+90,America,US,NA,39.760,-98.500,country,1803,120,0,2
+90,America,US,NA,39.760,-98.500,country,1804,120,0,2
+90,America,US,NA,39.760,-98.500,country,1807,120,0,1
+90,America,US,NA,39.760,-98.500,country,1856,120,1,2
+90,America,US,NA,39.760,-98.500,country,1858,120,0,4
+90,America,US,NA,39.760,-98.500,country,1862,120,0,1
+90,America,US,NA,39.760,-98.500,country,1863,120,0,2
+90,America,US,NA,39.760,-98.500,country,1864,120,0,1
+90,America,US,NA,39.760,-98.500,country,1865,120,0,6
+90,America,US,NA,39.760,-98.500,country,1867,120,0,1
+90,America,US,NA,39.760,-98.500,country,1879,118,0,1
+90,America,US,NA,39.760,-98.500,country,1880,120,0,1
+90,America,US,NA,39.760,-98.500,country,1887,120,0,4
+90,America,US,NA,39.760,-98.500,country,1901,120,0,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,116,1,1
+97,France,FR,EU,46.000,2.000,country,1814,120,0,2
+97,France,FR,EU,46.000,2.000,country,1854,120,0,2
+97,France,FR,EU,46.000,2.000,country,1854,120,1,2
+97,France,FR,EU,46.000,2.000,country,1856,120,0,2
+97,France,FR,EU,46.000,2.000,country,1868,120,0,1
+97,France,FR,EU,46.000,2.000,country,1876,118,0,1
+97,France,FR,EU,46.000,2.000,country,1876,120,0,1
+97,France,FR,EU,46.000,2.000,country,1878,118,0,1
+97,France,FR,EU,46.000,2.000,country,1879,120,0,1
+97,France,FR,EU,46.000,2.000,country,1880,120,0,1
+97,France,FR,EU,46.000,2.000,country,1893,118,0,3
+97,France,FR,EU,46.000,2.000,country,1901,120,0,1
+97,France,FR,EU,46.000,2.000,country,1911,120,1,1
+97,France,FR,EU,46.000,2.000,country,1916,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1824,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1891,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1849,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1853,120,0,4
+109,London,GB,EU,51.509,-0.126,pplc,1854,120,1,2
+109,London,GB,EU,51.509,-0.126,pplc,1856,120,0,2
+109,London,GB,EU,51.509,-0.126,pplc,1859,118,0,2
+109,London,GB,EU,51.509,-0.126,pplc,1871,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1872,106,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1874,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1877,106,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1878,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1880,120,0,2
+109,London,GB,EU,51.509,-0.126,pplc,1882,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1886,120,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1888,118,0,1
+109,London,GB,EU,51.509,-0.126,pplc,1891,118,0,2
+110,China,CN,AS,35.000,105.000,country,1813,120,0,1
+110,China,CN,AS,35.000,105.000,country,1814,120,0,1
+110,China,CN,AS,35.000,105.000,country,1820,120,0,1
+110,China,CN,AS,35.000,105.000,country,1821,120,1,1
+110,China,CN,AS,35.000,105.000,country,1823,120,0,2
+110,China,CN,AS,35.000,105.000,country,1824,111,0,2
+110,China,CN,AS,35.000,105.000,country,1831,120,1,1
+110,China,CN,AS,35.000,105.000,country,1832,120,0,1
+110,China,CN,AS,35.000,105.000,country,1832,120,1,1
+110,China,CN,AS,35.000,105.000,country,1856,120,0,2
+110,China,CN,AS,35.000,105.000,country,1862,120,0,1
+110,China,CN,AS,35.000,105.000,country,1866,120,0,1
+110,China,CN,AS,35.000,105.000,country,1879,120,0,1
+110,China,CN,AS,35.000,105.000,country,1881,120,0,1
+110,China,CN,AS,35.000,105.000,country,1889,116,1,1
+110,China,CN,AS,35.000,105.000,country,1892,120,0,2
+110,China,CN,AS,35.000,105.000,country,1893,118,0,1
+110,China,CN,AS,35.000,105.000,country,1894,120,0,1
+110,China,CN,AS,35.000,105.000,country,1895,120,0,4
+110,China,CN,AS,35.000,105.000,country,1906,120,0,2
+110,China,CN,AS,35.000,105.000,country,1911,120,1,1
+110,China,CN,AS,35.000,105.000,country,1913,120,1,1
+110,China,CN,AS,35.000,105.000,country,1916,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1887,118,0,1
+128,Rome,IT,EU,41.895,12.484,pplc,1850,120,0,16
+128,Rome,IT,EU,41.895,12.484,pplc,1850,120,1,12
+128,Rome,IT,EU,41.895,12.484,pplc,1874,118,0,1
+129,Italy,IT,EU,42.833,12.833,country,1867,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1868,120,0,7
+129,Italy,IT,EU,42.833,12.833,country,1886,118,0,1
+129,Italy,IT,EU,42.833,12.833,country,1900,118,0,1
+129,Italy,IT,EU,42.833,12.833,country,1906,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1907,120,1,1
+129,Italy,IT,EU,42.833,12.833,country,1911,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1914,120,0,1
+129,Italy,IT,EU,42.833,12.833,country,1914,120,1,1
+140,Uk,GB,EU,54.758,-2.695,country,1916,120,0,1
+141,Malabar,IN,AS,9.940,76.260,ppl,1824,111,0,1
+141,Malabar,IN,AS,9.940,76.260,ppl,1874,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1831,120,1,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1849,120,1,2
+150,Bombay,IN,AS,19.073,72.883,ppla,1856,120,0,2
+150,Bombay,IN,AS,19.073,72.883,ppla,1865,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1874,120,0,1
+150,Bombay,IN,AS,19.073,72.883,ppla,1880,120,0,2
+168,Jaffna,LK,AS,9.668,80.007,ppla,1851,120,0,2
+177,Asia,,,29.841,89.297,continent,1881,120,0,2
+177,Asia,,,29.841,89.297,continent,1906,120,0,1
+177,Asia,,,29.841,89.297,continent,1907,120,1,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1830,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1875,120,0,1
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1881,120,1,2
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1889,120,0,1
+196,Essex,GB,EU,51.833,0.583,civil,1863,120,0,1
+198,Belfast,GB,EU,54.583,-5.933,ppla,1881,120,1,1
+201,Bristol,GB,EU,51.455,-2.597,ppl,1842,120,0,1
+201,Bristol,GB,EU,51.455,-2.597,ppl,1854,120,1,2
+201,Bristol,GB,EU,51.455,-2.597,ppl,1862,120,1,1
+201,Bristol,GB,EU,51.455,-2.597,ppl,1895,116,1,1
+210,Us,US,NA,39.760,-98.500,country,1836,120,1,2
+210,Us,US,NA,39.760,-98.500,country,1895,120,1,1
+218,Sal,SV,NA,13.689,-89.187,pplc,1856,120,0,2
+231,Paris,FR,EU,48.853,2.349,pplc,1832,120,0,1
+231,Paris,FR,EU,48.853,2.349,pplc,1854,120,0,2
+231,Paris,FR,EU,48.853,2.349,pplc,1859,118,0,2
+231,Paris,FR,EU,48.853,2.349,pplc,1863,120,0,1
+231,Paris,FR,EU,48.853,2.349,pplc,1877,106,0,1
+231,Paris,FR,EU,48.853,2.349,pplc,1880,120,0,1
+231,Paris,FR,EU,48.853,2.349,pplc,1890,110,0,1
+235,Bengal,IN,AS,24.000,88.000,civila,1813,107,0,1
+235,Bengal,IN,AS,24.000,88.000,civila,1823,120,0,1
+235,Bengal,IN,AS,24.000,88.000,civila,1831,120,1,2
+235,Bengal,IN,AS,24.000,88.000,civila,1849,120,1,1
+235,Bengal,IN,AS,24.000,88.000,civila,1869,106,0,3
+235,Bengal,IN,AS,24.000,88.000,civila,1874,120,0,1
+240,Mo,US,NA,38.250,-92.500,civila,1887,118,0,1
+255,Baltic,US,NA,41.617,-72.085,ppl,1883,120,0,1
+255,Baltic,US,NA,41.617,-72.085,ppl,1889,120,0,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1862,120,1,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1864,120,1,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1865,120,1,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1866,120,0,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1868,120,0,1
+267,Doddington,GB,EU,52.497,0.060,ppl,1908,120,1,1
+274,Oldham,GB,EU,53.541,-2.118,ppl,1836,120,0,1
+283,Austria,AT,EU,47.333,13.333,country,1856,116,0,1
+283,Austria,AT,EU,47.333,13.333,country,1876,120,0,1
+283,Austria,AT,EU,47.333,13.333,country,1879,118,0,1
+311,Calcutta,IN,AS,22.563,88.363,ppla,1813,120,0,2
+315,Switzerland,CH,EU,47.000,8.014,country,1854,120,1,2
+315,Switzerland,CH,EU,47.000,8.014,country,1876,120,0,1
+315,Switzerland,CH,EU,47.000,8.014,country,1895,118,0,1
+317,Syria,SY,AS,35.000,38.000,country,1824,111,0,1
+318,Greece,GR,EU,39.000,22.000,country,1824,111,0,1
+318,Greece,GR,EU,39.000,22.000,country,1856,120,1,2
+318,Greece,GR,EU,39.000,22.000,country,1876,120,0,1
+318,Greece,GR,EU,39.000,22.000,country,1916,120,0,2
+323,Malay,FR,EU,48.176,3.342,ppl,1832,120,0,1
+323,Malay,FR,EU,48.176,3.342,ppl,1832,120,1,5
+324,Sumatra,ID,AS,0.000,102.000,rgn,1831,120,1,1
+324,Sumatra,ID,AS,0.000,102.000,rgn,1857,108,0,1
+327,Madagascar,MG,AF,-20.000,47.000,country,1840,120,0,4
+327,Madagascar,MG,AF,-20.000,47.000,country,1844,120,0,1
+327,Madagascar,MG,AF,-20.000,47.000,country,1873,120,0,1
+327,Madagascar,MG,AF,-20.000,47.000,country,1880,120,0,1
+327,Madagascar,MG,AF,-20.000,47.000,country,1887,120,0,4
+327,Madagascar,MG,AF,-20.000,47.000,country,1890,120,0,2
+327,Madagascar,MG,AF,-20.000,47.000,country,1891,120,0,6
+327,Madagascar,MG,AF,-20.000,47.000,country,1914,120,0,2
+328,Chelsea,GB,EU,51.488,-0.169,ppl,1872,106,0,2
+332,Amsterdam,NL,EU,52.374,4.890,pplc,1836,120,0,1
+340,Good Hope,US,NA,34.116,-86.864,ppl,1847,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1814,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1824,111,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1826,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1844,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1881,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1817,120,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1820,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1823,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1839,120,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1876,118,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1883,118,0,3
+344,Great Britain,GB,EU,54.758,-2.695,country,1886,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1886,118,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1887,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1891,116,0,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1895,116,1,2
+345,Upper Canada,CA,NA,49.250,-84.500,civila,1833,111,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1859,118,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1882,118,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1883,118,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1885,118,0,5
+346,Canada,CA,NA,60.109,-113.643,country,1888,118,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1888,118,1,4
+346,Canada,CA,NA,60.109,-113.643,country,1889,118,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1889,118,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1890,118,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1891,116,0,2
+346,Canada,CA,NA,60.109,-113.643,country,1895,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1897,118,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1899,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1899,118,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1900,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1902,118,0,1
+347,United States,US,NA,39.760,-98.500,country,1856,116,0,2
+347,United States,US,NA,39.760,-98.500,country,1856,120,1,6
+347,United States,US,NA,39.760,-98.500,country,1858,120,0,10
+347,United States,US,NA,39.760,-98.500,country,1862,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1863,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1864,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1865,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1866,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1867,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1876,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1880,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1884,116,0,4
+347,United States,US,NA,39.760,-98.500,country,1886,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1887,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1888,116,0,4
+347,United States,US,NA,39.760,-98.500,country,1888,118,0,3
+347,United States,US,NA,39.760,-98.500,country,1888,118,1,10
+347,United States,US,NA,39.760,-98.500,country,1889,116,1,3
+347,United States,US,NA,39.760,-98.500,country,1889,118,0,1
+347,United States,US,NA,39.760,-98.500,country,1889,118,1,3
+347,United States,US,NA,39.760,-98.500,country,1890,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1890,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1891,116,0,4
+347,United States,US,NA,39.760,-98.500,country,1891,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1893,116,1,4
+347,United States,US,NA,39.760,-98.500,country,1895,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1896,116,1,3
+347,United States,US,NA,39.760,-98.500,country,1897,116,0,3
+347,United States,US,NA,39.760,-98.500,country,1897,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1899,116,0,2
+347,United States,US,NA,39.760,-98.500,country,1899,116,1,1
+347,United States,US,NA,39.760,-98.500,country,1906,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1907,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1909,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1911,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1913,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1913,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1914,120,1,2
+351,Red Sea,EG,AF,27.186,33.788,civila,1911,120,1,1
+355,Sa,ZA,AF,-29.000,24.000,country,1864,120,1,1
+371,Spain,ES,EU,40.000,-4.000,country,1876,120,0,1
+371,Spain,ES,EU,40.000,-4.000,country,1916,120,0,2
+373,Australia,AU,OC,-25.000,135.000,country,1863,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1864,120,0,2
+373,Australia,AU,OC,-25.000,135.000,country,1865,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1866,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1879,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1893,118,0,3
+373,Australia,AU,OC,-25.000,135.000,country,1911,120,0,1
+377,South America,US,NA,39.760,-98.500,country,1882,110,0,1
+378,Siam,TH,AS,15.500,101.000,country,1848,120,0,1
+378,Siam,TH,AS,15.500,101.000,country,1849,120,0,2
+378,Siam,TH,AS,15.500,101.000,country,1893,118,0,3
+378,Siam,TH,AS,15.500,101.000,country,1914,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1887,120,0,4
+380,Germany,DE,EU,51.500,10.500,country,1904,120,0,6
+380,Germany,DE,EU,51.500,10.500,country,1906,120,0,4
+380,Germany,DE,EU,51.500,10.500,country,1907,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1907,120,1,3
+380,Germany,DE,EU,51.500,10.500,country,1908,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1908,120,1,2
+380,Germany,DE,EU,51.500,10.500,country,1909,120,1,3
+380,Germany,DE,EU,51.500,10.500,country,1910,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1910,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1911,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1914,120,0,2
+380,Germany,DE,EU,51.500,10.500,country,1914,120,1,2
+383,Peru,PE,SA,-10.000,-75.250,country,1856,120,1,2
+383,Peru,PE,SA,-10.000,-75.250,country,1878,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1849,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1863,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1864,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1865,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1866,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1867,120,0,2
+388,Turkey,TR,AS,39.000,35.000,country,1906,120,0,1
+388,Turkey,TR,AS,39.000,35.000,country,1907,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1910,120,1,1
+388,Turkey,TR,AS,39.000,35.000,country,1911,120,1,1
+394,Lowestoft,GB,EU,52.475,1.752,ppl,1881,120,1,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1822,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1846,120,0,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1856,120,1,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1858,120,0,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1863,120,0,2
+401,Brazil,BR,SA,-10.000,-55.000,country,1867,120,0,1
+401,Brazil,BR,SA,-10.000,-55.000,country,1893,118,0,3
+401,Brazil,BR,SA,-10.000,-55.000,country,1914,120,0,2
+402,Chili,CL,SA,-30.000,-71.000,country,1856,120,1,2
+402,Chili,CL,SA,-30.000,-71.000,country,1863,120,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1879,118,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1888,118,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1891,118,0,1
+406,New York,US,NA,40.714,-74.006,ppl,1900,118,0,2
+413,Buenos Ayres,AR,SA,-34.613,-58.377,pplc,1865,120,0,3
+433,New Orleans,US,NA,29.955,-90.075,ppl,1838,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1803,120,0,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1819,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1826,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1879,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1881,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1903,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1904,120,0,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1905,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1906,120,0,5
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1907,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1910,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1911,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1913,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1914,120,1,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1916,120,0,2
+449,Swansea,GB,EU,51.621,-3.943,ppl,1883,118,0,1
+461,Savona,IT,EU,44.309,8.477,ppl,1854,120,1,2
+462,Genoa,IT,EU,44.406,8.934,ppla,1850,120,0,2
+462,Genoa,IT,EU,44.406,8.934,ppla,1850,120,1,2
+463,Marseilles,FR,EU,43.297,5.381,ppla,1907,120,0,2
+474,Hastings,GB,EU,50.855,0.573,ppl,1853,120,1,2
+476,Russia,RU,EU,60.000,100.000,country,1893,118,0,3
+476,Russia,RU,EU,60.000,100.000,country,1911,120,0,2
+477,Lima,PE,SA,-12.043,-77.028,pplc,1904,118,0,1
+481,Burma,MM,AS,21.000,96.000,country,1900,120,0,2
+481,Burma,MM,AS,21.000,96.000,country,1903,120,0,1
+481,Burma,MM,AS,21.000,96.000,country,1913,120,0,2
+501,Canterbury,AU,OC,-37.825,145.085,ppl,1819,120,1,1
+501,Canterbury,AU,OC,-37.825,145.085,ppl,1845,120,0,1
+501,Canterbury,AU,OC,-37.825,145.085,ppl,1853,120,0,4
+501,Canterbury,AU,OC,-37.825,145.085,ppl,1862,120,1,2
+501,Canterbury,AU,OC,-37.825,145.085,ppl,1908,120,1,2
+504,Florence,US,NA,39.734,-74.918,ppl,1850,120,0,6
+504,Florence,US,NA,39.734,-74.918,ppl,1850,120,1,6
+504,Florence,US,NA,39.734,-74.918,ppl,1870,120,0,1
+504,Florence,US,NA,39.734,-74.918,ppl,1881,120,0,1
+505,Manchester,GB,EU,53.481,-2.237,ppl,1872,106,0,2
+505,Manchester,GB,EU,53.481,-2.237,ppl,1900,118,0,1
+514,Horton,US,NA,39.661,-95.526,ppl,1818,120,0,1
+514,Horton,US,NA,39.661,-95.526,ppl,1831,120,0,1
+514,Horton,US,NA,39.661,-95.526,ppl,1835,120,0,1
+514,Horton,US,NA,39.661,-95.526,ppl,1844,120,0,1
+525,Venice,IT,EU,45.439,12.327,ppla,1856,120,0,2
+525,Venice,IT,EU,45.439,12.327,ppla,1873,120,0,1
+525,Venice,IT,EU,45.439,12.327,ppla,1874,119,0,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1865,120,0,1
+560,Sierra Leone,SL,AF,8.500,-11.500,country,1899,118,0,1
+573,Borneo,ID,AS,1.000,114.000,rgn,1914,120,0,1
+574,Cape Coast,GH,AF,5.105,-1.247,ppla,1841,120,0,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1868,120,0,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1877,120,0,1
+608,Gambia,GM,AF,13.500,-15.500,country,1836,120,1,2
+608,Gambia,GM,AF,13.500,-15.500,country,1842,120,0,1
+608,Gambia,GM,AF,13.500,-15.500,country,1843,120,0,1
+608,Gambia,GM,AF,13.500,-15.500,country,1886,120,0,1
+608,Gambia,GM,AF,13.500,-15.500,country,1901,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1825,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1865,120,0,3
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1881,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1901,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1902,120,0,4
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1903,120,0,2
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1904,120,0,2
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1906,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1907,120,0,2
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1910,120,0,2
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1911,120,0,1
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1913,120,0,2
+615,Zanzibar,TZ,AF,-6.164,39.198,ppla,1916,120,0,1
+618,British Honduras,BZ,NA,17.250,-88.750,country,1885,106,0,1
+628,Brighton,GB,EU,50.828,-0.139,ppl,1853,120,0,2
+647,Belize,BZ,NA,17.250,-88.750,country,1863,120,0,2
+647,Belize,BZ,NA,17.250,-88.750,country,1864,120,0,1
+647,Belize,BZ,NA,17.250,-88.750,country,1865,120,0,2
+647,Belize,BZ,NA,17.250,-88.750,country,1866,120,0,1
+647,Belize,BZ,NA,17.250,-88.750,country,1867,120,0,2
+653,Honduras,HN,NA,15.000,-86.500,country,1836,120,0,1
+653,Honduras,HN,NA,15.000,-86.500,country,1836,120,1,4
+653,Honduras,HN,NA,15.000,-86.500,country,1856,120,1,4
+653,Honduras,HN,NA,15.000,-86.500,country,1858,120,0,4
+653,Honduras,HN,NA,15.000,-86.500,country,1863,120,0,2
+653,Honduras,HN,NA,15.000,-86.500,country,1864,120,0,1
+653,Honduras,HN,NA,15.000,-86.500,country,1865,120,0,2
+653,Honduras,HN,NA,15.000,-86.500,country,1866,120,0,1
+653,Honduras,HN,NA,15.000,-86.500,country,1867,120,0,2
+653,Honduras,HN,NA,15.000,-86.500,country,1891,118,0,1
+653,Honduras,HN,NA,15.000,-86.500,country,1893,118,0,3
+653,Honduras,HN,NA,15.000,-86.500,country,1898,120,0,1
+654,Barbados,BB,NA,13.167,-59.533,country,1838,120,1,1
+655,British Guiana,GY,SA,5.000,-59.000,country,1860,120,0,1
+655,British Guiana,GY,SA,5.000,-59.000,country,1864,120,0,1
+655,British Guiana,GY,SA,5.000,-59.000,country,1893,118,0,3
+658,Singapore,SG,AS,1.367,103.800,country,1836,120,1,2
+658,Singapore,SG,AS,1.367,103.800,country,1848,120,0,1
+658,Singapore,SG,AS,1.367,103.800,country,1849,120,0,2
+658,Singapore,SG,AS,1.367,103.800,country,1862,120,0,1
+658,Singapore,SG,AS,1.367,103.800,country,1864,120,0,2
+670,Penang,MY,AS,5.411,100.335,ppla,1874,120,0,1
+694,Berlin,US,NA,39.791,-74.929,ppl,1856,120,0,2
+694,Berlin,US,NA,39.791,-74.929,ppl,1872,106,0,1
+709,Naples,IT,EU,40.883,14.417,civil,1849,119,0,2
+709,Naples,IT,EU,40.883,14.417,civil,1850,120,0,4
+709,Naples,IT,EU,40.883,14.417,civil,1850,120,1,6
+709,Naples,IT,EU,40.883,14.417,civil,1859,118,0,1
+709,Naples,IT,EU,40.883,14.417,civil,1870,118,0,1
+709,Naples,IT,EU,40.883,14.417,civil,1873,120,0,1
+718,Hamburg,DE,EU,53.575,10.015,ppla,1907,120,0,2
+718,Hamburg,DE,EU,53.575,10.015,ppla,1909,120,0,1
+726,Ipswich,GB,EU,52.059,1.155,ppl,1881,120,1,1
+730,Cromwell,US,NA,41.595,-72.645,ppl,1877,106,0,1
+740,Niger,NE,AF,18.000,9.000,country,1843,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1840,120,0,2
+777,East India,IN,AS,22.000,79.000,country,1901,120,0,1
+804,Nigeria,NG,AF,10.000,8.000,country,1908,120,1,1
+804,Nigeria,NG,AF,10.000,8.000,country,1910,120,0,1
+804,Nigeria,NG,AF,10.000,8.000,country,1911,120,0,1
+825,Calabar,NG,AF,4.952,8.322,ppla,1875,120,0,1
+825,Calabar,NG,AF,4.952,8.322,ppla,1910,120,0,1
+827,Benin,BJ,AF,9.500,2.250,country,1908,120,0,1
+834,Hamburg,DE,EU,53.583,10.000,civila,1889,120,0,1
+834,Hamburg,DE,EU,53.583,10.000,civila,1899,120,0,2
+869,Ivory Coast,CI,AF,8.000,-5.500,country,1899,118,0,1
+880,Lisbon,PT,EU,38.717,-9.133,pplc,1876,120,0,1
+880,Lisbon,PT,EU,38.717,-9.133,pplc,1881,120,1,1
+900,Barnstaple,GB,EU,51.080,-4.058,ppl,1853,120,0,2
+907,Portland,US,NA,45.523,-122.676,ppl,1900,119,0,1
+908,Oregon,US,NA,44.000,-120.501,civila,1900,119,0,1
+921,Sudan,SD,AF,16.000,30.000,country,1874,118,0,1
+943,Kismayu,SO,AF,-0.358,42.545,ppla,1900,120,0,1
+943,Kismayu,SO,AF,-0.358,42.545,ppla,1901,120,0,1
+943,Kismayu,SO,AF,-0.358,42.545,ppla,1902,120,0,1
+943,Kismayu,SO,AF,-0.358,42.545,ppla,1904,120,0,1
+943,Kismayu,SO,AF,-0.358,42.545,ppla,1905,120,0,1
+952,Pa,US,NA,40.272,-76.906,civila,1835,118,0,1
+952,Pa,US,NA,40.272,-76.906,civila,1895,120,1,1
+958,Erith,GB,EU,51.483,0.175,ppl,1862,120,1,1
+959,Portugal,PT,EU,39.695,-8.131,country,1868,120,0,2
+959,Portugal,PT,EU,39.695,-8.131,country,1876,120,0,1
+960,Mozambique,MZ,AF,-18.250,35.000,country,1865,120,0,6
+960,Mozambique,MZ,AF,-18.250,35.000,country,1876,120,0,1
+960,Mozambique,MZ,AF,-18.250,35.000,country,1881,120,0,1
+960,Mozambique,MZ,AF,-18.250,35.000,country,1890,120,0,2
+960,Mozambique,MZ,AF,-18.250,35.000,country,1908,120,0,2
+964,Senegal,SN,AF,14.500,-14.250,country,1836,120,1,2
+964,Senegal,SN,AF,14.500,-14.250,country,1843,120,0,1
+964,Senegal,SN,AF,14.500,-14.250,country,1911,120,0,2
+965,East Africa,TN,AF,35.505,11.062,ppla,1910,120,0,2
+965,East Africa,TN,AF,35.505,11.062,ppla,1913,120,0,1
+980,Vienna,AT,EU,48.208,16.372,pplc,1872,106,0,5
+982,Belgium,BE,EU,50.750,4.500,country,1874,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1876,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1880,120,0,1
+982,Belgium,BE,EU,50.750,4.500,country,1911,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1914,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1914,120,1,1
+982,Belgium,BE,EU,50.750,4.500,country,1916,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1876,120,0,1
+1013,Norway,NO,EU,62.000,10.000,country,1893,118,0,3
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1856,120,0,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1860,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1866,120,0,1
+1016,Dutch East Indies,ID,AS,-5.000,120.000,country,1895,116,1,1
+1030,Birmingham,GB,EU,52.481,-1.900,ppl,1862,120,1,3
+1054,Manilla,PH,AS,14.604,120.982,pplc,1832,120,0,1
+1059,Congo,CD,AF,-2.500,23.500,country,1870,120,0,1
+1059,Congo,CD,AF,-2.500,23.500,country,1899,118,0,1
+1091,Porto,PT,EU,41.150,-8.611,ppla,1858,120,0,2
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1854,120,1,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1887,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1890,116,1,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1891,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,0,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1897,116,1,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1861,118,0,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1883,118,0,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1887,116,0,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1890,116,1,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1891,116,0,2
+1187,Co,US,NA,39.000,-105.501,civila,1803,120,0,1
+1187,Co,US,NA,39.000,-105.501,civila,1880,120,1,1
+1224,Vere,NL,EU,51.548,3.667,ppl,1833,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1866,120,1,2
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1879,120,0,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1911,120,1,1
+1245,Hong Kong,HK,AS,22.286,114.158,pplc,1913,120,1,1
+1334,Capel,GB,EU,52.004,1.045,ppl,1862,120,1,1
+1334,Capel,GB,EU,52.004,1.045,ppl,1913,120,0,1
+1402,Antwerp,BE,EU,51.266,4.371,civil,1836,120,1,2
+1407,Sweden,SE,EU,62.000,15.000,country,1893,118,0,3
+1407,Sweden,SE,EU,62.000,15.000,country,1914,120,0,1
+1408,Denmark,DK,EU,56.000,10.000,country,1908,120,0,1
+1468,Boston,US,NA,42.358,-71.060,ppla,1847,120,0,1
+1468,Boston,US,NA,42.358,-71.060,ppla,1862,120,1,1
+1468,Boston,US,NA,42.358,-71.060,ppla,1876,118,1,1
+1477,Philippines,PH,AS,13.000,122.000,country,1868,120,0,1
+1477,Philippines,PH,AS,13.000,122.000,country,1911,120,1,1
+1477,Philippines,PH,AS,13.000,122.000,country,1913,120,1,1
+1505,Philadelphia,US,NA,39.952,-75.164,ppl,1838,120,1,1
+1523,Burmah,MM,AS,21.000,96.000,country,1877,120,0,1
+1523,Burmah,MM,AS,21.000,96.000,country,1893,118,0,3
+1529,Venezuela,VE,SA,8.000,-66.000,country,1856,120,1,2
+1529,Venezuela,VE,SA,8.000,-66.000,country,1858,120,0,4
+1529,Venezuela,VE,SA,8.000,-66.000,country,1897,120,0,2
+1532,Milan,IT,EU,45.464,9.190,ppla,1850,120,0,2
+1532,Milan,IT,EU,45.464,9.190,ppla,1850,120,1,4
+1532,Milan,IT,EU,45.464,9.190,ppla,1863,120,0,1
+1532,Milan,IT,EU,45.464,9.190,ppla,1870,120,0,1
+1532,Milan,IT,EU,45.464,9.190,ppla,1881,120,0,2
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1885,118,0,1
+1564,Hayes,GB,EU,51.516,-0.423,ppl,1868,120,0,1
+1564,Hayes,GB,EU,51.516,-0.423,ppl,1872,106,0,2
+1580,Winnipeg,CA,NA,49.884,-97.147,ppla,1885,118,0,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1836,120,1,6
+1596,Quebec,CA,NA,52.000,-71.999,civila,1880,118,0,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1887,116,0,2
+1596,Quebec,CA,NA,52.000,-71.999,civila,1889,116,1,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1890,116,1,2
+1596,Quebec,CA,NA,52.000,-71.999,civila,1891,116,0,2
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1884,116,0,2
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1886,116,1,2
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1888,116,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1889,116,1,2
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1890,116,1,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1891,116,1,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1893,116,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1893,116,1,3
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,118,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1896,116,1,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1897,116,0,1
+1605,Montreal,CA,NA,45.509,-73.588,ppl,1887,118,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1887,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1889,118,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1890,116,1,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1891,116,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,1,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1896,116,1,3
+1606,Ontario,CA,NA,49.250,-84.500,civila,1897,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1897,116,1,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1898,118,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1898,119,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1899,116,1,2
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1881,118,0,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1885,118,0,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1898,118,0,2
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1906,118,0,1
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1910,118,0,4
+1607,Toronto,CA,NA,43.700,-79.416,ppla,1911,118,0,1
+1644,Persia,IR,AS,32.000,53.000,country,1824,111,0,1
+1644,Persia,IR,AS,32.000,53.000,country,1881,120,0,2
+1644,Persia,IR,AS,32.000,53.000,country,1906,120,0,1
+1644,Persia,IR,AS,32.000,53.000,country,1907,120,1,1
+1644,Persia,IR,AS,32.000,53.000,country,1908,120,0,1
+1644,Persia,IR,AS,32.000,53.000,country,1911,120,1,1
+1644,Persia,IR,AS,32.000,53.000,country,1913,120,1,1
+1653,Tripoli,LY,AF,32.875,13.187,pplc,1865,120,0,1
+1762,Koran,BA,EU,43.810,18.570,ppl,1883,107,0,1
+1785,Azores,PT,EU,37.741,-25.673,rgn,1858,120,0,2
+1792,West India,IN,AS,22.000,79.000,country,1856,120,1,10
+1792,West India,IN,AS,22.000,79.000,country,1858,120,0,6
+1792,West India,IN,AS,22.000,79.000,country,1886,118,0,1
+1802,Venus,US,NA,32.433,-97.103,ppl,1869,120,0,1
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1868,118,0,1
+1814,St. Helena,SH,AF,-15.950,-5.700,civil,1908,120,0,1
+1817,Amboyna,ID,AS,-3.695,128.181,ppla,1874,120,0,3
+1836,St. George,AU,OC,-33.960,151.121,rgn,1840,118,0,1
+1836,St. George,AU,OC,-33.960,151.121,rgn,1887,120,0,1
+1836,St. George,AU,OC,-33.960,151.121,rgn,1908,120,0,1
+1860,Sardinia,IT,EU,40.000,9.000,civila,1854,120,1,4
+1860,Sardinia,IT,EU,40.000,9.000,civila,1884,118,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1867,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1868,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1869,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1871,120,1,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1875,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1877,120,0,1
+1918,Patna,IN,AS,25.602,85.119,ppla,1880,120,0,1
+1957,Channel Islands,GG,EU,49.347,-2.362,rgn,1867,120,0,1
+2015,Greenwich,GB,EU,51.450,0.050,civil,1846,120,0,1
+2015,Greenwich,GB,EU,51.450,0.050,civil,1853,120,0,4
+2015,Greenwich,GB,EU,51.450,0.050,civil,1862,120,1,1
+2038,Cape Breton,CA,NA,46.000,-60.315,civil,1898,118,0,1
+2141,Kingston,JM,NA,17.997,-76.794,pplc,1842,120,0,1
+2141,Kingston,JM,NA,17.997,-76.794,pplc,1883,120,0,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1875,120,0,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1908,120,0,1
+2162,Tamil,FM,OC,9.544,138.169,rgn,1853,120,0,2
+2169,North America,US,NA,39.760,-98.500,country,1865,120,0,1
+2169,North America,US,NA,39.760,-98.500,country,1866,120,0,1
+2169,North America,US,NA,39.760,-98.500,country,1867,120,0,1
+2264,Cheshire,GB,EU,53.167,-2.583,civil,1877,106,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1886,118,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1887,116,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1890,116,1,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1893,116,1,3
+2278,Columbia,CO,SA,4.000,-73.250,country,1896,116,1,2
+2278,Columbia,CO,SA,4.000,-73.250,country,1897,116,0,1
+2310,Notts,GB,EU,53.167,-1.000,civil,1863,120,0,1
+2337,Washington,US,NA,38.895,-77.036,pplc,1852,118,0,1
+2337,Washington,US,NA,38.895,-77.036,pplc,1872,106,0,1
+2342,Coc,AR,SA,-31.393,-58.021,ppl,1891,118,0,1
+2410,St. James,US,NA,40.879,-73.157,ppl,1848,120,0,1
+2426,South Kensington,AU,OC,-33.917,151.217,ppl,1883,120,0,1
+2427,Bethnal Green,GB,EU,51.527,-0.061,ppl,1862,120,1,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1908,120,0,1
+2441,Chatham,GB,EU,51.379,0.528,ppl,1862,120,1,1
+2441,Chatham,GB,EU,51.379,0.528,ppl,1880,120,0,3
+2441,Chatham,GB,EU,51.379,0.528,ppl,1908,120,1,1
+2459,Madras,IN,AS,13.000,80.250,civil,1831,120,1,1
+2459,Madras,IN,AS,13.000,80.250,civil,1849,120,1,1
+2468,Zambesi,ZM,AF,-13.543,23.105,ppl,1889,106,0,3
+2473,Liberia,LR,AF,6.500,-9.500,country,1833,111,0,1
+2480,French Guiana,GF,SA,4.000,-53.000,civil,1848,120,0,1
+2480,French Guiana,GF,SA,4.000,-53.000,civil,1849,120,1,1
+2506,Holland,NL,EU,52.250,5.750,country,1908,120,0,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1838,120,1,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1891,108,0,1
+2546,Grenada,GD,NA,12.117,-61.667,country,1836,120,1,2
+2546,Grenada,GD,NA,12.117,-61.667,country,1882,120,0,1
+2546,Grenada,GD,NA,12.117,-61.667,country,1908,120,0,1
+2559,Cardiff,GB,EU,51.480,-3.180,ppla,1881,120,1,1
+2570,Inhambane,MZ,AF,-23.264,35.083,rgn,1865,120,0,1
+2581,Bradford,GB,EU,53.794,-1.752,ppl,1862,120,1,1
+2583,Breslau,PL,EU,51.100,17.033,ppla,1868,120,0,1
+2584,Dundee,GB,EU,56.469,-2.975,ppl,1855,120,0,8
+2719,Dutch Guiana,SR,SA,4.000,-56.000,country,1856,120,1,2
+2733,Bordeaux,FR,EU,44.840,-0.581,ppla,1868,120,0,1
+2750,Havana,CU,NA,23.133,-82.383,pplc,1874,120,0,1
+2825,Havre,FR,EU,49.494,0.108,ppl,1881,120,0,1
+2825,Havre,FR,EU,49.494,0.108,ppl,1901,120,0,1
+2833,Amoy,CN,AS,24.480,118.082,ppl,1868,120,0,1
+2846,Swatow,CN,AS,23.368,116.715,ppl,1874,120,0,1
+2882,Bagdad,IQ,AS,33.341,44.401,pplc,1867,120,0,1
+2906,Domingo,DO,NA,19.000,-70.667,country,1836,120,1,2
+2919,Dunkirk,FR,EU,51.033,2.377,ppl,1908,120,1,1
+2926,Scotia,US,NA,42.826,-73.964,ppl,1893,116,1,1
+2930,Hayti,HT,NA,19.000,-72.417,country,1856,120,1,2
+2930,Hayti,HT,NA,19.000,-72.417,country,1858,120,0,4
+2930,Hayti,HT,NA,19.000,-72.417,country,1863,120,0,1
+2930,Hayti,HT,NA,19.000,-72.417,country,1864,120,0,1
+2930,Hayti,HT,NA,19.000,-72.417,country,1881,120,1,1
+3035,Kennington,GB,EU,51.488,-0.106,ppl,1842,120,0,1
+3086,Constantinople,TR,AS,41.014,28.950,ppla,1873,118,0,1
+3092,Isle Of Man,IM,EU,54.250,-4.500,civil,1840,120,0,2
+3115,Tuscany,IT,EU,43.417,11.000,civila,1850,120,0,2
+3115,Tuscany,IT,EU,43.417,11.000,civila,1850,120,1,4
+3115,Tuscany,IT,EU,43.417,11.000,civila,1867,120,0,1
+3238,Ger,CU,NA,21.883,-82.800,ppla,1868,120,0,2
+3246,Boulogne,FR,EU,50.717,1.617,ppl,1836,120,1,2
+3247,Galway,IE,EU,53.272,-9.049,ppla,1914,120,1,1
+3294,Hong,DK,EU,55.512,11.290,ppl,1866,120,1,2
+3309,Formosa,TW,AS,24.000,121.000,country,1849,120,0,1
+3309,Formosa,TW,AS,24.000,121.000,country,1866,120,1,2
+3314,Hesse,DE,EU,50.550,9.000,civila,1854,120,1,2
+3317,Bavaria,DE,EU,49.000,11.500,civila,1854,120,1,2
+3317,Bavaria,DE,EU,49.000,11.500,civila,1856,116,0,1
+3324,San,US,NA,32.715,-117.157,ppl,1890,118,0,1
+3328,Province Of Mysore,IN,AS,13.500,76.000,civila,1874,120,0,1
+3366,Saint Thomas,BB,NA,13.183,-59.583,civila,1863,120,0,2
+3417,Shanghai,CN,AS,31.233,121.467,civila,1888,120,0,1
+3449,Montana,US,NA,47.000,-109.751,civila,1847,120,0,1
+3449,Montana,US,NA,47.000,-109.751,civila,1848,120,0,1
+3530,Salem,IL,AS,31.769,35.216,ppla,1857,108,0,1
+3530,Salem,IL,AS,31.769,35.216,ppla,1874,120,0,1
+3756,Colorado,US,NA,39.000,-105.501,civila,1891,118,0,1
+3756,Colorado,US,NA,39.000,-105.501,civila,1898,118,0,1
+3999,Adams,US,NA,42.624,-73.118,ppl,1881,120,1,1
+4181,East,NP,AS,27.240,87.148,civila,1855,120,1,2
+4185,Ma,US,NA,42.366,-71.108,civila,1833,120,0,1
+4261,M.B.,CA,NA,55.000,-97.000,civila,1913,120,0,1
+4276,Auckland,NZ,OC,-36.850,174.783,civila,1862,120,1,1
+4315,Odessa,UA,EU,46.477,30.733,ppla,1874,120,0,1
+4475,Darmstadt,DE,EU,49.871,8.649,ppl,1854,120,1,4
+4574,Turin,IT,EU,45.070,7.687,ppla,1850,120,1,2
+4574,Turin,IT,EU,45.070,7.687,ppla,1854,120,1,2
+4574,Turin,IT,EU,45.070,7.687,ppla,1881,120,0,1
+4575,Finland,FI,EU,64.000,26.000,country,1870,120,0,1
+4575,Finland,FI,EU,64.000,26.000,country,1893,118,0,3
+4600,Bangkok,TH,AS,13.754,100.501,pplc,1875,120,0,1
+4605,Alabama,US,NA,32.750,-86.750,civila,1862,118,0,1
+4715,Lombardy,IT,EU,45.667,9.500,civila,1850,120,0,4
+4715,Lombardy,IT,EU,45.667,9.500,civila,1850,120,1,4
+4726,Massachusetts,US,NA,42.366,-71.108,civila,1854,120,1,2
+4763,Surat,IN,AS,20.949,72.898,ppl,1814,120,0,1
+4915,Aurangabad,IN,AS,19.883,75.333,ppl,1857,108,0,1
+4956,Hi,DE,EU,52.127,9.965,civil,1905,120,0,1
+5292,Man,GB,EU,53.481,-2.237,ppl,1868,120,0,2
+5542,Oodeypore,IN,AS,24.571,73.692,ppl,1869,106,0,1
+5575,Poland,PL,EU,52.000,20.000,country,1850,120,0,4
+5575,Poland,PL,EU,52.000,20.000,country,1850,120,1,2
+5675,Bremen,DE,EU,53.083,8.833,civila,1876,120,0,1
+5868,Elgin,US,NA,42.037,-88.281,ppl,1900,118,0,2
+5879,Cuddapah,IN,AS,14.478,78.824,ppl,1874,120,0,1
+6165,Bijnor,IN,AS,29.135,78.269,ppl,1883,120,0,1
+6681,Damascus,SY,AS,33.510,36.291,pplc,1824,111,0,1
+6700,Petersburg,RU,EU,59.939,30.314,ppla,1836,120,1,2
+6700,Petersburg,RU,EU,59.939,30.314,ppla,1874,120,0,1
+6704,Hurst,US,NA,32.823,-97.171,ppl,1835,120,0,1
+6704,Hurst,US,NA,32.823,-97.171,ppl,1839,120,1,1
+6704,Hurst,US,NA,32.823,-97.171,ppl,1889,120,0,1
+6704,Hurst,US,NA,32.823,-97.171,ppl,1891,120,0,1
+6704,Hurst,US,NA,32.823,-97.171,ppl,1892,120,0,1
+6713,Uganda,UG,AF,1.250,32.500,country,1913,120,0,1
+6713,Uganda,UG,AF,1.250,32.500,country,1916,120,0,1
+6904,Wye,GB,EU,51.182,0.937,ppl,1863,120,0,1
+6904,Wye,GB,EU,51.182,0.937,ppl,1864,120,1,1
+6904,Wye,GB,EU,51.182,0.937,ppl,1908,120,1,1
+6905,Kent,GB,EU,51.167,0.667,civil,1840,120,0,1
+6905,Kent,GB,EU,51.167,0.667,civil,1854,120,1,2
+6905,Kent,GB,EU,51.167,0.667,civil,1863,120,0,3
+6905,Kent,GB,EU,51.167,0.667,civil,1868,120,1,1
+6905,Kent,GB,EU,51.167,0.667,civil,1873,120,0,1
+6905,Kent,GB,EU,51.167,0.667,civil,1880,118,0,1
+6905,Kent,GB,EU,51.167,0.667,civil,1894,120,1,1
+7045,Salford,GB,EU,53.488,-2.290,ppl,1855,120,1,2
+7058,Japan,JP,AS,35.685,139.753,country,1906,120,0,1
+7058,Japan,JP,AS,35.685,139.753,country,1911,120,0,1
+7058,Japan,JP,AS,35.685,139.753,country,1913,120,0,1
+7058,Japan,JP,AS,35.685,139.753,country,1916,120,0,1
+7060,Kano,NG,AF,11.500,8.500,civila,1865,120,0,1
+7092,Oporto,PT,EU,41.150,-8.611,ppla,1836,120,1,2
+7094,Riga,LV,EU,56.946,24.106,pplc,1859,120,0,2
+7098,Clyde,US,NA,41.304,-82.975,ppl,1895,116,1,1
+7116,Pennsylvania,US,NA,40.272,-76.906,civila,1879,118,0,1
+7131,Alexandria,EG,AF,31.216,29.955,ppla,1824,111,0,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1880,120,0,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1906,120,0,1
+7154,Aden,YE,AS,12.779,45.037,ppla,1907,120,1,1
+7231,Cherbourg,FR,EU,49.640,-1.616,ppl,1881,120,1,1
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1885,118,0,3
+7286,Porto Rico,PR,NA,18.248,-66.500,civil,1859,120,0,2
+7377,Isle De France,MU,AF,-20.300,57.583,country,1911,120,0,1
+7541,Connecticut,US,NA,41.667,-72.666,civila,1854,120,1,2
+7762,Lin,GB,EU,53.167,-0.250,civil,1881,118,0,1
+8026,Baden,CH,EU,47.473,8.306,ppl,1868,120,0,1
+8040,Ca,US,NA,37.250,-119.751,civila,1898,118,0,1
+8134,Fra,DE,EU,50.116,8.684,ppl,1856,116,0,1
+8147,Saxony,DE,EU,51.000,13.250,civila,1856,116,0,1
+8147,Saxony,DE,EU,51.000,13.250,civila,1868,120,0,1
+8275,Vinci,IT,EU,43.779,10.922,ppl,1889,118,0,1
+8300,Mi,US,NA,44.250,-85.500,civila,1856,120,1,2
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1894,116,0,2
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1896,116,1,1
+8609,Brunswick,AU,OC,-37.767,144.967,ppl,1897,116,1,1
+8650,Hoo,GB,EU,51.418,0.565,ppl,1913,120,1,1
+8650,Hoo,GB,EU,51.418,0.565,ppl,1914,120,1,1
+8687,Bal,TR,AS,37.887,41.132,ppla,1881,120,1,1
+8726,Que,MX,NA,21.000,-99.917,civila,1898,118,0,1
+8833,Uni,RU,EU,57.751,51.491,ppl,1873,120,0,2
+9154,Or,US,NA,44.000,-120.501,civila,1862,120,1,1
+9239,Li,NO,EU,60.305,5.128,ppl,1885,120,1,1
+9429,Catania,IT,EU,37.502,15.087,ppl,1838,120,1,1
+9449,Venetia,IT,EU,45.500,11.750,civila,1867,120,0,1
+9479,Cadiz,PH,AS,10.947,123.288,ppl,1865,120,0,6
+9893,Worcester,US,NA,42.263,-71.802,ppl,1872,106,0,1
+9954,N. B,CA,NA,46.500,-65.999,civila,1888,116,1,1
+10127,Victoria,CA,NA,48.433,-123.369,ppla,1900,116,1,1
+10262,Barranquilla,CO,SA,10.969,-74.781,ppla,1896,120,0,1
+10323,Solomons,US,NA,38.318,-76.454,ppl,1897,120,0,1
+10353,Vancouver,CA,NA,49.250,-123.119,ppl,1893,118,0,1
+10452,Nassau,BS,NA,25.058,-77.343,pplc,1838,120,1,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1885,118,0,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1888,118,0,1
+10576,Halifax,CA,NA,44.645,-63.572,ppla,1890,116,1,1
+10666,Monte,PT,EU,32.667,-16.900,ppl,1872,106,0,1
+10878,N. S,CA,NA,45.000,-62.999,civila,1888,118,0,1
+10998,N.S.,CA,NA,45.000,-62.999,civila,1885,118,0,1
+11006,Ont.,CA,NA,49.250,-84.500,civila,1898,118,0,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1885,118,0,2
+11012,Ont,CA,NA,49.250,-84.500,civila,1889,118,1,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1892,118,0,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1894,118,0,1
+11012,Ont,CA,NA,49.250,-84.500,civila,1898,118,0,4
+11016,N.B.,CA,NA,46.500,-65.999,civila,1874,120,0,1
+11016,N.B.,CA,NA,46.500,-65.999,civila,1885,118,0,1
+11023,N.S,CA,NA,45.000,-62.999,civila,1888,116,1,1
+11057,Kast,FR,EU,48.157,-4.139,ppl,1853,120,1,36
+11087,New York City,US,NA,40.714,-74.006,ppl,1854,120,1,2
+11124,Broadway,US,NA,40.732,-75.052,ppl,1854,120,1,2
+11127,N. Y.,US,NA,43.000,-75.500,civila,1888,118,0,1
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1885,118,0,1
+11592,N.B,CA,NA,46.500,-65.999,civila,1885,118,0,1
+11592,N.B,CA,NA,46.500,-65.999,civila,1898,118,0,1
+11631,Niagara Falls,CA,NA,43.100,-79.066,ppl,1888,116,1,1
+11647,Calgary,CA,NA,51.050,-114.085,ppl,1890,116,1,1
+11659,Pembroke,BM,NA,32.299,-64.793,civila,1863,120,0,1
+11830,Aylesford,GB,EU,51.304,0.479,ppl,1862,120,0,1
+11830,Aylesford,GB,EU,51.304,0.479,ppl,1863,120,0,1
+11830,Aylesford,GB,EU,51.304,0.479,ppl,1869,120,1,1
+11830,Aylesford,GB,EU,51.304,0.479,ppl,1871,120,0,1
+11830,Aylesford,GB,EU,51.304,0.479,ppl,1887,120,0,1
+11846,Hants,GB,EU,51.000,-1.250,civil,1853,120,1,2
+11934,Co.,US,NA,39.000,-105.501,civila,1881,120,1,2
+11934,Co.,US,NA,39.000,-105.501,civila,1888,120,1,1
+11934,Co.,US,NA,39.000,-105.501,civila,1901,118,0,1
+11934,Co.,US,NA,39.000,-105.501,civila,1910,118,0,1
+12076,Fontainebleau,FR,EU,48.400,2.700,ppl,1911,120,0,1
+12147,Moncton,CA,NA,46.116,-64.802,ppl,1885,118,0,1
+12440,Yukon,CA,NA,63.000,-135.004,civila,1908,120,0,1
+12566,Tunbridge Wells,GB,EU,51.132,0.263,ppl,1854,120,1,2
+12566,Tunbridge Wells,GB,EU,51.132,0.263,ppl,1888,120,0,1
+12661,Mombasa,KE,AF,-4.055,39.664,ppla,1903,120,0,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1833,120,0,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1863,120,0,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1863,120,1,1
+12789,County Of Kent,GB,EU,51.167,0.667,civil,1911,120,0,1
+13014,York,US,NA,39.963,-76.728,ppl,1850,120,0,2
+13126,Newport,GB,EU,50.701,-1.291,ppl,1881,120,1,1
+13401,Charlton,US,NA,42.136,-71.970,ppl,1862,120,1,1
+13533,Loire,FR,EU,45.472,4.433,civil,1854,120,1,2
+13619,Modena,IT,EU,44.648,10.925,ppl,1850,120,0,4
+13619,Modena,IT,EU,44.648,10.925,ppl,1850,120,1,2
+13639,Surrey,CA,NA,49.106,-122.825,ppl,1863,120,0,2
+13724,Stornoway,GB,EU,58.209,-6.386,ppl,1914,120,1,1
+13825,Carmarthen,GB,EU,51.856,-4.305,ppl,1814,120,0,1
+13849,Georgiana,US,NA,31.637,-86.742,ppl,1813,120,0,1
+13865,Granada,GD,NA,12.117,-61.667,country,1856,120,1,2
+13865,Granada,GD,NA,12.117,-61.667,country,1858,120,0,2
+13879,Massowah,ER,AF,15.608,39.475,ppla,1894,120,0,2
+14006,Dresden,DE,EU,51.051,13.738,ppla,1856,120,0,2
+14006,Dresden,DE,EU,51.051,13.738,ppla,1868,120,0,1
+14006,Dresden,DE,EU,51.051,13.738,ppla,1872,106,0,26
+14289,Sorel,CA,NA,46.033,-73.116,ppl,1863,118,0,1
+14728,Pembury,GB,EU,51.143,0.322,ppl,1914,120,1,1
+14926,Grums,SE,EU,59.347,13.109,ppl,1889,106,0,1
+15061,Otavi,NA,AF,-19.650,17.333,ppl,1889,106,0,6
+15061,Otavi,NA,AF,-19.650,17.333,ppl,1913,120,0,2
+15068,Omaruru,NA,AF,-21.433,15.933,ppl,1913,120,0,1
+15074,Grootfontein,NA,AF,-19.567,18.117,ppl,1913,120,0,1
+15239,Zambezi,MZ,AF,-17.000,37.000,civila,1861,108,0,1
+15464,Bende,NG,AF,5.557,7.637,ppl,1910,120,0,1
+15511,St. Clement,JE,EU,49.166,-2.077,civila,1853,120,0,2
+15511,St. Clement,JE,EU,49.166,-2.077,civila,1862,120,0,1
+15511,St. Clement,JE,EU,49.166,-2.077,civila,1865,120,1,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1818,120,0,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1844,120,0,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1862,120,0,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1862,120,1,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1881,120,0,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1883,120,0,1
+15516,All Saints,AG,NA,17.067,-61.793,ppl,1885,120,0,1
+15517,St. Agnes,GB,EU,49.891,-6.344,ppl,1881,120,1,1
+15567,Pierre,US,NA,44.368,-100.351,ppla,1842,118,0,1
+15883,Ville,FR,EU,48.121,4.790,ppl,1857,120,1,2
+15944,Bon,DE,EU,50.734,7.095,ppl,1895,120,0,1
+16065,Folkestone,GB,EU,51.083,1.183,ppl,1862,120,1,1
+16436,Bourne,US,NA,41.741,-70.599,ppl,1833,120,0,1
+16451,Nyborg,DK,EU,55.313,10.790,ppl,1836,120,1,2
+16516,Ancona,IT,EU,43.598,13.510,ppla,1850,120,0,2
+16516,Ancona,IT,EU,43.598,13.510,ppla,1850,120,1,2
+16516,Ancona,IT,EU,43.598,13.510,ppla,1867,120,0,1
+16516,Ancona,IT,EU,43.598,13.510,ppla,1873,120,0,1
+16788,Algeria,DZ,AF,36.753,3.042,pplc,1874,118,0,1
+16988,Canaan,US,NA,42.027,-73.329,ppl,1857,106,0,1
+17132,Mali,ML,AF,18.000,-2.000,country,1824,111,0,1
+17428,Tralee,IE,EU,52.270,-9.703,ppl,1914,120,1,1
+17595,Lancaster,US,NA,40.038,-76.306,ppl,1863,120,0,1
+17724,Palermo,IT,EU,38.116,13.360,ppla,1838,120,1,1
+17760,Brescia,IT,EU,45.525,10.227,ppl,1850,120,0,2
+17760,Brescia,IT,EU,45.525,10.227,ppl,1850,120,1,2
+18157,Ardrossan,GB,EU,55.650,-4.807,ppl,1881,120,1,1
+18262,Luxemburg,LU,EU,49.750,6.167,country,1906,120,0,2
+18331,Chu,KZ,AS,43.598,73.761,ppl,1881,118,0,1
+18755,Baga,ES,EU,42.253,1.861,ppl,1885,118,0,2
+19319,Chislehurst,GB,EU,51.417,0.069,ppl,1862,120,1,1
+19625,Kerbela,IQ,AS,32.616,44.025,ppla,1885,118,0,2
+19731,La Guaira,VE,SA,10.599,-66.935,ppla,1891,120,0,2
+20013,Faversham,GB,EU,51.315,0.889,ppl,1839,120,0,1
+20013,Faversham,GB,EU,51.315,0.889,ppl,1839,120,1,1
+20013,Faversham,GB,EU,51.315,0.889,ppl,1845,120,0,1
+20013,Faversham,GB,EU,51.315,0.889,ppl,1862,120,1,3
+20338,Farnborough,GB,EU,51.359,0.075,ppl,1862,120,1,1
+20368,Cremona,IT,EU,45.136,10.028,ppl,1850,120,1,2
+20368,Cremona,IT,EU,45.136,10.028,ppl,1911,120,0,1
+20370,Perugia,IT,EU,43.112,12.389,ppla,1850,120,0,6
+20370,Perugia,IT,EU,43.112,12.389,ppla,1850,120,1,6
+20641,Tongo,TO,OC,-20.000,-175.000,country,1902,120,0,1
+21070,Div,CI,AF,5.837,-5.357,ppla,1833,120,1,1
+21125,Albany,US,NA,42.653,-73.756,ppla,1888,118,0,1
+21207,Mani,CO,SA,4.817,-72.289,ppl,1893,116,1,1
+21390,Ashford,GB,EU,51.146,0.873,ppl,1877,120,0,1
+21390,Ashford,GB,EU,51.146,0.873,ppl,1901,120,0,3
+21450,Fairfield,US,NA,41.141,-73.264,ppl,1862,120,1,1
+21450,Fairfield,US,NA,41.141,-73.264,ppl,1865,120,1,1
+21450,Fairfield,US,NA,41.141,-73.264,ppl,1885,120,1,1
+21450,Fairfield,US,NA,41.141,-73.264,ppl,1911,120,0,1
+21505,Accrington,GB,EU,53.754,-2.359,ppl,1913,120,0,1
+21555,Majunga,MG,AF,-15.717,46.317,ppla,1877,120,0,1
+21844,Bergamo,IT,EU,45.698,9.669,ppl,1850,120,1,2
+22304,Cranbrook,GB,EU,51.097,0.536,ppl,1857,120,1,2
+22304,Cranbrook,GB,EU,51.097,0.536,ppl,1864,120,0,1
+22465,New York,US,NA,43.000,-75.500,civila,1836,120,1,2
+22465,New York,US,NA,43.000,-75.500,civila,1847,120,0,1
+22465,New York,US,NA,43.000,-75.500,civila,1850,120,1,2
+22465,New York,US,NA,43.000,-75.500,civila,1854,120,1,8
+22465,New York,US,NA,43.000,-75.500,civila,1874,120,0,1
+22465,New York,US,NA,43.000,-75.500,civila,1889,120,0,1
+22721,Derby,GB,EU,52.923,-1.477,ppl,1872,106,0,1
+22952,Vitre,FR,EU,48.118,-1.206,ppl,1858,120,0,2
+22964,Arnheim,NL,EU,51.980,5.911,ppla,1854,120,0,2
+23024,Sylvester,US,NA,31.531,-83.835,ppl,1898,118,0,1
+23070,Eccles,GB,EU,53.483,-2.333,ppl,1862,120,0,3
+23070,Eccles,GB,EU,53.483,-2.333,ppl,1881,120,1,1
+23070,Eccles,GB,EU,53.483,-2.333,ppl,1887,120,0,1
+23131,Cameroon,CM,AF,6.000,12.500,country,1842,120,0,1
+23188,Port Louis,MU,AF,-20.167,57.525,civila,1849,120,0,2
+23257,Denton,GB,EU,53.457,-2.118,ppl,1837,120,1,1
+23257,Denton,GB,EU,53.457,-2.118,ppl,1846,120,0,1
+23257,Denton,GB,EU,53.457,-2.118,ppl,1862,120,1,2
+23439,Norton,US,NA,41.967,-71.187,ppl,1837,120,1,1
+23439,Norton,US,NA,41.967,-71.187,ppl,1842,120,0,1
+23484,Bootle,GB,EU,53.467,-3.017,ppl,1900,118,0,1
+23621,Sevres,FR,EU,48.823,2.218,ppl,1872,106,0,21
+23621,Sevres,FR,EU,48.823,2.218,ppl,1883,120,0,1
+23841,Matlock,GB,EU,53.138,-1.556,ppl,1877,106,0,1
+24410,Thurston,US,NA,39.840,-82.546,ppl,1877,106,0,1
+24585,Forli,IT,EU,44.224,12.053,ppl,1850,120,1,2
+24641,Carrara,IT,EU,44.078,10.100,ppl,1850,120,0,2
+25033,Kumasi,GH,AF,6.688,-1.624,ppla,1890,120,1,1
+25360,Berbera,SO,AF,10.440,45.014,ppl,1907,120,0,1
+25922,Bridport,GB,EU,50.734,-2.758,ppl,1862,120,1,1
+26049,Swakopmund,NA,AF,-22.683,14.533,ppla,1913,120,0,1
+26339,Norton,ZW,AF,-17.883,30.700,ppl,1838,120,0,1
+26477,Azores,PT,EU,38.500,-28.000,civila,1867,120,0,1
+26560,Usakos,NA,AF,-22.000,15.600,ppl,1913,120,0,1
+26596,New Romney,GB,EU,50.986,0.941,ppl,1812,120,0,1
+26596,New Romney,GB,EU,50.986,0.941,ppl,1911,120,0,1
+26775,Barham,GB,EU,51.206,1.157,ppl,1892,120,0,1
+26856,Edenbridge,GB,EU,51.192,0.067,ppl,1844,120,0,1
+27239,Gokak,IN,AS,16.169,74.824,ppl,1874,120,0,1
+27272,Preston,GB,EU,53.767,-2.717,ppl,1839,120,1,1
+27318,Kelat,PK,AS,29.023,66.592,ppl,1889,120,0,1
+27355,Ile,US,NA,31.117,-97.728,ppl,1866,118,0,1
+27707,Jericho,PS,AS,31.867,35.450,ppla,1881,118,0,1
+28044,Lac,TD,AF,13.500,14.500,civila,1889,120,0,1
+28044,Lac,TD,AF,13.500,14.500,civila,1890,120,0,1
+28044,Lac,TD,AF,13.500,14.500,civila,1895,120,1,1
+28061,Fawkham,GB,EU,51.363,0.280,ppl,1831,120,0,1
+28061,Fawkham,GB,EU,51.363,0.280,ppl,1862,120,1,1
+28949,Niu,US,NA,43.000,-75.500,civila,1883,120,0,1
+29762,Lowes,US,NA,36.886,-88.774,ppl,1881,120,1,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1860,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1862,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1868,120,1,2
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1872,120,0,2
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1880,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1885,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1885,120,1,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1889,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1894,120,0,1
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1898,120,0,3
+29981,Tenterden,GB,EU,51.068,0.688,ppl,1911,120,0,1
+30058,Farnborough,GB,EU,51.533,-1.367,ppl,1868,120,0,1
+30549,Santa Martha,MX,NA,22.343,-98.706,ppl,1839,120,0,1
+31298,Brewood,GB,EU,52.677,-2.174,ppl,1862,120,1,1
+31589,Cranbrook,CA,NA,49.500,-115.769,ppl,1862,120,1,1
+31589,Cranbrook,CA,NA,49.500,-115.769,ppl,1914,120,0,1
+31728,Dartford,GB,EU,51.444,0.220,ppl,1862,120,1,1
+31728,Dartford,GB,EU,51.444,0.220,ppl,1868,120,0,1
+31737,Botley,GB,EU,50.914,-1.270,ppl,1862,120,1,1
+31888,Shirley,GB,EU,52.411,-1.820,ppl,1861,120,0,1
+32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1837,120,1,1
+32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1839,120,1,1
+32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1842,120,0,1
+32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1868,120,0,1
+32365,Hawkhurst,GB,EU,51.048,0.511,ppl,1914,120,0,1
+33887,Tierce,FR,EU,47.616,-0.466,ppl,1878,120,0,1
+33887,Tierce,FR,EU,47.616,-0.466,ppl,1885,120,0,1
+33887,Tierce,FR,EU,47.616,-0.466,ppl,1888,120,0,1
+33887,Tierce,FR,EU,47.616,-0.466,ppl,1891,120,0,1
+36050,Saint Paul,AG,NA,17.033,-61.767,civila,1863,120,0,1
+36543,Tay,EE,EU,58.381,26.725,ppla,1855,120,0,4
+38529,Yolo,US,NA,38.732,-121.808,ppl,1895,120,1,1
+38735,Marden,GB,EU,51.175,0.489,ppl,1833,120,0,1
+38735,Marden,GB,EU,51.175,0.489,ppl,1837,120,1,1
+38735,Marden,GB,EU,51.175,0.489,ppl,1839,120,1,1
+38765,West Coas,RO,EU,47.540,23.586,ppl,1899,118,0,1
+40499,Berne,CH,EU,47.000,7.583,civila,1854,120,1,4
+41606,Vita,IN,AS,17.273,74.538,ppl,1898,120,0,1
+42624,Mont,US,NA,47.000,-109.751,civila,1888,118,0,1
+44526,Boughton,GB,EU,53.200,-0.983,ppl,1846,120,0,2
+44526,Boughton,GB,EU,53.200,-0.983,ppl,1865,120,1,1
+44526,Boughton,GB,EU,53.200,-0.983,ppl,1908,120,1,4
+46255,Ist,TR,AS,41.014,28.950,ppla,1881,118,0,1
+46608,Toul,FR,EU,48.683,5.900,ppl,1821,120,1,1
+47257,Il,US,NA,40.000,-89.250,civila,1865,118,1,2
+47257,Il,US,NA,40.000,-89.250,civila,1879,118,1,1
+47257,Il,US,NA,40.000,-89.250,civila,1885,118,0,1
+48236,City Of Seattle,US,NA,47.606,-122.332,ppl,1895,118,0,1
+49156,Eastry,GB,EU,51.246,1.308,ppl,1835,120,0,1
+49156,Eastry,GB,EU,51.246,1.308,ppl,1839,120,1,1
+49156,Eastry,GB,EU,51.246,1.308,ppl,1846,120,0,1
+49156,Eastry,GB,EU,51.246,1.308,ppl,1853,120,0,2
+49156,Eastry,GB,EU,51.246,1.308,ppl,1862,120,1,1
+49156,Eastry,GB,EU,51.246,1.308,ppl,1863,120,0,1
+51281,Que.,CA,NA,52.000,-71.999,civila,1897,116,1,1
+51615,Stone,GB,EU,51.450,0.265,ppl,1884,120,0,1
+51615,Stone,GB,EU,51.450,0.265,ppl,1885,120,0,1
+51615,Stone,GB,EU,51.450,0.265,ppl,1911,120,0,1
+54992,Waltham,GB,EU,53.517,-0.100,ppl,1900,118,0,1
+55156,Bu,FR,EU,48.797,1.497,ppl,1893,118,0,1
+55320,Beckley,US,NA,37.778,-81.188,ppl,1860,120,0,2
+55320,Beckley,US,NA,37.778,-81.188,ppl,1868,120,1,1
+57745,Al,US,NA,32.750,-86.750,civila,1903,120,0,1
+58527,Barnham,GB,EU,50.831,-0.638,ppl,1868,120,1,1
+62531,Ville,FR,EU,48.343,7.306,ppl,1838,120,0,1
+62531,Ville,FR,EU,48.343,7.306,ppl,1913,120,1,1
+62546,Ca.,US,NA,37.250,-119.751,civila,1898,118,0,3
+62970,Sti,DO,NA,19.452,-70.697,ppla,1855,120,1,2
+64074,Bata,GQ,AF,1.864,9.766,ppla,1916,120,0,2
+67148,South,BJ,AF,6.667,2.250,civila,1862,120,0,1
+72997,Sox,CO,SA,5.714,-72.934,ppl,1854,120,1,2
+74147,Ne,US,NA,41.500,-99.751,civila,1819,120,1,1
+76213,East Kent,GB,EU,51.167,0.667,civil,1873,120,0,2
+76213,East Kent,GB,EU,51.167,0.667,civil,1908,120,0,1
+76213,East Kent,GB,EU,51.167,0.667,civil,1908,120,1,1
+78023,Arabie,YE,AS,15.500,47.500,country,1833,111,0,1
+81048,Ne.,US,NA,41.500,-99.751,civila,1882,118,0,1
+86311,Wa,US,NA,38.895,-77.036,pplc,1883,120,1,1
+91304,Sba,US,NA,34.421,-119.698,ppl,1907,120,0,1
+98991,Pavia,IT,EU,45.184,9.161,ppl,1850,120,0,2
+98991,Pavia,IT,EU,45.184,9.161,ppl,1850,120,1,2
+104145,Ill,US,NA,40.000,-89.250,civila,1853,118,0,1
+106072,Lyman,US,NA,34.948,-82.127,ppl,1898,119,0,2
+107325,Cati,ES,EU,40.472,0.023,ppl,1900,118,0,1
+107350,Ille,FR,EU,42.671,2.622,ppl,1853,118,0,1
+108031,Saint Mary'S,US,NA,40.542,-84.389,ppl,1863,120,1,1
+108545,Wingham,CA,NA,43.888,-81.311,ppl,1868,120,0,1
+109102,Buckland,US,NA,42.592,-72.792,ppl,1908,120,1,1
+111545,Gant,BE,EU,51.050,3.717,ppl,1900,118,0,1
+114396,Bly,IE,EU,54.225,-9.991,ppl,1891,118,0,1
+116012,St. Kilda,AU,OC,-37.868,144.981,ppl,1856,120,0,2
+118377,Blackville,US,NA,33.358,-81.271,ppl,1883,118,0,1
+122051,Ore,US,NA,44.000,-120.501,civila,1902,120,0,1
+122571,Cliffe,GB,EU,51.462,0.498,ppl,1862,120,1,1
+124310,P.E,CA,NA,46.500,-62.999,civila,1885,118,0,1
+128518,Bodiam,GB,EU,51.006,0.538,ppl,1845,120,0,1
+128518,Bodiam,GB,EU,51.006,0.538,ppl,1868,120,1,1
+128518,Bodiam,GB,EU,51.006,0.538,ppl,1911,120,0,1
+129680,Bood,PH,AS,9.745,123.828,ppl,1885,118,0,1
+130313,Kingwood,US,NA,39.472,-79.683,ppl,1858,120,0,2
+130677,Genevra,CH,EU,46.167,6.167,civila,1867,120,0,1
+131892,Milton,US,NA,42.250,-71.066,ppl,1839,120,1,1
+134140,Canara,RO,EU,44.267,28.567,ppl,1874,120,0,1
+134284,Gillingham,GB,EU,51.389,0.549,ppl,1862,120,1,1
+134468,Herne,DE,EU,51.708,7.143,ppl,1839,120,1,1
+138797,Lydd,GB,EU,50.952,0.907,ppl,1911,120,0,1
+141542,Northiam,GB,EU,50.994,0.600,ppl,1860,120,0,2
+141542,Northiam,GB,EU,50.994,0.600,ppl,1868,120,1,1
+141542,Northiam,GB,EU,50.994,0.600,ppl,1911,120,0,1
+141586,Teynham,GB,EU,51.330,0.805,ppl,1833,120,1,1
+141586,Teynham,GB,EU,51.330,0.805,ppl,1865,120,1,1
+142004,Moreton,GB,EU,53.400,-3.117,ppl,1873,120,0,1
+144399,Columbia,US,NA,39.240,-76.839,ppl,1891,116,0,2
+149872,Lyminge,GB,EU,51.130,1.089,ppl,1837,120,1,1
+149872,Lyminge,GB,EU,51.130,1.089,ppl,1839,120,1,1
+150540,Oberammergau,DE,EU,47.598,11.067,ppl,1854,120,1,2
+151325,Tarbert,GB,EU,55.863,-5.416,ppl,1914,120,1,1
+156721,Butternut,US,NA,46.013,-90.490,ppl,1876,116,1,1
+163508,Halden,NO,EU,59.125,11.388,ppl,1837,120,1,1
+163508,Halden,NO,EU,59.125,11.388,ppl,1838,120,0,1
+163508,Halden,NO,EU,59.125,11.388,ppl,1839,120,1,1
+163508,Halden,NO,EU,59.125,11.388,ppl,1842,120,0,1
+163508,Halden,NO,EU,59.125,11.388,ppl,1868,120,1,1
+166635,Central Bridge,US,NA,42.711,-74.339,ppl,1898,118,0,1
+168460,Neya,RU,EU,58.297,43.868,ppl,1900,118,0,1
+171554,Halstead,GB,EU,51.328,0.133,ppl,1868,120,0,1
+186949,Seaham,GB,EU,54.839,-1.346,ppl,1881,120,1,1
+188114,Caso,ES,EU,43.183,-5.345,ppl,1869,120,0,1
+190622,Cities Of Germany,DE,EU,51.500,10.500,country,1856,120,0,2
+199309,Eccleston,GB,EU,53.853,-2.870,ppl,1881,120,1,1
+215879,Borna,DE,EU,50.857,12.880,ppl,1899,118,0,1
+218703,Strood,GB,EU,51.396,0.494,ppl,1914,120,1,1
+257137,Dublin,US,NA,40.099,-83.114,ppl,1854,120,1,4
+267125,North Kent,GB,EU,51.167,0.667,civil,1853,120,0,12
+275391,Cork Co,IE,EU,51.898,-8.471,ppl,1803,120,0,1
+281338,Annatto Bay,JM,NA,18.272,-76.765,ppl,1840,118,0,1
+289827,East Retford,GB,EU,53.322,-0.943,ppl,1863,120,0,1
+319272,Argovie,CH,EU,47.333,8.167,civila,1854,120,1,4
+326050,Sussex,US,NA,41.210,-74.608,ppl,1863,120,0,1
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1837,120,1,1
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1838,120,0,1
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1846,120,0,1
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1853,120,0,2
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1857,120,1,2
+353125,Dunkirk,GB,EU,51.292,0.979,ppl,1913,120,1,1
+370464,Blean,GB,EU,51.307,1.043,ppl,1853,120,0,6
+370464,Blean,GB,EU,51.307,1.043,ppl,1862,120,1,1
+370464,Blean,GB,EU,51.307,1.043,ppl,1865,120,1,1
+394635,And Provinces,US,NA,34.503,-82.650,ppl,1897,116,0,1
+398615,Broomfield,US,NA,39.921,-105.087,ppl,1862,120,1,1
+442607,Lenham,GB,EU,51.237,0.719,ppl,1837,120,1,1
+464508,County Or Kent,GB,EU,51.167,0.667,civil,1854,120,1,2
+480439,Elderton,US,NA,40.695,-79.341,ppl,1911,120,0,1
+503506,Headcorn,GB,EU,51.170,0.624,ppl,1837,120,1,1
+503506,Headcorn,GB,EU,51.170,0.624,ppl,1838,120,0,1
+503506,Headcorn,GB,EU,51.170,0.624,ppl,1839,120,1,1
+503506,Headcorn,GB,EU,51.170,0.624,ppl,1842,120,0,1
+523152,Westerham,GB,EU,51.266,0.069,ppl,1914,120,1,1
+528580,Brookland,US,NA,35.900,-90.582,ppl,1862,120,1,1
+528580,Brookland,US,NA,35.900,-90.582,ppl,1911,120,0,1
+528580,Brookland,US,NA,35.900,-90.582,ppl,1913,120,0,2
+539672,Berthoud,US,NA,40.308,-105.081,ppl,1890,110,0,1
+554683,Sindu,BF,AF,10.667,-5.167,ppl,1824,111,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1863,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1868,120,1,2
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1869,120,1,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1871,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1880,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1881,120,0,2
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1882,120,0,2
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1884,120,0,3
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1885,120,0,2
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1887,120,0,2
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1888,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1890,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1891,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1898,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1906,120,0,1
+556377,Appledore,GB,EU,51.050,-4.200,ppl,1911,120,0,2
+556391,Bollington,GB,EU,53.294,-2.110,ppl,1862,120,1,1
+556432,Dymchurch,GB,EU,51.025,0.994,ppl,1819,120,1,1
+556432,Dymchurch,GB,EU,51.025,0.994,ppl,1848,120,0,1
+560730,Calcutta,US,NA,40.673,-80.576,ppl,1836,120,1,2
+572473,East Molesey,GB,EU,51.399,-0.349,ppl,1863,120,0,1
+580621,St.,US,NA,44.501,-75.116,civil,1855,120,1,10
+580621,St.,US,NA,44.501,-75.116,civil,1864,120,1,1
+620772,East Tisbury,GB,EU,51.063,-2.081,ppl,1881,120,1,1
+622179,Westgate,US,NA,42.770,-91.996,ppl,1862,120,1,3
+638610,Casale,IT,EU,45.133,8.457,ppl,1850,120,1,2
+705654,City Of Aquilla,US,NA,31.852,-97.218,ppl,1849,119,0,1
+714482,Dunbar,US,NA,40.668,-96.030,ppl,1887,118,0,1
+823733,Eaton Socon,GB,EU,52.218,-0.289,ppl,1862,120,0,1
+827007,Warden Parish,US,NA,46.968,-119.040,ppl,1833,120,0,1
+843107,Parish Of Stone,GB,EU,51.450,0.265,ppl,1895,120,0,1
+847924,Bredbury,GB,EU,53.417,-2.117,ppl,1862,120,1,1
+848219,Parish Of Tenterden,GB,EU,51.068,0.688,ppl,1835,120,0,1
+851761,East Sutton,GB,EU,51.350,-0.200,ppl,1908,120,1,1
+856793,Cuxton,GB,EU,51.374,0.457,ppl,1914,120,1,1
+858393,Wittering,GB,EU,52.610,-0.442,ppl,1853,120,1,2
+858393,Wittering,GB,EU,52.610,-0.442,ppl,1868,120,1,1
+860479,Folkestone Parish,GB,EU,51.083,1.183,ppl,1853,120,0,2
+860479,Folkestone Parish,GB,EU,51.083,1.183,ppl,1862,120,1,1
+871260,East Wittering,GB,EU,50.770,-0.874,ppl,1881,120,1,1
+874464,Chartham,GB,EU,51.256,1.018,ppl,1845,120,0,1
+874464,Chartham,GB,EU,51.256,1.018,ppl,1857,120,1,2
+881470,East Peckham,GB,EU,51.212,0.386,ppl,1908,120,1,1
+927210,South Stoneham,US,NA,42.480,-71.100,ppl,1883,120,0,1
+952776,High Halstow,GB,EU,51.449,0.561,ppl,1913,120,1,1
+965311,Licata,IT,EU,37.107,13.946,ppl,1838,120,1,1
+1003723,Folkestone Borough,GB,EU,51.083,1.183,ppl,1862,120,1,1
+1022662,East Ruston,US,NA,32.523,-92.638,ppl,1881,120,1,1
+1074958,Ashford District,GB,EU,51.146,0.873,ppl,1888,120,0,2
+1098616,Mantova,IT,EU,45.160,10.798,ppl,1850,120,0,6
+1128951,Parishes Of Fairfield,US,NA,41.141,-73.264,ppl,1853,120,0,2
+1159694,Comity Ot Fife,US,NA,47.239,-122.357,ppl,1855,120,0,2
+1189144,Tenterden (Borough,GB,EU,51.068,0.688,ppl,1894,120,0,1
+1211099,Men,US,NA,45.500,-69.250,civila,1860,120,0,1
+1349264,Benito,GQ,AF,1.574,9.613,ppl,1871,120,0,1
+1349264,Benito,GQ,AF,1.574,9.613,ppl,1916,120,0,2
+1374375,Volta District,GH,AF,7.000,0.500,civila,1890,120,1,1
+1379319,V (Borough,MR,AF,17.631,-13.410,civila,1900,120,1,1
+1389163,Belgaum,IN,AS,16.333,74.750,civil,1874,120,0,2
+1546769,Nagina,IN,AS,29.444,78.435,ppl,1883,120,0,1
+1600871,Zacatlan,MX,NA,19.934,-97.961,ppl,1886,120,0,1
+1600872,Tetela,MX,NA,19.816,-97.808,ppl,1886,120,0,1
+1659873,Tsumeb,NA,AF,-19.233,17.717,ppl,1913,120,0,1
+1662082,Strood R.D.,GB,EU,51.396,0.494,ppl,1914,120,1,1
+1670584,Luangwa,ZM,AF,-15.617,30.417,ppl,1894,120,0,1
+1676734,Tenterden R.D.,GB,EU,51.068,0.688,ppl,1914,120,1,1
+1680153,Karibib,NA,AF,-21.933,15.833,ppl,1913,120,0,1
+1971005,Adlington U.D.,GB,EU,53.613,-2.607,ppl,1913,120,0,1
+2051898,Calabar Division,NG,AF,4.952,8.322,ppla,1906,120,0,1
+2092950,West Riverhead,US,NA,40.917,-72.662,ppl,1908,120,1,1
+2122763,Cranbrook R.D,CA,NA,49.500,-115.769,ppl,1914,120,0,1
+2138140,Ankpa District,NG,AF,7.371,7.625,ppl,1910,120,0,1
+2141653,Tonbridge R.D.,GB,EU,51.192,0.275,ppl,1913,120,0,1
+2178943,Arandis,NA,AF,-22.417,14.967,ppl,1913,120,0,1
+2179253,Angoche District,MZ,AF,-16.233,39.909,ppl,1913,120,0,2
+2192828,Sheppey R.D.,GB,EU,51.400,0.833,rgn,1914,120,1,1
+2227765,Rye R.D,US,NA,40.981,-73.684,ppl,1914,120,0,1
+2228240,Tenterden R.D,GB,EU,51.068,0.688,ppl,1914,120,0,1

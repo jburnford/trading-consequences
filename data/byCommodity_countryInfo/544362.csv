@@ -1,81 +1,110 @@
-loID,location,country,continent,lat,lon,feature,year,collection,count
-52,Africa,,,7.188,21.094,continent,1909,120,1
-52,Africa,,,7.188,21.094,continent,1910,120,1
-52,Africa,,,7.188,21.094,continent,1916,120,3
-61,Egypt,EG,AF,27.000,30.000,country,1909,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1910,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1911,120,2
-61,Egypt,EG,AF,27.000,30.000,country,1913,120,5
-61,Egypt,EG,AF,27.000,30.000,country,1916,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1909,120,2
-75,Ceylon,LK,AS,7.750,80.750,country,1910,120,3
-75,Ceylon,LK,AS,7.750,80.750,country,1911,120,1
-75,Ceylon,LK,AS,7.750,80.750,country,1913,120,5
-75,Ceylon,LK,AS,7.750,80.750,country,1916,120,4
-90,America,US,NA,39.760,-98.500,country,1909,120,2
-90,America,US,NA,39.760,-98.500,country,1910,120,2
-90,America,US,NA,39.760,-98.500,country,1911,120,2
-90,America,US,NA,39.760,-98.500,country,1913,120,5
-90,America,US,NA,39.760,-98.500,country,1916,120,5
-210,Us,US,NA,39.760,-98.500,country,1913,120,1
-313,Malay,PH,AS,11.883,121.950,civil,1914,120,1
-346,Canada,CA,NA,60.109,-113.643,country,1916,120,1
-347,United States,US,NA,39.760,-98.500,country,1909,120,2
-347,United States,US,NA,39.760,-98.500,country,1910,120,1
-347,United States,US,NA,39.760,-98.500,country,1911,120,2
-347,United States,US,NA,39.760,-98.500,country,1913,120,4
-347,United States,US,NA,39.760,-98.500,country,1916,120,3
-373,Australia,AU,OC,-25.000,135.000,country,1908,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1911,120,2
-373,Australia,AU,OC,-25.000,135.000,country,1913,120,6
-373,Australia,AU,OC,-25.000,135.000,country,1916,120,5
-380,Germany,DE,EU,51.500,10.500,country,1910,120,2
-380,Germany,DE,EU,51.500,10.500,country,1913,120,6
-380,Germany,DE,EU,51.500,10.500,country,1914,120,1
-380,Germany,DE,EU,51.500,10.500,country,1916,120,1
-476,Russia,RU,EU,60.000,100.000,country,1910,120,1
-476,Russia,RU,EU,60.000,100.000,country,1911,120,3
-476,Russia,RU,EU,60.000,100.000,country,1913,120,1
-476,Russia,RU,EU,60.000,100.000,country,1914,120,2
-476,Russia,RU,EU,60.000,100.000,country,1916,120,2
-521,South Africa,ZA,AF,-29.000,24.000,country,1908,120,3
-521,South Africa,ZA,AF,-29.000,24.000,country,1909,120,5
-521,South Africa,ZA,AF,-29.000,24.000,country,1910,120,8
-521,South Africa,ZA,AF,-29.000,24.000,country,1911,120,10
-521,South Africa,ZA,AF,-29.000,24.000,country,1913,120,19
-521,South Africa,ZA,AF,-29.000,24.000,country,1914,120,3
-521,South Africa,ZA,AF,-29.000,24.000,country,1916,120,10
-655,British Guiana,GY,SA,5.000,-59.000,country,1909,120,2
-655,British Guiana,GY,SA,5.000,-59.000,country,1910,120,2
-655,British Guiana,GY,SA,5.000,-59.000,country,1911,120,2
-655,British Guiana,GY,SA,5.000,-59.000,country,1913,120,4
-655,British Guiana,GY,SA,5.000,-59.000,country,1916,120,3
-687,Guiana,GY,SA,5.000,-59.000,country,1910,120,1
-687,Guiana,GY,SA,5.000,-59.000,country,1911,120,1
-687,Guiana,GY,SA,5.000,-59.000,country,1913,120,2
-687,Guiana,GY,SA,5.000,-59.000,country,1914,120,1
-687,Guiana,GY,SA,5.000,-59.000,country,1916,120,2
-921,Sudan,SD,AF,16.000,30.000,country,1916,120,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1908,120,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1909,120,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1910,120,3
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1911,120,2
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,4
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1914,120,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1916,120,3
-1792,West India,IN,AS,22.000,79.000,country,1908,120,1
-1792,West India,IN,AS,22.000,79.000,country,1909,120,1
-1792,West India,IN,AS,22.000,79.000,country,1910,120,1
-1792,West India,IN,AS,22.000,79.000,country,1911,120,3
-1792,West India,IN,AS,22.000,79.000,country,1913,120,6
-1792,West India,IN,AS,22.000,79.000,country,1914,120,1
-1792,West India,IN,AS,22.000,79.000,country,1916,120,5
-2076,Zealand,DK,EU,55.417,11.833,civila,1913,120,2
-2076,Zealand,DK,EU,55.417,11.833,civila,1916,120,2
-2152,Bahamas,BS,NA,25.041,-77.371,country,1908,120,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1909,120,2
-2152,Bahamas,BS,NA,25.041,-77.371,country,1910,120,3
-2152,Bahamas,BS,NA,25.041,-77.371,country,1911,120,3
-2152,Bahamas,BS,NA,25.041,-77.371,country,1913,120,5
-2152,Bahamas,BS,NA,25.041,-77.371,country,1914,120,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1916,120,4
+loID,location,country,continent,lat,lon,feature,year,collection,table,count
+52,Africa,,,7.188,21.094,continent,1909,120,0,1
+52,Africa,,,7.188,21.094,continent,1910,120,1,1
+52,Africa,,,7.188,21.094,continent,1916,120,0,3
+61,Egypt,EG,AF,27.000,30.000,country,1909,120,0,2
+61,Egypt,EG,AF,27.000,30.000,country,1910,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1911,120,1,2
+61,Egypt,EG,AF,27.000,30.000,country,1913,120,0,2
+61,Egypt,EG,AF,27.000,30.000,country,1913,120,1,3
+61,Egypt,EG,AF,27.000,30.000,country,1916,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1909,120,0,2
+75,Ceylon,LK,AS,7.750,80.750,country,1910,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1910,120,1,2
+75,Ceylon,LK,AS,7.750,80.750,country,1911,120,1,1
+75,Ceylon,LK,AS,7.750,80.750,country,1913,120,0,1
+75,Ceylon,LK,AS,7.750,80.750,country,1913,120,1,4
+75,Ceylon,LK,AS,7.750,80.750,country,1916,120,0,3
+75,Ceylon,LK,AS,7.750,80.750,country,1916,120,1,1
+90,America,US,NA,39.760,-98.500,country,1909,120,0,2
+90,America,US,NA,39.760,-98.500,country,1910,120,1,2
+90,America,US,NA,39.760,-98.500,country,1911,120,1,2
+90,America,US,NA,39.760,-98.500,country,1913,120,0,2
+90,America,US,NA,39.760,-98.500,country,1913,120,1,3
+90,America,US,NA,39.760,-98.500,country,1916,120,0,4
+90,America,US,NA,39.760,-98.500,country,1916,120,1,1
+210,Us,US,NA,39.760,-98.500,country,1913,120,1,1
+313,Malay,PH,AS,11.883,121.950,civil,1914,120,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1916,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1909,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1910,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1911,120,1,2
+347,United States,US,NA,39.760,-98.500,country,1913,120,0,1
+347,United States,US,NA,39.760,-98.500,country,1913,120,1,3
+347,United States,US,NA,39.760,-98.500,country,1916,120,0,3
+373,Australia,AU,OC,-25.000,135.000,country,1908,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1911,120,1,2
+373,Australia,AU,OC,-25.000,135.000,country,1913,120,0,2
+373,Australia,AU,OC,-25.000,135.000,country,1913,120,1,4
+373,Australia,AU,OC,-25.000,135.000,country,1916,120,0,5
+380,Germany,DE,EU,51.500,10.500,country,1910,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1910,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1913,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1913,120,1,5
+380,Germany,DE,EU,51.500,10.500,country,1914,120,1,1
+380,Germany,DE,EU,51.500,10.500,country,1916,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1910,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1911,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1911,120,1,2
+476,Russia,RU,EU,60.000,100.000,country,1913,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1914,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1914,120,1,1
+476,Russia,RU,EU,60.000,100.000,country,1916,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1916,120,1,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1908,120,0,3
+521,South Africa,ZA,AF,-29.000,24.000,country,1909,120,0,5
+521,South Africa,ZA,AF,-29.000,24.000,country,1910,120,0,2
+521,South Africa,ZA,AF,-29.000,24.000,country,1910,120,1,6
+521,South Africa,ZA,AF,-29.000,24.000,country,1911,120,1,10
+521,South Africa,ZA,AF,-29.000,24.000,country,1913,120,0,6
+521,South Africa,ZA,AF,-29.000,24.000,country,1913,120,1,13
+521,South Africa,ZA,AF,-29.000,24.000,country,1914,120,0,1
+521,South Africa,ZA,AF,-29.000,24.000,country,1914,120,1,2
+521,South Africa,ZA,AF,-29.000,24.000,country,1916,120,0,7
+521,South Africa,ZA,AF,-29.000,24.000,country,1916,120,1,3
+655,British Guiana,GY,SA,5.000,-59.000,country,1909,120,0,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1910,120,1,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1911,120,1,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1913,120,0,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1913,120,1,2
+655,British Guiana,GY,SA,5.000,-59.000,country,1916,120,0,3
+687,Guiana,GY,SA,5.000,-59.000,country,1910,120,0,1
+687,Guiana,GY,SA,5.000,-59.000,country,1911,120,1,1
+687,Guiana,GY,SA,5.000,-59.000,country,1913,120,1,2
+687,Guiana,GY,SA,5.000,-59.000,country,1914,120,1,1
+687,Guiana,GY,SA,5.000,-59.000,country,1916,120,0,1
+687,Guiana,GY,SA,5.000,-59.000,country,1916,120,1,1
+921,Sudan,SD,AF,16.000,30.000,country,1916,120,0,1
+921,Sudan,SD,AF,16.000,30.000,country,1916,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1908,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1909,120,0,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1910,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1910,120,1,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1911,120,1,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,0,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1913,120,1,3
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1914,120,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1916,120,0,2
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1916,120,1,1
+1792,West India,IN,AS,22.000,79.000,country,1908,120,0,1
+1792,West India,IN,AS,22.000,79.000,country,1909,120,0,1
+1792,West India,IN,AS,22.000,79.000,country,1910,120,0,1
+1792,West India,IN,AS,22.000,79.000,country,1911,120,1,3
+1792,West India,IN,AS,22.000,79.000,country,1913,120,0,2
+1792,West India,IN,AS,22.000,79.000,country,1913,120,1,4
+1792,West India,IN,AS,22.000,79.000,country,1914,120,1,1
+1792,West India,IN,AS,22.000,79.000,country,1916,120,0,4
+1792,West India,IN,AS,22.000,79.000,country,1916,120,1,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1913,120,0,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1913,120,1,1
+2076,Zealand,DK,EU,55.417,11.833,civila,1916,120,0,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1908,120,0,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1909,120,0,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1910,120,0,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1910,120,1,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1911,120,1,3
+2152,Bahamas,BS,NA,25.041,-77.371,country,1913,120,0,2
+2152,Bahamas,BS,NA,25.041,-77.371,country,1913,120,1,3
+2152,Bahamas,BS,NA,25.041,-77.371,country,1914,120,1,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1916,120,0,3
+2152,Bahamas,BS,NA,25.041,-77.371,country,1916,120,1,1

@@ -122,9 +122,19 @@ function populateVisualizations(newCom, newComID)
 // Places in the United Kingdom are left out unless the box is ticked (new in the rebuild):
 // in a corpus of British documents they crowd out the places the commodities came from.
 var includeUK = false;
+// Mentions in table-like sentences (trade tables, indexes, price lists, directories) are left out
+// unless their box is ticked. A sentence is table-like when at least a quarter of its characters
+// are not letters or spaces, or when it names 20 or more distinct places.
+var includeTables = false;
 function filterData_byUK(rows) {
-	if (includeUK) { return rows; }
-	return rows.filter(function(d) { return d.country !== "GB"; });
+	if (includeUK && includeTables) { return rows; }
+	return rows.filter(function(d) { return (includeUK || d.country !== "GB") && (includeTables || !d.table); });
+}
+function toggleTables(box) {
+	includeTables = box.checked;
+	if (!locationData_raw) { return; }
+	initializeCollections(filterData_byUK(locationData_raw));
+	crunchAndDraw();
 }
 function toggleUK(box) {
 	includeUK = box.checked;
@@ -186,6 +196,7 @@ function crunchAndDraw()
 		<datalist id="locationList"></datalist>
 		</form>
 		<label id="ukToggle" title="places the gazetteer puts in the United Kingdom are left out unless this is ticked"><input type="checkbox" id="includeUK" onchange="toggleUK(this)"> include places in the United Kingdom</label>
+		<label id="tableToggle" title="sentences that are at least a quarter digits and punctuation, or that name 20 or more places, are left out unless this is ticked"><input type="checkbox" id="includeTables" onchange="toggleTables(this)"> include tables and lists</label>
 	</div>
 	</div>
 
@@ -215,7 +226,7 @@ function crunchAndDraw()
 	The data comes from the Trading Consequences database, with one change: country names that the geoparser had placed on
 	towns, embassies and farms of the same name (Italy in Texas) are moved back to the country. Each printed place name now appears once per decade: where the geoparser
 	placed one name on several gazetteer entries, they are merged into one label and listed when the label is selected. The collection filter is new, and so is the commodity list: by default the search offers only the text-mined commodity names that match the Global Ghost Acres commodity vocabulary (a first-pass match by name, not yet reviewed), which leaves out false commodities such as the city of Madras read as a cloth. The continent filter and the
-	threshold slider are new designs. Places in the United Kingdom are left out unless the box is ticked. Example sentences and document lists are not included in this version. The text below is the original.</p>
+	threshold slider are new designs. Places in the United Kingdom are left out unless the box is ticked. So are mentions in table-like sentences (trade tables, indexes, price lists, directories): those that are at least a quarter digits and punctuation, or that name 20 or more places. This is a rough test that still lets some lists through. Example sentences and document lists are not included in this version. The text below is the original.</p>
 <hr>
 <p>This visualization shows the relation between a selected commodity and location mentions across time.
 	Based on data mined from digital historical archives, the visualization provides an overview of commodity mentions

@@ -1,186 +1,196 @@
-loID,location,country,continent,lat,lon,feature,year,collection,count
-49,Cuba,CU,NA,22.000,-79.500,country,1913,120,2
-51,India,IN,AS,22.000,79.000,country,1837,120,1
-52,Africa,,,7.188,21.094,continent,1847,120,3
-69,Europe,,,48.691,9.141,continent,1847,120,1
-69,Europe,,,48.691,9.141,continent,1893,116,1
-69,Europe,,,48.691,9.141,continent,1894,116,1
-69,Europe,,,48.691,9.141,continent,1894,120,1
-90,America,US,NA,39.760,-98.500,country,1818,116,14
-90,America,US,NA,39.760,-98.500,country,1819,116,4
-90,America,US,NA,39.760,-98.500,country,1830,116,1
-90,America,US,NA,39.760,-98.500,country,1847,120,1
-112,Ireland,IE,EU,53.000,-8.000,country,1832,116,1
-157,County Of Northumberland,GB,EU,55.250,-2.000,civil,1846,116,6
-327,Madagascar,MG,AF,-20.000,47.000,country,1847,120,1
-341,Mauritius,MU,AF,-20.300,57.583,country,1847,120,2
-344,Great Britain,GB,EU,54.758,-2.695,country,1819,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1833,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1852,116,1
-346,Canada,CA,NA,60.109,-113.643,country,1880,120,1
-346,Canada,CA,NA,60.109,-113.643,country,1882,116,2
-346,Canada,CA,NA,60.109,-113.643,country,1888,118,2
-347,United States,US,NA,39.760,-98.500,country,1818,116,23
-347,United States,US,NA,39.760,-98.500,country,1819,116,9
-347,United States,US,NA,39.760,-98.500,country,1846,120,3
-347,United States,US,NA,39.760,-98.500,country,1847,120,1
-347,United States,US,NA,39.760,-98.500,country,1859,118,1
-347,United States,US,NA,39.760,-98.500,country,1882,116,1
-347,United States,US,NA,39.760,-98.500,country,1888,116,1
-347,United States,US,NA,39.760,-98.500,country,1893,116,2
-347,United States,US,NA,39.760,-98.500,country,1894,109,1
-347,United States,US,NA,39.760,-98.500,country,1894,116,4
-347,United States,US,NA,39.760,-98.500,country,1894,120,2
-347,United States,US,NA,39.760,-98.500,country,1913,120,2
-372,North America,,,46.073,-100.547,continent,1818,116,3
-372,North America,,,46.073,-100.547,continent,1819,116,1
-373,Australia,AU,OC,-25.000,135.000,country,1847,120,1
-373,Australia,AU,OC,-25.000,135.000,country,1859,120,2
-377,South America,US,NA,39.760,-98.500,country,1847,120,3
-406,New York,US,NA,40.714,-74.006,ppl,1904,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1819,116,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1826,116,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1827,116,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1832,116,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1834,116,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1838,116,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1843,116,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1846,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,5
-448,United Kingdom,GB,EU,54.758,-2.695,country,1858,120,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1859,120,6
-448,United Kingdom,GB,EU,54.758,-2.695,country,1866,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1867,120,3
-448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,1
-607,New South Wales,AU,OC,-33.000,146.000,civila,1847,120,1
-687,Guiana,GY,SA,5.000,-59.000,country,1818,116,1
-687,Guiana,GY,SA,5.000,-59.000,country,1819,116,1
-777,East India,IN,AS,22.000,79.000,country,1836,120,1
-777,East India,IN,AS,22.000,79.000,country,1837,120,1
-777,East India,IN,AS,22.000,79.000,country,1838,120,4
-777,East India,IN,AS,22.000,79.000,country,1839,120,1
-831,Bathurst,GM,AF,13.453,-16.578,pplc,1849,120,1
-891,Portland,GB,EU,50.567,-2.445,ppl,1869,116,1
-959,Portugal,PT,EU,39.695,-8.131,country,1856,120,2
-968,Philippine Islands,PH,AS,13.000,122.000,country,1913,120,2
-982,Belgium,BE,EU,50.750,4.500,country,1893,116,1
-1014,New Zealand,NZ,OC,-42.000,174.000,country,1847,120,3
-1109,Dominica,DM,NA,15.500,-61.333,country,1871,120,1
-1109,Dominica,DM,NA,15.500,-61.333,country,1880,120,1
-1112,Newfoundland,CA,NA,52.000,-56.000,civila,1818,116,1
-1114,Barbadoes,BB,NA,13.167,-59.533,country,1867,120,1
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1818,116,12
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1819,116,2
-1116,Bermuda,BM,NA,32.333,-64.750,civil,1832,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1818,116,4
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1819,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1882,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1883,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1893,116,1
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,2
-1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,120,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1818,116,2
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1819,116,4
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1894,116,1
-1118,New Brunswick,CA,NA,46.500,-65.999,civila,1894,120,1
-1146,Bouse,US,NA,33.933,-114.006,ppl,1841,116,1
-1555,Newcastle,GB,EU,54.973,-1.614,ppl,1846,116,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1893,116,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1894,116,1
-1596,Quebec,CA,NA,52.000,-71.999,civila,1894,120,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,109,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,116,1
-1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,120,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1894,109,1
-1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,2
-1606,Ontario,CA,NA,49.250,-84.500,civila,1894,120,3
-1792,West India,IN,AS,22.000,79.000,country,1818,116,2
-1792,West India,IN,AS,22.000,79.000,country,1819,116,2
-1836,St. George,AU,OC,-33.960,151.121,rgn,1818,116,2
-2038,Cape Breton,CA,NA,46.000,-60.315,civil,1818,116,2
-2038,Cape Breton,CA,NA,46.000,-60.315,civil,1819,116,1
-2045,Cer,FR,EU,49.640,-1.616,ppl,1837,116,1
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1847,116,1
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1893,116,1
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1894,116,1
-2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1894,120,1
-2152,Bahamas,BS,NA,25.041,-77.371,country,1832,116,3
-2192,Lis,PT,EU,38.717,-9.133,pplc,1819,116,1
-2278,Columbia,CO,SA,4.000,-73.250,country,1846,120,2
-2434,Montserrat,MS,NA,16.750,-62.200,civil,1871,120,1
-2434,Montserrat,MS,NA,16.750,-62.200,civil,1880,120,1
-2441,Chatham,GB,EU,51.379,0.528,ppl,1846,116,1
-2497,Madeira,US,NA,39.191,-84.364,ppl,1856,120,2
-2538,Antigua,AG,NA,17.050,-61.800,rgn,1871,120,1
-2538,Antigua,AG,NA,17.050,-61.800,rgn,1877,120,1
-2538,Antigua,AG,NA,17.050,-61.800,rgn,1880,120,1
-2595,Victoria,HK,AS,22.286,114.158,pplc,1860,120,1
-2607,Hamilton,BM,NA,32.342,-64.728,civila,1818,116,2
-2733,Bordeaux,FR,EU,44.840,-0.581,ppla,1850,120,4
-2911,Bermudas,BM,NA,32.333,-64.750,civil,1832,116,3
-3313,Aus,US,NA,30.267,-97.743,ppla,1847,120,4
-3317,Bavaria,DE,EU,49.000,11.500,civila,1910,120,2
-4101,Morley,GB,EU,53.740,-1.599,ppl,1893,116,1
-4442,Oxon,GB,EU,51.833,-1.250,civil,1863,120,1
-4485,Sinn,DE,EU,50.650,8.333,ppl,1852,120,2
-7090,Malaga,ES,EU,36.720,-4.420,ppl,1850,120,2
-7259,Ottawa,CA,NA,45.411,-75.698,pplc,1849,120,1
-7286,Porto Rico,PR,NA,18.248,-66.500,civil,1913,120,2
-8929,West Indie,IN,AS,22.000,79.000,country,1846,120,1
-10411,Ber,DE,EU,52.524,13.411,pplc,1818,116,1
-10451,Bahama Islands,BS,NA,25.041,-77.371,country,1818,116,3
-10451,Bahama Islands,BS,NA,25.041,-77.371,country,1819,116,1
-10892,Maple Creek,CA,NA,49.917,-109.485,ppl,1888,116,4
-10892,Maple Creek,CA,NA,49.917,-109.485,ppl,1894,116,1
-11006,Ont.,CA,NA,49.250,-84.500,civila,1893,116,1
-11006,Ont.,CA,NA,49.250,-84.500,civila,1894,116,1
-11010,Fredericton,CA,NA,45.945,-66.666,ppla,1843,116,1
-11013,London,CA,NA,42.983,-81.233,ppl,1849,120,1
-11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1841,116,2
-11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1844,116,20
-11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1845,116,2
-11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1860,116,6
-11352,Saint John,AG,NA,17.117,-61.846,pplc,1805,116,2
-11352,Saint John,AG,NA,17.117,-61.846,pplc,1838,116,1
-11352,Saint John,AG,NA,17.117,-61.846,pplc,1862,116,3
-11467,Saint John'S,AG,NA,17.117,-61.846,pplc,1818,116,1
-11467,Saint John'S,AG,NA,17.117,-61.846,pplc,1819,116,1
-12059,Province Of Guiana,GY,SA,5.000,-59.000,country,1818,116,2
-12059,Province Of Guiana,GY,SA,5.000,-59.000,country,1819,116,2
-13126,Newport,GB,EU,50.701,-1.291,ppl,1904,120,1
-13488,Vic,IT,EU,45.557,11.541,ppl,1894,120,1
-15158,Bil,US,NA,45.783,-108.501,ppl,1807,116,1
-15158,Bil,US,NA,45.783,-108.501,ppl,1841,116,2
-15396,Bahama,BS,NA,25.041,-77.371,country,1818,116,3
-17030,Satis,RU,EU,54.923,43.230,ppl,1807,116,1
-17619,Johnstown,US,NA,40.327,-78.922,ppl,1849,120,1
-20507,Vin,UA,EU,49.233,28.481,ppla,1850,120,4
-22390,Muscat,OM,AS,23.614,58.592,pplc,1850,120,2
-27355,Ile,US,NA,31.117,-97.728,ppl,1836,116,1
-31618,Banff,CA,NA,51.176,-115.570,ppl,1893,116,1
-33266,Huron District,US,NA,41.395,-82.555,ppl,1853,111,1
-33308,Shediac,CA,NA,46.220,-64.541,ppl,1847,116,1
-33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1882,116,1
-33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1883,116,1
-33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1894,116,1
-34264,District Of Assiniboia,CA,NA,49.633,-105.984,ppl,1894,116,1
-34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1852,116,1
-41952,Agri,TR,AS,39.719,43.051,ppla,1888,116,1
-42083,Pease,US,NA,45.698,-93.648,ppl,1852,116,2
-43177,Barre,US,NA,44.197,-72.502,ppl,1838,116,1
-44402,Colo,US,NA,42.018,-93.315,ppl,1819,116,1
-51790,New Brunswick,US,NA,40.486,-74.452,ppl,1893,116,1
-95584,Bulle,CH,EU,46.620,7.057,ppl,1831,116,2
-108112,Red Oak,US,NA,32.518,-96.804,ppl,1826,116,1
-118359,Saint John,BB,NA,13.167,-59.483,civila,1831,116,2
-120800,Parisi,FR,EU,48.853,2.349,pplc,1831,116,3
-124165,Gretna,US,NA,29.915,-90.054,ppl,1889,116,1
-125231,Diemen,NL,EU,52.340,4.963,ppl,1847,120,1
-130992,Parish Of Newcastle,GB,EU,54.973,-1.614,ppl,1846,116,1
-140618,Parish Of Lancaster,US,NA,40.038,-76.306,ppl,1862,116,1
-166029,District Of Alberta,CA,NA,52.283,-117.469,civila,1888,116,1
-345877,Forest Park,US,NA,33.622,-84.369,ppl,1893,116,1
-379406,Parish Of Fredericton,CA,NA,45.945,-66.666,ppla,1843,116,5
-433654,Parish Of Saint John,AG,NA,17.100,-61.850,civila,1862,116,1
-585499,Tisbury,GB,EU,51.063,-2.081,ppl,1904,120,1
+loID,location,country,continent,lat,lon,feature,year,collection,table,count
+49,Cuba,CU,NA,22.000,-79.500,country,1913,120,0,2
+51,India,IN,AS,22.000,79.000,country,1837,120,1,1
+52,Africa,,,7.188,21.094,continent,1847,120,0,3
+69,Europe,,,48.691,9.141,continent,1847,120,1,1
+69,Europe,,,48.691,9.141,continent,1893,116,0,1
+69,Europe,,,48.691,9.141,continent,1894,116,0,1
+69,Europe,,,48.691,9.141,continent,1894,120,0,1
+90,America,US,NA,39.760,-98.500,country,1818,116,0,14
+90,America,US,NA,39.760,-98.500,country,1819,116,0,4
+90,America,US,NA,39.760,-98.500,country,1830,116,0,1
+90,America,US,NA,39.760,-98.500,country,1847,120,1,1
+112,Ireland,IE,EU,53.000,-8.000,country,1832,116,0,1
+157,County Of Northumberland,GB,EU,55.250,-2.000,civil,1846,116,0,6
+327,Madagascar,MG,AF,-20.000,47.000,country,1847,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1847,120,0,1
+341,Mauritius,MU,AF,-20.300,57.583,country,1847,120,1,1
+344,Great Britain,GB,EU,54.758,-2.695,country,1819,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1833,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1852,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1880,120,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1882,116,0,1
+346,Canada,CA,NA,60.109,-113.643,country,1882,116,1,1
+346,Canada,CA,NA,60.109,-113.643,country,1888,118,0,2
+347,United States,US,NA,39.760,-98.500,country,1818,116,0,23
+347,United States,US,NA,39.760,-98.500,country,1819,116,0,9
+347,United States,US,NA,39.760,-98.500,country,1846,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1846,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1847,120,1,1
+347,United States,US,NA,39.760,-98.500,country,1859,118,1,1
+347,United States,US,NA,39.760,-98.500,country,1882,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1888,116,0,1
+347,United States,US,NA,39.760,-98.500,country,1893,116,0,2
+347,United States,US,NA,39.760,-98.500,country,1894,109,0,1
+347,United States,US,NA,39.760,-98.500,country,1894,116,0,4
+347,United States,US,NA,39.760,-98.500,country,1894,120,0,2
+347,United States,US,NA,39.760,-98.500,country,1913,120,0,2
+372,North America,,,46.073,-100.547,continent,1818,116,0,3
+372,North America,,,46.073,-100.547,continent,1819,116,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1847,120,0,1
+373,Australia,AU,OC,-25.000,135.000,country,1859,120,0,2
+377,South America,US,NA,39.760,-98.500,country,1847,120,1,3
+406,New York,US,NA,40.714,-74.006,ppl,1904,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1819,116,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1826,116,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1827,116,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1832,116,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1834,116,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1838,116,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1843,116,0,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1846,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1846,120,1,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1847,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1858,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1859,120,0,6
+448,United Kingdom,GB,EU,54.758,-2.695,country,1866,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1867,120,1,3
+448,United Kingdom,GB,EU,54.758,-2.695,country,1878,120,0,1
+607,New South Wales,AU,OC,-33.000,146.000,civila,1847,120,0,1
+687,Guiana,GY,SA,5.000,-59.000,country,1818,116,0,1
+687,Guiana,GY,SA,5.000,-59.000,country,1819,116,0,1
+777,East India,IN,AS,22.000,79.000,country,1836,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1837,120,1,1
+777,East India,IN,AS,22.000,79.000,country,1838,120,0,1
+777,East India,IN,AS,22.000,79.000,country,1838,120,1,3
+777,East India,IN,AS,22.000,79.000,country,1839,120,0,1
+831,Bathurst,GM,AF,13.453,-16.578,pplc,1849,120,1,1
+891,Portland,GB,EU,50.567,-2.445,ppl,1869,116,1,1
+959,Portugal,PT,EU,39.695,-8.131,country,1856,120,0,2
+968,Philippine Islands,PH,AS,13.000,122.000,country,1913,120,0,2
+982,Belgium,BE,EU,50.750,4.500,country,1893,116,1,1
+1014,New Zealand,NZ,OC,-42.000,174.000,country,1847,120,1,3
+1109,Dominica,DM,NA,15.500,-61.333,country,1871,120,0,1
+1109,Dominica,DM,NA,15.500,-61.333,country,1880,120,0,1
+1112,Newfoundland,CA,NA,52.000,-56.000,civila,1818,116,0,1
+1114,Barbadoes,BB,NA,13.167,-59.533,country,1867,120,0,1
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1818,116,0,12
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1819,116,0,2
+1116,Bermuda,BM,NA,32.333,-64.750,civil,1832,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1818,116,0,4
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1819,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1882,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1883,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1893,116,0,1
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,116,0,2
+1117,Nova Scotia,CA,NA,45.000,-62.999,civila,1894,120,0,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1818,116,0,2
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1819,116,0,4
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1894,116,0,1
+1118,New Brunswick,CA,NA,46.500,-65.999,civila,1894,120,0,1
+1146,Bouse,US,NA,33.933,-114.006,ppl,1841,116,0,1
+1555,Newcastle,GB,EU,54.973,-1.614,ppl,1846,116,0,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1893,116,0,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1894,116,0,1
+1596,Quebec,CA,NA,52.000,-71.999,civila,1894,120,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,109,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,116,0,1
+1600,Manitoba,CA,NA,55.000,-97.000,civila,1894,120,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1893,116,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1894,109,0,1
+1606,Ontario,CA,NA,49.250,-84.500,civila,1894,116,0,2
+1606,Ontario,CA,NA,49.250,-84.500,civila,1894,120,0,3
+1792,West India,IN,AS,22.000,79.000,country,1818,116,0,2
+1792,West India,IN,AS,22.000,79.000,country,1819,116,0,2
+1836,St. George,AU,OC,-33.960,151.121,rgn,1818,116,0,2
+2038,Cape Breton,CA,NA,46.000,-60.315,civil,1818,116,0,2
+2038,Cape Breton,CA,NA,46.000,-60.315,civil,1819,116,0,1
+2045,Cer,FR,EU,49.640,-1.616,ppl,1837,116,0,1
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1847,116,0,1
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1893,116,0,1
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1894,116,0,1
+2149,Prince Edward Island,CA,NA,46.500,-62.999,civila,1894,120,0,1
+2152,Bahamas,BS,NA,25.041,-77.371,country,1832,116,0,3
+2192,Lis,PT,EU,38.717,-9.133,pplc,1819,116,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1846,120,0,1
+2278,Columbia,CO,SA,4.000,-73.250,country,1846,120,1,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1871,120,0,1
+2434,Montserrat,MS,NA,16.750,-62.200,civil,1880,120,0,1
+2441,Chatham,GB,EU,51.379,0.528,ppl,1846,116,0,1
+2497,Madeira,US,NA,39.191,-84.364,ppl,1856,120,0,2
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1871,120,0,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1877,120,0,1
+2538,Antigua,AG,NA,17.050,-61.800,rgn,1880,120,0,1
+2595,Victoria,HK,AS,22.286,114.158,pplc,1860,120,0,1
+2607,Hamilton,BM,NA,32.342,-64.728,civila,1818,116,0,2
+2733,Bordeaux,FR,EU,44.840,-0.581,ppla,1850,120,0,4
+2911,Bermudas,BM,NA,32.333,-64.750,civil,1832,116,0,3
+3313,Aus,US,NA,30.267,-97.743,ppla,1847,120,0,1
+3313,Aus,US,NA,30.267,-97.743,ppla,1847,120,1,3
+3317,Bavaria,DE,EU,49.000,11.500,civila,1910,120,0,2
+4101,Morley,GB,EU,53.740,-1.599,ppl,1893,116,1,1
+4442,Oxon,GB,EU,51.833,-1.250,civil,1863,120,0,1
+4485,Sinn,DE,EU,50.650,8.333,ppl,1852,120,0,2
+7090,Malaga,ES,EU,36.720,-4.420,ppl,1850,120,0,2
+7259,Ottawa,CA,NA,45.411,-75.698,pplc,1849,120,1,1
+7286,Porto Rico,PR,NA,18.248,-66.500,civil,1913,120,0,2
+8929,West Indie,IN,AS,22.000,79.000,country,1846,120,0,1
+10411,Ber,DE,EU,52.524,13.411,pplc,1818,116,0,1
+10451,Bahama Islands,BS,NA,25.041,-77.371,country,1818,116,0,3
+10451,Bahama Islands,BS,NA,25.041,-77.371,country,1819,116,0,1
+10892,Maple Creek,CA,NA,49.917,-109.485,ppl,1888,116,0,4
+10892,Maple Creek,CA,NA,49.917,-109.485,ppl,1894,116,0,1
+11006,Ont.,CA,NA,49.250,-84.500,civila,1893,116,0,1
+11006,Ont.,CA,NA,49.250,-84.500,civila,1894,116,0,1
+11010,Fredericton,CA,NA,45.945,-66.666,ppla,1843,116,0,1
+11013,London,CA,NA,42.983,-81.233,ppl,1849,120,1,1
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1841,116,0,2
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1844,116,0,19
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1844,116,1,1
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1845,116,0,2
+11351,Charlottetown,CA,NA,46.235,-63.127,ppla,1860,116,0,6
+11352,Saint John,AG,NA,17.117,-61.846,pplc,1805,116,0,2
+11352,Saint John,AG,NA,17.117,-61.846,pplc,1838,116,0,1
+11352,Saint John,AG,NA,17.117,-61.846,pplc,1862,116,0,3
+11467,Saint John'S,AG,NA,17.117,-61.846,pplc,1818,116,0,1
+11467,Saint John'S,AG,NA,17.117,-61.846,pplc,1819,116,0,1
+12059,Province Of Guiana,GY,SA,5.000,-59.000,country,1818,116,0,2
+12059,Province Of Guiana,GY,SA,5.000,-59.000,country,1819,116,0,2
+13126,Newport,GB,EU,50.701,-1.291,ppl,1904,120,0,1
+13488,Vic,IT,EU,45.557,11.541,ppl,1894,120,0,1
+15158,Bil,US,NA,45.783,-108.501,ppl,1807,116,0,1
+15158,Bil,US,NA,45.783,-108.501,ppl,1841,116,0,1
+15158,Bil,US,NA,45.783,-108.501,ppl,1841,116,1,1
+15396,Bahama,BS,NA,25.041,-77.371,country,1818,116,0,3
+17030,Satis,RU,EU,54.923,43.230,ppl,1807,116,0,1
+17619,Johnstown,US,NA,40.327,-78.922,ppl,1849,120,1,1
+20507,Vin,UA,EU,49.233,28.481,ppla,1850,120,0,4
+22390,Muscat,OM,AS,23.614,58.592,pplc,1850,120,0,2
+27355,Ile,US,NA,31.117,-97.728,ppl,1836,116,0,1
+31618,Banff,CA,NA,51.176,-115.570,ppl,1893,116,1,1
+33266,Huron District,US,NA,41.395,-82.555,ppl,1853,111,0,1
+33308,Shediac,CA,NA,46.220,-64.541,ppl,1847,116,0,1
+33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1882,116,0,1
+33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1883,116,0,1
+33447,County Of Pictou,CA,NA,45.683,-62.715,ppl,1894,116,0,1
+34264,District Of Assiniboia,CA,NA,49.633,-105.984,ppl,1894,116,0,1
+34355,County Of Carleton,US,NA,42.059,-83.391,ppl,1852,116,1,1
+41952,Agri,TR,AS,39.719,43.051,ppla,1888,116,0,1
+42083,Pease,US,NA,45.698,-93.648,ppl,1852,116,1,2
+43177,Barre,US,NA,44.197,-72.502,ppl,1838,116,0,1
+44402,Colo,US,NA,42.018,-93.315,ppl,1819,116,0,1
+51790,New Brunswick,US,NA,40.486,-74.452,ppl,1893,116,0,1
+95584,Bulle,CH,EU,46.620,7.057,ppl,1831,116,0,2
+108112,Red Oak,US,NA,32.518,-96.804,ppl,1826,116,0,1
+118359,Saint John,BB,NA,13.167,-59.483,civila,1831,116,0,2
+120800,Parisi,FR,EU,48.853,2.349,pplc,1831,116,0,3
+124165,Gretna,US,NA,29.915,-90.054,ppl,1889,116,0,1
+125231,Diemen,NL,EU,52.340,4.963,ppl,1847,120,1,1
+130992,Parish Of Newcastle,GB,EU,54.973,-1.614,ppl,1846,116,0,1
+140618,Parish Of Lancaster,US,NA,40.038,-76.306,ppl,1862,116,0,1
+166029,District Of Alberta,CA,NA,52.283,-117.469,civila,1888,116,0,1
+345877,Forest Park,US,NA,33.622,-84.369,ppl,1893,116,1,1
+379406,Parish Of Fredericton,CA,NA,45.945,-66.666,ppla,1843,116,0,5
+433654,Parish Of Saint John,AG,NA,17.100,-61.850,civila,1862,116,0,1
+585499,Tisbury,GB,EU,51.063,-2.081,ppl,1904,120,0,1

@@ -30,10 +30,10 @@ for r in tsv("locations.tsv"):
 
 with open(os.path.join(DATA, "allCommodityLocationCounts_byYear.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["year", "collection", "count"])
-    for yr, coll, n in tsv("totals_by_year_coll.tsv"):
+    w.writerow(["year", "collection", "table", "count"])
+    for yr, coll, tab, n in tsv("totals_by_year_coll_table.tsv"):
         if yr:
-            w.writerow([yr, coll, n])
+            w.writerow([yr, coll, tab, n])
 
 with open(os.path.join(DATA, "collections.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
@@ -54,9 +54,11 @@ with open(os.path.join(DATA, "commodities.csv"), "w", encoding="utf-8", newline=
         names[cid] = text
         w.writerow([cid, text, url, t] + list(xw.get(cid, ("", "", "", ""))))
 
-HEAD = ["loID", "location", "country", "continent", "lat", "lon", "feature", "year", "collection", "count"]
+HEAD = ["loID", "location", "country", "continent", "lat", "lon", "feature", "year", "collection", "table", "count"]
+# table = 1 when the sentence is table-like: at least 25% of its characters are not letters or
+# spaces, or it names 20 or more distinct places (fixes.relation_sentence_class.table_like)
 cur, out, fh, nfiles, nrows = None, None, None, 0, 0
-for cid, lid, yr, coll, n in tsv("rows_coll.tsv"):
+for cid, lid, yr, coll, tab, n in tsv("rows_coll_table.tsv"):
     if cid != cur:
         if fh:
             fh.close()
@@ -68,7 +70,7 @@ for cid, lid, yr, coll, n in tsv("rows_coll.tsv"):
     l = loc.get(lid)
     if not l:
         continue
-    out.writerow([lid, l[0], l[1], l[2], l[3], l[4], l[5], yr, coll, n])
+    out.writerow([lid, l[0], l[1], l[2], l[3], l[4], l[5], yr, coll, tab, n])
     nrows += 1
 if fh:
     fh.close()

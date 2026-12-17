@@ -1,60 +1,60 @@
-loID,location,country,continent,lat,lon,feature,year,collection,count
-56,England,GB,EU,52.160,-0.703,civila,1896,120,2
-56,England,GB,EU,52.160,-0.703,civila,1897,120,19
-56,England,GB,EU,52.160,-0.703,civila,1898,120,2
-90,America,US,NA,39.760,-98.500,country,1896,120,5
-90,America,US,NA,39.760,-98.500,country,1897,120,4
-90,America,US,NA,39.760,-98.500,country,1898,120,1
-90,America,US,NA,39.760,-98.500,country,1907,120,1
-91,Edinburgh,GB,EU,55.952,-3.196,ppla,1897,120,35
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,118,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1897,118,1
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1897,120,58
-92,Glasgow,GB,EU,55.865,-4.258,ppl,1898,120,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1890,118,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1894,120,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,22
-103,Scotland,GB,EU,56.000,-4.000,civila,1897,120,24
-103,Scotland,GB,EU,56.000,-4.000,civila,1898,120,2
-103,Scotland,GB,EU,56.000,-4.000,civila,1904,120,1
-103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,1
-109,London,GB,EU,51.509,-0.126,pplc,1896,120,3
-109,London,GB,EU,51.509,-0.126,pplc,1897,120,12
-109,London,GB,EU,51.509,-0.126,pplc,1898,120,2
-112,Ireland,IE,EU,53.000,-8.000,country,1896,120,14
-188,Liverpool,GB,EU,53.411,-2.978,ppl,1897,120,27
-198,Belfast,GB,EU,54.583,-5.933,ppla,1896,120,3
-198,Belfast,GB,EU,54.583,-5.933,ppla,1897,120,31
-201,Bristol,GB,EU,51.455,-2.597,ppl,1896,120,4
-344,Great Britain,GB,EU,54.758,-2.695,country,1896,120,3
-347,United States,US,NA,39.760,-98.500,country,1896,120,1
-380,Germany,DE,EU,51.500,10.500,country,1896,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1896,120,4
-448,United Kingdom,GB,EU,54.758,-2.695,country,1897,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1898,120,2
-448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,1
-448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,1
-476,Russia,RU,EU,60.000,100.000,country,1896,120,5
-476,Russia,RU,EU,60.000,100.000,country,1907,120,1
-588,London County,GB,EU,51.509,-0.126,pplc,1898,120,1
-983,Ulster,IE,EU,54.361,-7.417,civila,1896,120,3
-1030,Birmingham,GB,EU,52.481,-1.900,ppl,1896,120,1
-1030,Birmingham,GB,EU,52.481,-1.900,ppl,1897,120,2
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1894,120,2
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1896,120,3
-1039,Dublin,IE,EU,53.333,-6.249,pplc,1897,120,9
-1148,Stirling,GB,EU,56.119,-3.937,ppl,1898,120,2
-2329,Sunderland,GB,EU,54.905,-1.382,ppl,1897,120,1
-3238,Ger,CU,NA,21.883,-82.800,ppla,1896,120,1
-3415,Rangoon,MM,AS,16.805,96.156,ppla,1897,120,1
-8620,Baku,AZ,AS,40.378,49.892,pplc,1891,120,1
-8620,Baku,AZ,AS,40.378,49.892,pplc,1896,120,1
-9992,County Of London,GB,EU,51.509,-0.126,pplc,1898,120,1
-9997,Plymouth,GB,EU,50.372,-4.143,ppl,1897,120,1
-17026,Harburg,DE,EU,53.461,9.984,ppl,1896,120,1
-17677,Wales,GB,EU,52.500,-3.500,civila,1896,120,2
-20557,Inverness,GB,EU,57.479,-4.224,ppl,1897,120,1
-26653,Evans,US,NA,40.376,-104.692,ppl,1897,120,3
-27354,Broxbourne,GB,EU,51.747,-0.019,ppl,1897,120,1
-78491,City Of Glasgow,GB,EU,55.865,-4.258,ppl,1897,120,1
-527300,Glasgow,US,NA,48.197,-106.637,ppl,1896,120,3
+loID,location,country,continent,lat,lon,feature,year,collection,table,count
+56,England,GB,EU,52.160,-0.703,civila,1896,120,0,2
+56,England,GB,EU,52.160,-0.703,civila,1897,120,0,19
+56,England,GB,EU,52.160,-0.703,civila,1898,120,0,2
+90,America,US,NA,39.760,-98.500,country,1896,120,0,5
+90,America,US,NA,39.760,-98.500,country,1897,120,0,4
+90,America,US,NA,39.760,-98.500,country,1898,120,0,1
+90,America,US,NA,39.760,-98.500,country,1907,120,0,1
+91,Edinburgh,GB,EU,55.952,-3.196,ppla,1897,120,0,35
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1895,118,0,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1897,118,0,1
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1897,120,0,58
+92,Glasgow,GB,EU,55.865,-4.258,ppl,1898,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1890,118,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1894,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1896,120,0,22
+103,Scotland,GB,EU,56.000,-4.000,civila,1897,120,0,24
+103,Scotland,GB,EU,56.000,-4.000,civila,1898,120,0,2
+103,Scotland,GB,EU,56.000,-4.000,civila,1904,120,0,1
+103,Scotland,GB,EU,56.000,-4.000,civila,1908,120,1,1
+109,London,GB,EU,51.509,-0.126,pplc,1896,120,0,3
+109,London,GB,EU,51.509,-0.126,pplc,1897,120,0,12
+109,London,GB,EU,51.509,-0.126,pplc,1898,120,0,2
+112,Ireland,IE,EU,53.000,-8.000,country,1896,120,0,14
+188,Liverpool,GB,EU,53.411,-2.978,ppl,1897,120,0,27
+198,Belfast,GB,EU,54.583,-5.933,ppla,1896,120,0,3
+198,Belfast,GB,EU,54.583,-5.933,ppla,1897,120,0,31
+201,Bristol,GB,EU,51.455,-2.597,ppl,1896,120,0,4
+344,Great Britain,GB,EU,54.758,-2.695,country,1896,120,0,3
+347,United States,US,NA,39.760,-98.500,country,1896,120,0,1
+380,Germany,DE,EU,51.500,10.500,country,1896,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1896,120,0,4
+448,United Kingdom,GB,EU,54.758,-2.695,country,1897,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1898,120,0,2
+448,United Kingdom,GB,EU,54.758,-2.695,country,1908,120,0,1
+448,United Kingdom,GB,EU,54.758,-2.695,country,1909,120,0,1
+476,Russia,RU,EU,60.000,100.000,country,1896,120,0,5
+476,Russia,RU,EU,60.000,100.000,country,1907,120,0,1
+588,London County,GB,EU,51.509,-0.126,pplc,1898,120,0,1
+983,Ulster,IE,EU,54.361,-7.417,civila,1896,120,0,3
+1030,Birmingham,GB,EU,52.481,-1.900,ppl,1896,120,0,1
+1030,Birmingham,GB,EU,52.481,-1.900,ppl,1897,120,0,2
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1894,120,0,2
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1896,120,0,3
+1039,Dublin,IE,EU,53.333,-6.249,pplc,1897,120,0,9
+1148,Stirling,GB,EU,56.119,-3.937,ppl,1898,120,0,2
+2329,Sunderland,GB,EU,54.905,-1.382,ppl,1897,120,0,1
+3238,Ger,CU,NA,21.883,-82.800,ppla,1896,120,0,1
+3415,Rangoon,MM,AS,16.805,96.156,ppla,1897,120,0,1
+8620,Baku,AZ,AS,40.378,49.892,pplc,1891,120,0,1
+8620,Baku,AZ,AS,40.378,49.892,pplc,1896,120,0,1
+9992,County Of London,GB,EU,51.509,-0.126,pplc,1898,120,0,1
+9997,Plymouth,GB,EU,50.372,-4.143,ppl,1897,120,0,1
+17026,Harburg,DE,EU,53.461,9.984,ppl,1896,120,0,1
+17677,Wales,GB,EU,52.500,-3.500,civila,1896,120,0,2
+20557,Inverness,GB,EU,57.479,-4.224,ppl,1897,120,0,1
+26653,Evans,US,NA,40.376,-104.692,ppl,1897,120,0,3
+27354,Broxbourne,GB,EU,51.747,-0.019,ppl,1897,120,0,1
+78491,City Of Glasgow,GB,EU,55.865,-4.258,ppl,1897,120,0,1
+527300,Glasgow,US,NA,48.197,-106.637,ppl,1896,120,0,3

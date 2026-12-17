@@ -38,7 +38,7 @@ in December 2026 against the project database, following their design as the rec
 
 `libraries/d3.v3.min.js` is D3 version 3 (BSD licence).
 
-The rebuild differs from the original in four ways:
+The rebuild differs from the original in five ways:
 
 1. **One label per name.** The geoparser often put one printed name on several gazetteer entries, so the
    old page could show two "Italy" labels in a decade. Labels are now merged by printed name; clicking a
@@ -50,6 +50,13 @@ The rebuild differs from the original in four ways:
 4. **United Kingdom.** Places the gazetteer puts in the United Kingdom are left out unless the box is
    ticked. Ireland is coded separately and stays.
 
+5. **Tables and lists.** Mentions in table-like sentences (trade tables, indexes, price lists,
+   directories) are left out unless the box is ticked. A sentence counts as table-like when at least a
+   quarter of its characters are not letters or spaces, or when it names 20 or more distinct places.
+   The rule flags 3,700,015 of the 13,969,659 relations (26%). It was chosen from 45 sample sentences:
+   all 27 it caught were tables, indexes, lists or adverts, but it misses word-only lists such as
+   tariff schedules.
+
 The continent selector and the minimum-mentions slider are new designs, not copies of the originals.
 The original's example sentences and document lists are not included.
 
@@ -58,7 +65,7 @@ The original's example sentences and document lists are not included.
 `data/` holds counts only, no text from the documents.
 
 - `byCommodity_countryInfo/{id}.csv`: for each of the 2,009 commodities with at least 200
-  commodity–place relations in 1800–1920, the count by place, year and collection
+  commodity–place relations in 1800–1920, the count by place, year, collection and table flag
 - `commodities.csv`, `collections.csv`, `continentData.csv`
 - `allCommodityLocationCounts_byYear.csv`: all relations by year and collection, used to scale the yearly chart
 
