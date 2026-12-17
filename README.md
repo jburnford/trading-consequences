@@ -9,9 +9,9 @@ it shows the fifty places most often mentioned with that commodity in each decad
 
 ## Credits
 
-The Location Cloud was designed and developed by **Uta Hinrichs** (SACHI Group, School of Computer Science,
-University of St Andrews), the main developer of the Trading Consequences visualizations. The design and
-the reasoning behind it are described in:
+The Location Cloud was developed by **Uta Hinrichs** (SACHI Group, School of Computer Science, University of
+St Andrews), the main developer, with **Beatrice Alex, Jim Clifford, Andrew Watson, Aaron Quigley, Ewan Klein
+and Colin M. Coates**. The design and the reasoning behind it are described in their paper:
 
 > Uta Hinrichs, Beatrice Alex, Jim Clifford, Andrew Watson, Aaron Quigley, Ewan Klein and Colin M. Coates,
 > "Trading Consequences: A Case Study of Combining Text Mining and Visualization to Facilitate Document
@@ -23,15 +23,15 @@ commodities in ten million pages of nineteenth-century sources", *Historical Met
 
 ## What is original and what is new
 
-Recovered from the Wayback Machine capture of the 2017 site, Uta Hinrichs's original work
-(no licence was published with it):
+Recovered from the Wayback Machine capture of the 2017 site, the original work of Uta Hinrichs
+and her co-authors (no licence was published with it):
 
 - the page layout and About text in `index.html`
 - `css/styleFile.css`, `icons/`
 - `scripts/about.js` (lightly changed so that it no longer needs jQuery)
 
 The Wayback Machine never archived the scripts that drew the cloud, or its data. These were written new
-in December 2026 against the project database, following her design as the recovered page and the 2015 paper describe it:
+in December 2026 against the project database, following their design as the recovered page and the 2015 paper describe it:
 
 - every other file in `scripts/`, and `css/rebuild.css`
 - everything in `data/` and `build/`
