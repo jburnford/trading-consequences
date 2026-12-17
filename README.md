@@ -62,14 +62,18 @@ The rebuild differs from the original in five ways:
    in `build/prose_filter/`.
 
 The continent selector and the minimum-mentions slider are new designs, not copies of the originals.
-The original's example sentences and document lists are not included.
+Example sentences are samples (up to two prose sentences per place and decade for the seventy most-mentioned
+places), not the original's full lists of documents and sentences.
 
 ## Data
 
-`data/` holds counts only, no text from the documents.
+`data/` holds counts, plus sample sentences (short snippets of the mined OCR text, as in the project's own
+public database; not the original documents).
 
 - `byCommodity_countryInfo/{id}.csv`: for each of the 2,009 commodities with at least 200
   commodity–place relations in 1800–1920, the count by place, year, collection and table flag
+- `sentences/{id}.json`: for 1,545 commodities, up to two sample prose sentences per place and decade, with
+  document title, link and collection
 - `commodities.csv`, `collections.csv`, `continentData.csv`
 - `allCommodityLocationCounts_byYear.csv`: all relations by year and collection, used to scale the yearly chart
 

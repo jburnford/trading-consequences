@@ -94,11 +94,11 @@ function openLocationChart(key) {
 		if (!decades.length) {
 			sentDIV.append("p").attr("class", "chartParagraph")
 				.text(activeCollections ? "None of the exported example sentences for this name come from the selected collections."
-				      : "No example sentences were exported for this name (examples cover the top fifty places of each decade).");
+				      : "No example sentences for this name. Examples are sampled only from prose sentences, for the seventy places most mentioned with the commodity in each decade.");
 			return;
 		}
 		sentDIV.append("p").attr("class", "chartParagraph").style("color", "grey")
-			.text("Example sentences, up to two per decade. They are samples, not the full list.");
+			.text("Example sentences, up to two per decade, sampled from prose sentences only. They are samples, not the full list, and the text is uncorrected OCR.");
 		decades.forEach(function(dec) {
 			byDecade[dec].forEach(function(s) {
 				var p = sentDIV.append("p").attr("class", "chartParagraph sentences").style("margin-top", "6px");
